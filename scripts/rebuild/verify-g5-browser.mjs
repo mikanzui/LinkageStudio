@@ -5,11 +5,13 @@ import { mkdir, mkdtemp, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { candidateFingerprint, assertCandidateBuild } from './candidate-fingerprint.mjs';
+import { resolveBrowserPaths } from './source-paths.mjs';
 
 // Usage: node scripts/rebuild/verify-g5-browser.mjs chromium|webkit [candidate URL]
 // Only native UI input changes the app. Evaluations read the mounted observer,
 // inspect DOM/pixels, or create a detached bitmap supplied to the real chooser.
 const root = fileURLToPath(new URL('../../', import.meta.url));
+const pkg=JSON.parse(await readFile(join(resolveBrowserPaths().candidate,'package.json'),'utf8'));
 const engine = process.argv[2] ?? 'chromium';
 assert(['chromium', 'webkit'].includes(engine), 'Use chromium or webkit');
 const url = process.argv[3] ?? process.env.LINKAGE_CANDIDATE_URL ?? 'http://127.0.0.1:5183/linkage-studio/';
@@ -592,7 +594,7 @@ try {
           for(const key of Object.keys(before).filter(k=>k!=='outlines'))assert.deepEqual(after[key],before[key]);
           assert.deepEqual(after.outlines.boundary,before.outlines.boundary);
           await capture('v17-1-'+method+'-semicircle');
-          const downloaded=await save('v17-1-'+method+'-arc');assert.equal(downloaded.writerVersion,'17.1.0');
+          const downloaded=await save('v17-1-'+method+'-arc');assert.equal(downloaded.writerVersion,pkg.version);
           await undo();assert.deepEqual(graphOnly(await graph()),before,'One undo restores full circle');
           await redo();assert.deepEqual(graphOnly(await graph()),after);
           await openFixture({...fixture,...graphOnly(downloaded)},'saved-'+method+'-arc.slinker');

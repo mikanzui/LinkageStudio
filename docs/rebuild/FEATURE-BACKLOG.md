@@ -1,13 +1,19 @@
 # Feature And Patch Backlog
 
 Owner: Codex (implementation and verification), Jake (product direction).
-Updated 2026-11-19 for 17.1.0. This consolidates the rebuild audit, remaining
+Updated 2026-12-06 for 17.2.0. This consolidates the rebuild audit, remaining
 qualifications and user requests. It is not a promise that every proposed idea
 will ship. Historical gate results remain in their original reports.
 
 ## Status And Priority
 
-Active17.1.0 delivery: directly visible selection tools, standard lasso,
+17.2 implements reusable contextual Tool help, durable per-topic suppression and
+restore, plus consistent placement controls/previews. Its local release gate is
+ACCEPTED (24/24 cumulative and new native production checks); publication pending.
+LEARN-01's complete runnable lessons and repository guide remain future work;
+contextual tips are a delivered foundation, not completion of that entire item.
+
+Published17.1.0 delivery: directly visible selection tools, standard lasso,
 intersection-based Power/closest trim and open-line extension; see
 [v17.1-plan.md](v17.1-plan.md). Full CAD trim mode parity and tutorial lessons
 remain future scope, not claims of implemented features.

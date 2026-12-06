@@ -1,0 +1,14 @@
+{
+  "url": "http://127.0.0.1:53252/LinkageStudio/",
+  "engine": "chromium",
+  "browser": "159.0.8154.6",
+  "passed": true,
+  "checks": [
+    "Real live Draw palette, circle drag, complete circle trim and one undo/redo, verified through native saved downloads",
+    "Actual downloaded file reopens without resurrecting circle; Select hides and Draw restores palette",
+    "Production Power/closest intersection arcs, boundary preservation, native saved undo/redo and directly visible selection controls"
+  ],
+  "errors": [],
+  "input": "Native mouse/keyboard",
+  "physicalIPadVerified": false
+}

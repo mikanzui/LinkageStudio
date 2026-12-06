@@ -1,5 +1,28 @@
 # Visual And Usability Reference
 
+## 17.2.0 Placement And Guidance
+
+C03/C05/C08: replace the white contextual strip with the editor's dark control
+surface, existing icons and native field theme. Springs/dampers show A/B; torsion
+shows pivot/first/second link; force sensors show their link target. Back, Cancel,
+Finish and Properties are explicit commands. Existing repeat placement remains.
+C09/C12: hover previews use the same snap and torsion eligibility as commit;
+invalid targets change neither the design nor history. Escape clears reattachment
+ownership as well as its unfinished attachment.
+C10:44px coarse controls, bounded nonmodal help, narrow/keyboard-height layouts;
+automatic help folds away on small viewports and when overlaid panels are open.
+Portrait iPad-width coverage includes834px; physical hardware remains unverified.
+C13:17.2.0 current identity. Earlier screenshots/evidence retain historical versions.
+
+New consistent Tool help covers eighteen topics throughout the editor. A temporary
+dismissal is session-only; Do not show again is per topic and browser; Restore
+resets only the help preference. Storage failures are disclosed and never block
+editing. This is contextual guidance, not completion of the full lesson backlog.
+Native checks and final before/after captures are linked from
+[17.2 qualification](evidence/v17.2/acceptance.md). Frozen cumulative24/24, native
+production four-profile checks in both engines and48 CAD parses PASS. Local gate
+ACCEPTED; hosted publication remains pending.
+
 ## 17.1.0 Selection Bar And CAD Trim
 
 Active comparison: [v17.1-plan.md](v17.1-plan.md). C03/C05: pictured compact bottom

@@ -15,8 +15,9 @@ import { ViewportTools } from './Canvas/ViewportTools';
 import { PanelResizeHandle } from './PanelResizeHandle';
 import { DrawToolButton, DrawPalette, MirrorToolButton, GeometryOptions } from './GeometryTools';
 import { SpringTools, SpringOptions, SpringList } from './SpringTools';
-import { SensorList, RuntimeObjects, SensorToolButton } from './ObjectTools';
+import { SensorList, RuntimeObjects, SensorToolButton, SensorOptions } from './ObjectTools';
 import './ControlTheme.css';
+import { ToolGuidance } from './ToolGuidance';
 
 /* ---- Shared chevron icon ---- */
 const ChevronIcon = ({ direction }: { direction: 'left' | 'right' }) => (
@@ -250,6 +251,7 @@ export function Layout() {
       <TopBar />
       <GeometryOptions />
       <SpringOptions />
+      <SensorOptions />
       <div className="app-main">
 
         {/* ---- LEFT TOOLBAR ---- */}
@@ -361,6 +363,7 @@ export function Layout() {
           <MechanismCanvas />
           <DrawPalette />
           <ViewportTools />
+          <ToolGuidance />
         </div>
 
         {/* ---- RIGHT PANEL ---- */}

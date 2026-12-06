@@ -1,5 +1,13 @@
 # Rebuild Verification Gates
 
+17.2.0 reopens G4/G6/G7/G10 for consistent placement UI, shared attachment
+previews and reusable guidance. Native help tests must cover temporary/durable
+dismissal, restore, keyboard, blocked/corrupt storage, partial-placement isolation,
+exact undo/save-reopen and unobscured responsive controls. Full existing cumulative
+gates and CAD parsing still apply. See [17.2 plan](v17.2-plan.md): local scope
+ACCEPTED, through-g10-HnxgYs24/24,1037 domain/30 tooling and48 CAD parses PASS.
+Hosted publication remains pending.
+
 17.1.0 follow-up reopens G4/G5/G10 for the visible selection bar, normal freehand
 lasso, intersection/arc trim, open sketch lines, extension and current release
 identity. Analytical/controller tests and focused browser/normal-production

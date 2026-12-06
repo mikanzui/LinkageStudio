@@ -334,6 +334,7 @@ export function handleMouseDown(e: PointerEvent | MouseEvent, canvas: HTMLCanvas
   if (editor.activeTool === 'joint' && editor.createTool === 'force-sensor') {
     const link = hitTestLink(worldPos, mechanism.links, mechanism.joints, editor.camera.zoom);
     if (link) { editor.select(mechanism.addForceSensor(link.id)); useEditorStore.setState({ placementCommitted: true }); }
+    else setProjectMessage('Choose a link to attach the force sensor.');
     return;
   }
   if (editor.activeTool === 'joint' && placeSpring(worldPos)) return;
@@ -1082,7 +1083,7 @@ export function handleWheel(e: WheelEvent, canvas: HTMLCanvasElement) {
 export function handleKeyDown(e: KeyboardEvent) {
   if (document.querySelector('dialog[open]')) return;
   const target = e.target;
-  if (target instanceof HTMLElement && target.closest('input, textarea, select, dialog, .radial-menu, [contenteditable="true"], [role="dialog"]')) return;
+  if (target instanceof HTMLElement && target.closest('input, textarea, select, dialog, .radial-menu, [data-tool-help], [contenteditable="true"], [role="dialog"]')) return;
   const editor = useEditorStore.getState();
   const mechanism = useMechanismStore.getState();
 
@@ -1115,8 +1116,9 @@ export function handleKeyDown(e: KeyboardEvent) {
     switch (e.key) {
       case 'g': editor.cycleGrid(); return;
       case 'Escape':
-        if (editor.springPlacement) {
-          useEditorStore.setState({ springPlacement: null });
+        if (editor.springPlacement || editor.springReattachId) {
+          useEditorStore.setState({ springPlacement: null, springReattachId: null });
+          setProjectMessage('');
         } else if (editor.editingOutlineId) {
           exitOutlineEditMode();
         } else if (editor.sliderPointA) {

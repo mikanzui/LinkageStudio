@@ -34,6 +34,9 @@ export function ViewportTools() {
         element.style.maxWidth = `${right - left - 16}px`;
       } else { element.style.left = '50%'; element.style.maxWidth = 'calc(100% - 16px)'; }
       const height = Math.ceil(element.getBoundingClientRect().height);
+      element.parentElement!.style.setProperty('--canvas-overlay-right', `${Math.max(0, area.right - right)}px`);
+      element.parentElement!.style.setProperty('--canvas-overlay-width', `${Math.max(64, right - left)}px`);
+      element.parentElement!.style.setProperty('--canvas-toolbar-height', `${height}px`);
       element.style.setProperty('--viewport-menu-max-height', `${Math.max(44, area.height - height - 24)}px`);
       if (height !== useEditorStore.getState().viewportToolbarHeight) useEditorStore.setState({ viewportToolbarHeight: height });
     };

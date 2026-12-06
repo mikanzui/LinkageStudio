@@ -1,0 +1,31 @@
+.tool-guidance {
+  position: absolute;
+  right: calc(var(--canvas-overlay-right, 0px) + 12px);
+  width: min(292px, calc(var(--canvas-overlay-width, 100%) - 24px));
+  max-height: calc(100% - var(--canvas-toolbar-height, 44px) - 70px);
+  overflow-y: auto;
+  box-sizing: border-box;
+  z-index: 17;
+  padding: 12px;
+  border: 1px solid #555;
+  border-radius: 6px;
+  background: #252525;
+  color: #ddd;
+  box-shadow: 0 3px 12px #0003;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.tool-guidance header { display: flex; align-items: center; gap: 7px; }
+.tool-guidance h2 { flex: 1; min-width: 0; margin: 0; font-size: 13px; line-height: 1.4; overflow-wrap: anywhere; }
+.tool-guidance h2:focus { outline: 0; }
+.tool-guidance p { margin: 10px 0; }
+.tool-guidance button { display: grid; place-items: center; flex: 0 0 28px; width: 28px; height: 28px; border: 0; border-radius: 3px; background: transparent; color: #bbb; cursor: pointer; }
+.tool-guidance button:hover { background: #414141; color: #fff; }
+.tool-guidance button:focus-visible { outline: 2px solid #90caf9; }
+.tool-guidance label { min-height: 28px; font-size: 11px; }
+.tool-guidance [role=status], .tool-help-notice { font-size: 11px; color: #ddd; }
+.tool-help-notice { position: absolute; bottom: 130px; right: 12px; max-width: 260px; padding: 8px; background: #252525; z-index: 17; }
+@media (pointer: coarse) {
+  .tool-guidance button { flex-basis: 44px; width: 44px; height: 44px; }
+  .tool-guidance label { min-height: 44px; font-size: 12px; }
+}

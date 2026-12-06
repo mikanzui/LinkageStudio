@@ -1,5 +1,18 @@
 # Rebuild Progress Tracker
 
+## 17.2.0 Placement And Contextual Guidance (Active)
+
+2026-12-06. User requests consistent dark placement UI, clearer mechanism/force
+gauge application and reusable dismissible tutorial tips. Start at clean54403fb;
+fetch found no newer remote changes. Scope, ownership and gates are in
+[v17.2-plan.md](v17.2-plan.md). The older hosted-version issue is user-confirmed
+resolved and is out of scope. Implementation complete;1037 domain/30 tooling,
+lint/typecheck/build/audit0 and native production Chrome/WebKit placement/help
+checks PASS across four viewports plus storage-failure contexts. Frozen cumulative
+through-g10-HnxgYs24/24 and48 independent CAD parses PASS. Local scope ACCEPTED;
+publication pending. See
+[17.2 acceptance](evidence/v17.2/acceptance.md) for evidence and hardware limits.
+
 ## 17.1.0 Selection Bar And CAD Trim (Published)
 
 2026-11-19. Candidate/master0d10f6e verified clean/current at start; original dirty

@@ -1,5 +1,25 @@
 # Changelog
 
+## 17.2.0 - 2026-12-06
+
+- Matched contextual drawing/placement controls to the dark editor theme.
+- Added visible attachment steps, Back, Finish and direct Properties controls for
+  spring/damper/torsion and force-sensor placement. Invalid targets explain the
+  next action without creating geometry or history.
+- Added snapped attachment markers and actual spring/damper/torsion previews;
+  force sensors highlight their target link and show a midpoint gauge.
+- Added consistent nonmodal Tool help across editor tools. Temporary and per-tool
+  permanent dismissal, manual reopening and restoring hidden tips are available.
+  Preferences never enter design files; blocked storage falls back to session-only
+  guidance without blocking editing, and retries durable writes when available.
+- Kept solver, force units, document semantics, original models and authentication
+  unchanged. Physical iPad/Pencil qualification remains a disclosed limit.
+- Updated only three affected build-tool transitive packages after newly published
+  advisories: cross-spawn7.1.2, minimatch11.0.10 and terser5.51.4. Added compatibility
+  and cache/source-map security regressions; no framework upgrades.
+- Native placement/help, retained regression and publication evidence is tracked
+  in docs/rebuild/v17.2-plan.md and its release acceptance report.
+
 ## 17.1.0 - 2026-11-19
 
 - Restored always-visible Pan, Select, Box and standard freehand Lasso controls;

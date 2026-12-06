@@ -18,7 +18,7 @@ after(()=>{assert.equal(path.dirname(path.resolve(output)),path.resolve(tmpdir()
 
 test('Workbox resolves the actual patched glob override, not an unused root package', () => {
   assert.equal(workboxRequire('glob/package.json').version, '14.0.6');
-  assert.equal(estreeRequire('minimatch/package.json').version, '11.0.8');
+  assert.equal(estreeRequire('minimatch/package.json').version, '11.0.10');
 });
 
 test('cross-major glob override enumerates exactly the independently walked build assets', () => {
@@ -73,6 +73,26 @@ test('typescript-estree patched minimatch retains the matching APIs used for ign
   assert.equal(minimatch.minimatch('src/.hidden.ts', '**/*.ts', { dot: true }), true);
   assert.equal(new minimatch.Minimatch('**/*.{ts,tsx}').match('src/Editor.tsx'), true);
   assert.equal(new minimatch.Minimatch('**/*.{ts,tsx}').match('src/project.json'), false);
+});
+
+test('build tooling resolves the qualified patched cross-spawn and terser versions', () => {
+  assert.equal(require('cross-spawn/package.json').version,'7.1.2');
+  assert.equal(require('terser/package.json').version,'5.51.4');
+});
+
+test('a proto-key minimatch caller cannot poison later default matching', () => {
+  const pattern='slinker-security-canary-*.txt',name='SLINKER-SECURITY-CANARY-A.TXT';
+  assert.equal(minimatch.minimatch(name,pattern),false);
+  minimatch.minimatch(name,pattern,JSON.parse('{"__proto__":{"nocase":true}}'));
+  assert.equal(minimatch.minimatch(name,pattern),false);
+});
+
+test('terser does not copy input sourcesContent into an opted-out output map', async () => {
+  const source='// SLINKER_SOURCE_CONTENT_CANARY\nconsole.log(1);';
+  const result=await require('terser').minify({'input.js':'console.log(1);'},{sourceMap:{content:JSON.stringify({version:3,sources:['original.ts'],sourcesContent:[source],names:[],mappings:'AAAA'}),includeSources:false}});
+  const map=JSON.parse(result.map);
+  assert((map.sourcesContent??[]).every(content=>content===null));
+  assert(!result.map.includes('SLINKER_SOURCE_CONTENT_CANARY'));
 });
 
 test('remaining node-resolve deepmerge call merges only the static internal defaults', () => {

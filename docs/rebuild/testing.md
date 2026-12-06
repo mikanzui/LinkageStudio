@@ -1,4 +1,11 @@
-# Testing Slinker17.1.0
+# Testing Slinker17.2.0
+
+17.2 adds placement-target, reattachment-cancellation and help-preference domain
+regressions. verify-placement-live.mjs tests the real production app without a
+store observer in Chrome/WebKit at1440x1000,1024x1366,834x1194 and512x440,
+plus corrupted/blocked storage. It is included in run-drawing-gate.mjs --production
+and therefore in the Pages publication gate. The retained cumulative suite still
+contains24 runs; passing new guidance tests does not substitute for old gates.
 
 Version17.1.0 adds the visible selection bar and intersection-based CAD trim;
 17.0.0 introduced Projects > Examples and public compatibility model assets.

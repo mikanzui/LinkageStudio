@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef } from 'react';
-import { CircleDot, FlipHorizontal2, Trash2, X } from 'lucide-react';
+import { CircleDot, FlipHorizontal2, Trash2, X, Check, SlidersHorizontal } from 'lucide-react';
 import { ForceSensorIcon } from './Toolbar/ToolIcons';
 import { useEditorStore } from '../store/editor-store';
 import { useMechanismStore } from '../store/mechanism-store';
@@ -10,6 +10,7 @@ import { CommitInput } from './CommitInput';
 import type { ForceSample } from '../store/simulation-store';
 import type { ForceSensor, Tracer } from '../types';
 import './ObjectTools.css';
+import { PlacementSteps } from './PlacementSteps';
 
 const short = (id: string) => id.slice(0, 8);
 const number = (value: number | null | undefined) => typeof value === 'number' && Number.isFinite(value) ? Number(value.toPrecision(6)).toString() : 'Unavailable';
@@ -26,6 +27,20 @@ export function SensorToolButton({ compact = false }: { compact?: boolean }) {
   const e = useEditorStore(), active = e.activeTool === 'joint' && e.createTool === 'force-sensor';
   return <button type="button" aria-label="Force sensor" title="Force sensor" aria-pressed={active} className={(compact ? 'collapsed-tool-btn' : 'tool-btn') + (active ? ' active' : '')}
     onClick={() => e.setCreateTool('force-sensor')}><ForceSensorIcon size={17}/>{!compact && <span className="tool-name">Force sensor</span>}</button>;
+}
+
+export function SensorOptions() {
+  const e = useEditorStore(), sensors = useMechanismStore(s => s.forceSensors);
+  if (e.mode !== 'create' || e.activeTool !== 'joint' || e.createTool !== 'force-sensor') return null;
+  const selected = [...e.selectedIds].some(id => sensors[id]);
+  return <div className="geometry-options" role="group" aria-label="Force sensor options">
+    <span className="placement-identity"><ForceSensorIcon size={17}/>Force sensor</span>
+    <PlacementSteps steps={['Choose a link']} current={0}/>
+    <div className="placement-actions">
+      <button type="button" className="tool-btn" aria-label="Sensor properties" title="Sensor properties" disabled={!selected} onClick={() => useEditorStore.setState({ rightCollapsed: false })}><SlidersHorizontal size={18}/></button>
+      <button type="button" className="tool-btn" aria-label="Finish sensor placement" title="Finish sensor placement" onClick={() => e.setSelectMode('single')}><Check size={18}/></button>
+    </div>
+  </div>;
 }
 
 export function BodyNodes({ bodyId }: { bodyId: string }) {

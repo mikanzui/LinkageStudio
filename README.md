@@ -1,6 +1,6 @@
 # Slinker / Linkage Studio
 
-Version **17.1.0**, an isolated rebuild based on
+Version **17.2.0**, an isolated rebuild based on
 [Huggabiz / Hugo Wilson's Linkage Studio](https://github.com/Huggabiz/linkage-studio)
 v0.12.3 (`3dfe10512e105f863a582ce5cc4b3bb8a2006306`).
 
@@ -17,7 +17,13 @@ palette. Historical mechanical icons are retained. Trimming a circle removes the
 entire isolated circle. Intersected circles trim to real sketch boundaries.
 Power trim, click-to-closest and endpoint extension share an undoable preview.
 Pan, Select, Box and freehand Lasso are directly available in the viewport bar.
-See [current comparison and validation](docs/rebuild/v17.1-plan.md) and the
+Spring, damper, torsion and force-sensor placement share dark contextual controls,
+visible steps and attachment previews. **Tool help** provides contextual guidance
+throughout the editor. Dismiss it for now, select **Do not show again** for that
+tool, or restore hidden tips with the reset icon in help. Preferences stay local
+to the browser and never enter design files.
+See the [17.2 qualification plan](docs/rebuild/v17.2-plan.md).
+See [trim comparison and validation](docs/rebuild/v17.1-plan.md) and the
 [historical drawing palette comparison](docs/rebuild/drawing-toolbar-restoration.md).
 
 `master` is the canonical release source and GitHub Pages deployment branch.

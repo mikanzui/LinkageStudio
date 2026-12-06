@@ -1,4 +1,4 @@
-import { X, RefreshCw, Trash2 } from 'lucide-react';
+import { X, RefreshCw, Trash2, ArrowLeft, Check, SlidersHorizontal } from 'lucide-react';
 import { SpringIcon, DamperIcon, TorsionIcon } from './Toolbar/ToolIcons';
 import type { MechanismSpring, SpringAnchor } from '../types';
 import { useEditorStore } from '../store/editor-store';
@@ -6,6 +6,7 @@ import { useMechanismStore } from '../store/mechanism-store';
 import { resolveSpringAnchor } from '../core/springs/spring-model';
 import { setProjectMessage } from '../document/project';
 import { CommitInput } from './CommitInput';
+import { PlacementSteps } from './PlacementSteps';
 
 const tools = [
   { id: 'spring', name: 'Linear spring', Icon: SpringIcon },
@@ -24,11 +25,21 @@ export function SpringTools({ compact = false }: { compact?: boolean }) {
 export function SpringOptions() {
   const e = useEditorStore();
   if (e.mode !== 'create' || e.activeTool !== 'joint' || !['spring', 'damper', 'torsion'].includes(e.createTool)) return null;
+  const descriptor = tools.find(tool => tool.id === e.createTool)!, Icon = descriptor.Icon;
+  const current = e.createTool === 'torsion' ? e.springPlacement?.linkAId ? 2 : e.springPlacement?.pivotId ? 1 : 0 : e.springPlacement?.anchorA ? 1 : 0;
+  const selected = [...e.selectedIds].find(id => useMechanismStore.getState().springs[id]);
   return <div className="geometry-options" role="group" aria-label="Spring options">
-    {e.createTool !== 'torsion' && <label>Link Snap<CommitInput key={e.springSnapSteps} label="Spring link snap intervals" value={e.springSnapSteps} numeric min={2} max={1000}
+    <span className="placement-identity"><Icon size={17}/>{e.springReattachId ? 'Reattach ' : ''}{descriptor.name}</span>
+    <PlacementSteps steps={e.createTool === 'torsion' ? ['Shared pivot', 'First link', 'Second link'] : ['Attachment A', 'Attachment B']} current={current}/>
+    {e.createTool !== 'torsion' && <label>Link divisions<CommitInput key={e.springSnapSteps} label="Spring link snap intervals" value={e.springSnapSteps} numeric min={2} max={1000}
       commit={value => { if (Number.isInteger(Number(value))) useEditorStore.setState({ springSnapSteps: Number(value) }); }}/></label>}
+    <div className="placement-actions">
+    <button type="button" className="tool-btn" aria-label="Previous placement step" title="Previous placement step" disabled={!current} onClick={() => useEditorStore.setState({ springPlacement: e.springPlacement?.linkAId ? { pivotId: e.springPlacement.pivotId } : null })}><ArrowLeft size={18}/></button>
     <button type="button" className="tool-btn" aria-label="Cancel spring placement" title="Cancel spring placement" disabled={!e.springPlacement && !e.springReattachId}
       onClick={() => useEditorStore.setState({ springPlacement: null, springReattachId: null })}><X size={18}/></button>
+    <button type="button" className="tool-btn" aria-label="Spring properties" title="Spring properties" disabled={!selected || !!e.springPlacement} onClick={() => useEditorStore.setState({ rightCollapsed: false })}><SlidersHorizontal size={18}/></button>
+    <button type="button" className="tool-btn" aria-label="Finish placement" title="Finish placement" onClick={() => e.setSelectMode('single')}><Check size={18}/></button>
+    </div>
   </div>;
 }
 

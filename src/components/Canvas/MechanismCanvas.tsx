@@ -95,6 +95,9 @@ export function MechanismCanvas() {
     try {
       render(ctx, canvas, {
         springs: mechanism.springs,
+        placementTool: editor.mode === 'create' && editor.activeTool === 'joint' ? editor.createTool : null,
+        springPlacement: editor.springPlacement,
+        springSnapSteps: editor.springSnapSteps,
         forceSensors: mechanism.forceSensors,
         forceAnalysis: editor.mode === 'simulate' ? sim.solverResult?.forceAnalysis : undefined,
         showLoads: editor.showLoads,

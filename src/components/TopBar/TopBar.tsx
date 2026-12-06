@@ -12,6 +12,7 @@ import type { RecoveryActions } from '../RecoveryControl';
 import { CadExportControl } from '../CadExportControl';
 import { CloudControl } from '../CloudControl';
 import { UpdateControl } from '../UpdateControl';
+import { ToolHelpButton } from '../ToolGuidance';
 import { cancelInteractions } from '../../interaction/session';
 import { containDialogTab } from '../../interaction/dialog-focus';
 import './TopBar.css';
@@ -227,6 +228,7 @@ export function TopBar() {
 
       <div className="top-bar-group">
         <CadExportControl/>
+        <ToolHelpButton/>
       </div>
 
       <div className="top-bar-brand">

@@ -2,9 +2,11 @@
 
 Start with the [master plan](MASTER-PLAN.md) and [progress tracker](progress-tracker.md).
 For every UI change, use the [visual and usability comparison](visual-usability-comparison.md).
-Current17.1.0 selection/trim scope and verification are tracked in
-[v17.1-plan.md](v17.1-plan.md). The dated groundwork/checkpoint text below is
-historical and does not override current release status.
+
+Current work:17.2.0 dark mechanism placement and contextual Tool help. See the
+[delivery plan](v17.2-plan.md) and [qualification record](evidence/v17.2/acceptance.md)
+for current status. The dated baseline audit below is historical, not the current
+release's acceptance or a request for manual user gate approval.
 
 Audit date: 2026-11-15. Scope: source/history comparison and local baseline checks.
 This is groundwork, not approval to replace the app or evidence that the current

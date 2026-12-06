@@ -397,12 +397,24 @@ try {
         await page.setViewportSize({ width: 512, height: 900 });
         try {
           for (const name of ['Linear spring', 'Damper', 'Torsion spring']) {
+            if (name === 'Torsion spring') await openData(torsionFixture, 'g6-split-torsion.slinker');
+            const splitBefore = graphOnly(await graph());
             await activate(button(name));
+            assert.equal(await button('Cancel spring placement').isDisabled(), true, 'Idle placement has nothing to cancel');
             if (name !== 'Torsion spring') await target(field('Spring link snap intervals'), `512px ${name} snap`);
-            await tapWorld({ x: 100, y: 180 });
+            await tapWorld({ x: 100, y: name === 'Torsion spring' ? 160 : 180 });
+            await check('split-view-valid-draft', state => {
+              assert(name === 'Torsion spring' ? state.editor.springPlacement?.pivotId === 'pivot' : state.editor.springPlacement?.anchorA);
+              assert.deepEqual(graphOnly(state.graph), splitBefore);
+            }, { name });
+            assert.equal(await button('Cancel spring placement').isEnabled(), true);
             await target(button('Cancel spring placement'), `512px ${name} cancel`);
             await activate(button('Cancel spring placement'));
-            await check('split-view-cancel-no-edit', state => assert.deepEqual(graphOnly(state.graph), before), { name });
+            await check('split-view-cancel-no-edit', state => {
+              assert.equal(state.editor.springPlacement, null);
+              assert.equal(state.editor.springReattachId, null);
+              assert.deepEqual(graphOnly(state.graph), splitBefore);
+            }, { name });
           }
         } finally {
           await page.setViewportSize({ width: profile.width, height: profile.height });

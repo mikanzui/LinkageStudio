@@ -33,7 +33,7 @@ try {
   }
   if (!ready) throw new Error('Preview readiness deadline exceeded');
   for (const engine of ['chromium', 'webkit']) {
-    for (const script of production ? ['verify-pages-live.mjs','verify-drawing-live.mjs'] : uiOnly ? ['verify-ui16-browser.mjs'] : ['verify-g5-browser.mjs', 'verify-g4-input.mjs']) {
+    for (const script of production ? ['verify-pages-live.mjs','verify-drawing-live.mjs','verify-placement-live.mjs'] : uiOnly ? ['verify-ui16-browser.mjs'] : ['verify-g5-browser.mjs', 'verify-g4-input.mjs']) {
       const child = spawn(process.execPath, [join(paths.root, 'scripts/rebuild', script), engine, url, ...(bundled ? ['--bundled-chromium'] : [])],
         { cwd: paths.root, windowsHide: true, stdio: 'inherit' });
       const code = await new Promise((resolve, reject) => { child.on('exit', resolve); child.on('error', reject); });

@@ -1,7 +1,7 @@
 {
   "name": "linkage-studio",
   "private": true,
-  "version": "17.1.0",
+  "version": "17.2.0",
   "type": "module",
   "engines": {
     "node": ">=24.13.1 <25"
@@ -33,7 +33,7 @@
       "glob": "14.0.6"
     },
     "@typescript-eslint/typescript-estree": {
-      "minimatch": "11.0.8"
+      "minimatch": "11.0.10"
     }
   },
   "devDependencies": {

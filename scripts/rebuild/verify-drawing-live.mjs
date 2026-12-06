@@ -120,7 +120,7 @@ try {
   for(const name of ['Pan','Select','Box select','Lasso select']) {
     await activate(button(name));assert.equal(await button(name).getAttribute('aria-pressed'),'true');
   }
-  checks.push('17.1 actual production Power/closest intersection arcs, boundary preservation, native saved undo/redo and directly visible selection controls');
+  checks.push('Production Power/closest intersection arcs, boundary preservation, native saved undo/redo and directly visible selection controls');
   assert.deepEqual(errors, []);
   passed = true;
 } finally {

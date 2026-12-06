@@ -1,6 +1,11 @@
 # Remaining Updates
 
-## Current Follow-Up Map (17.1.0)
+## Current Follow-Up Map (17.2.0)
+
+17.2 delivers dark placement controls, snap previews and contextual Tool help with
+per-topic dismissal/restore. Full runnable tutorial lessons are still planned;
+do not confuse the new tooltip framework with completion of LEARN-01. See
+[17.2 qualification](evidence/v17.2/acceptance.md). Publication is pending.
 
 Selection-bar and CAD trim implementation/qualification is tracked in
 [v17.1-plan.md](v17.1-plan.md). Do not infer publication from the version bump.

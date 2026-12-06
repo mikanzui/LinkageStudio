@@ -10,6 +10,8 @@ import type { MechanismSpring } from '../types';
 import { drawSprings } from './draw-springs';
 import type { ForceSensor, ForceAnalysisResult } from '../types';
 import { drawLoads, drawSensors } from './draw-loads';
+import { drawPlacement } from './draw-placement';
+import type { PendingSpring } from './draw-placement';
 
 export interface RenderState {
   forceSensors: Record<string, ForceSensor>;
@@ -18,6 +20,9 @@ export interface RenderState {
   showReactions: boolean;
   springs: Record<string, MechanismSpring>;
   springAnchor?: Vec2 | null;
+  placementTool?: CreateTool | null;
+  springPlacement?: PendingSpring;
+  springSnapSteps?: number;
   joints: Record<string, Joint>;
   links: Record<string, Link>;
   bodies: Record<string, Body>;
@@ -82,9 +87,10 @@ export function render(
     frozenPts.delete(state.editingOutlineId);
   }
   drawMechanism(ctx, state.joints, state.links, state.bodies, state.outlines, state.sliders, state.colliders, state.selectedIds, state.hoveredId, state.camera.zoom, state.showLinks, state.baseBodyId, frozenPts);
-  drawSprings(ctx, state.springs, state.joints, state.links, state.camera.zoom, state.selectedIds, state.springAnchor, state.cursorWorld);
+  drawSprings(ctx, state.springs, state.joints, state.links, state.camera.zoom, state.selectedIds);
   drawLoads(ctx, state.forceAnalysis, state.joints, state.links, state.camera.zoom, state.showLoads, state.showReactions, state.showForceUnits);
   drawSensors(ctx, state.forceSensors, state.links, state.joints, state.camera.zoom, state.selectedIds);
+  drawPlacement(ctx, state.placementTool ?? null, state.springPlacement ?? null, state.cursorWorld, state.joints, state.links, state.camera.zoom, state.springSnapSteps ?? 10);
 
   drawPathTraces(ctx, state.pathTraces, state.camera.zoom);
 

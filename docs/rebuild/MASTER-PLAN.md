@@ -1,8 +1,9 @@
 # Linkage Studio Rebuild Master Plan
 
-Updated: 2026-11-19. Owner: Codex; product scope follows user direction.
-Current release work: **17.1.0**, visible selection toolbar and intersection-based
-CAD trim. See [v17.1-plan.md](v17.1-plan.md) and the active progress entry. Earlier
+Updated: 2026-12-06. Owner: Codex; product scope follows user direction.
+Current release work: **17.2.0**, consistent placement controls, attachment
+previews and dismissible contextual guidance. See [v17.2-plan.md](v17.2-plan.md).
+The earlier17.1.0 selection/trim release remains qualified. Earlier
 dated release scopes below are historical, not the current release identity.
 Historical stage summary: G0-G7 accepted; G8 code/browser/DXF checkpoint verified. User resumed
 remaining updates after 0.16.0-rebuild.1; G9 code/browser checkpoint verified,
@@ -19,6 +20,15 @@ G7: [tracing and model-load acceptance](evidence/g7/acceptance.md).
 G8: [versioned checkpoint and open target limits](evidence/g8/acceptance.md).
 
 ## Start Here Every Session
+
+### 17.2.0 Placement And Tool Guidance
+
+Local code/browser scope ACCEPTED. Dark contextual controls, visible
+spring/damper/torsion/sensor steps and shared attachment previews, plus reusable
+Tool help with per-topic durable dismissal and restore. New native checks cover
+desktop, tablet,834px iPad portrait and512x440 layouts. Frozen cumulative24/24,
+1037 domain/30 tooling and48 CAD parses PASS. Publication is pending; see
+[plan](v17.2-plan.md).
 
 ### 17.1.0 Selection Bar And CAD Trim
 
