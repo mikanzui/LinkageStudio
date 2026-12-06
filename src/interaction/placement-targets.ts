@@ -1,6 +1,7 @@
 import type { Joint, Link, SpringAnchor, Vec2, MechanismSpring } from '../types';
 import { hitTestJoint, hitTestLink } from './hit-test';
 import { torsionGeometry } from '../core/springs/spring-model';
+import { SPRING_DEFAULTS } from '../core/springs/spring-defaults';
 
 export function pickSpringAnchor(world: Vec2, joints: Record<string, Joint>, links: Record<string, Link>, zoom: number, divisions: number): SpringAnchor | null {
   if (!Number.isFinite(world.x) || !Number.isFinite(world.y) || !Number.isFinite(zoom) || zoom <= 0 || !Number.isInteger(divisions) || divisions < 2 || divisions > 1000) return null;
@@ -30,10 +31,8 @@ export function torsionLeg(pivotId: string, link: Link): SpringAnchor {
 export function createTorsionCandidate(pivotId: string, firstId: string, secondId: string, joints: Record<string, Joint>, links: Record<string, Link>): Omit<MechanismSpring, 'id'> | null {
   const first = links[firstId], second = links[secondId];
   if (!first?.jointIds.includes(pivotId) || !second?.jointIds.includes(pivotId)) return null;
-  const spring = { kind: 'torsional' as const, anchorA: torsionLeg(pivotId, first), anchorB: torsionLeg(pivotId, second), stiffness: 20, damping: 4, restLength: 0, prestressDelta: 0 };
+  const spring = { kind: 'torsional' as const, anchorA: torsionLeg(pivotId, first), anchorB: torsionLeg(pivotId, second), ...SPRING_DEFAULTS.torsional };
   const geometry = torsionGeometry({ ...spring, id: 'placement-preview' }, joints, links);
   if (!geometry) return null;
-  const { pivot, a, b } = geometry;
-  spring.restLength = Math.atan2((a.x - pivot.x) * (b.y - pivot.y) - (a.y - pivot.y) * (b.x - pivot.x), (a.x - pivot.x) * (b.x - pivot.x) + (a.y - pivot.y) * (b.y - pivot.y));
   return spring;
 }

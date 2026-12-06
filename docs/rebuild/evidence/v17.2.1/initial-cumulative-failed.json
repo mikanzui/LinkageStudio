@@ -1,0 +1,436 @@
+{
+  "output": "C:\\Users\\jaket\\Downloads\\Slinker160626update\\.rebuild.local\\evidence\\cumulative\\through-g10-YSniq7",
+  "sourceStart": {
+    "commit": "1e29c54ad37ba04ea09ec0c93c5281a4d8c836c7",
+    "sourceSha256": "620a540ac4097ae4948aa6318ecf4418d1b923221dd6e3296b34f9924ab44cb2",
+    "sourceFiles": 156,
+    "cloudBoundary": "mock",
+    "base": "/LinkageStudio/"
+  },
+  "sourceEnd": {
+    "commit": "1e29c54ad37ba04ea09ec0c93c5281a4d8c836c7",
+    "sourceSha256": "620a540ac4097ae4948aa6318ecf4418d1b923221dd6e3296b34f9924ab44cb2",
+    "sourceFiles": 156,
+    "cloudBoundary": "mock",
+    "base": "/LinkageStudio/"
+  },
+  "results": [
+    {
+      "gate": 10,
+      "script": "verify-g10-production.mjs",
+      "engine": "webkit",
+      "startedAt": "2026-12-06T18:13:21.953Z",
+      "finishedAt": "2026-12-06T18:13:42.597Z",
+      "exitCode": 0,
+      "passed": true,
+      "evidence": {
+        "output": "C:\\Users\\jaket\\Downloads\\Slinker160626update\\.rebuild.local\\evidence\\g10\\webkit-production-sZqd7V",
+        "passed": true
+      }
+    },
+    {
+      "gate": 10,
+      "script": "verify-g10-production.mjs",
+      "engine": "chromium",
+      "startedAt": "2026-12-06T18:13:42.599Z",
+      "finishedAt": "2026-12-06T18:14:00.540Z",
+      "exitCode": 0,
+      "passed": true,
+      "evidence": {
+        "output": "C:\\Users\\jaket\\Downloads\\Slinker160626update\\.rebuild.local\\evidence\\g10\\chromium-production-IeXzGA",
+        "passed": true
+      }
+    },
+    {
+      "gate": 1,
+      "script": "verify-g1-browser.mjs",
+      "engine": "webkit",
+      "startedAt": "2026-12-06T18:14:00.542Z",
+      "finishedAt": "2026-12-06T18:14:28.915Z",
+      "exitCode": 0,
+      "passed": true,
+      "evidence": {
+        "output": "C:\\Users\\jaket\\Downloads\\Slinker160626update\\.rebuild.local\\evidence\\g1\\browser-DfdO92",
+        "reportSha256": "b115b4facc5edf3122f273c31d05c4b082e71e16478aac494c07c0c00cb996b4",
+        "passed": true
+      }
+    },
+    {
+      "gate": 1,
+      "script": "verify-g1-browser.mjs",
+      "engine": "chromium",
+      "startedAt": "2026-12-06T18:14:28.916Z",
+      "finishedAt": "2026-12-06T18:14:42.722Z",
+      "exitCode": 0,
+      "passed": true,
+      "evidence": {
+        "output": "C:\\Users\\jaket\\Downloads\\Slinker160626update\\.rebuild.local\\evidence\\g1\\browser-SFQHlM",
+        "reportSha256": "364d4b81b35ff2aa592d856dbbdeabf2f705f277bdb26d4f3a8d66263a51d25a",
+        "passed": true
+      }
+    },
+    {
+      "gate": 2,
+      "script": "verify-g2-browser.mjs",
+      "engine": "webkit",
+      "startedAt": "2026-12-06T18:14:42.723Z",
+      "finishedAt": "2026-12-06T18:14:59.779Z",
+      "exitCode": 0,
+      "passed": true,
+      "evidence": {
+        "output": "C:\\Users\\jaket\\Downloads\\Slinker160626update\\.rebuild.local\\evidence\\g2\\webkit-iW60X5",
+        "passed": true
+      }
+    },
+    {
+      "gate": 2,
+      "script": "verify-g2-browser.mjs",
+      "engine": "chromium",
+      "startedAt": "2026-12-06T18:14:59.781Z",
+      "finishedAt": "2026-12-06T18:15:13.357Z",
+      "exitCode": 0,
+      "passed": true,
+      "evidence": {
+        "output": "C:\\Users\\jaket\\Downloads\\Slinker160626update\\.rebuild.local\\evidence\\g2\\chromium-VyuKAT",
+        "passed": true
+      }
+    },
+    {
+      "gate": 3,
+      "script": "verify-g3-browser.mjs",
+      "engine": "webkit",
+      "startedAt": "2026-12-06T18:15:13.358Z",
+      "finishedAt": "2026-12-06T18:15:50.041Z",
+      "exitCode": 0,
+      "passed": true,
+      "evidence": {
+        "output": "C:\\Users\\jaket\\Downloads\\Slinker160626update\\.rebuild.local\\evidence\\g3\\webkit-workflow-mQI09m",
+        "passed": true
+      }
+    },
+    {
+      "gate": 3,
+      "script": "verify-g3-browser.mjs",
+      "engine": "chromium",
+      "startedAt": "2026-12-06T18:15:50.042Z",
+      "finishedAt": "2026-12-06T18:17:20.802Z",
+      "exitCode": 0,
+      "passed": true,
+      "evidence": {
+        "output": "C:\\Users\\jaket\\Downloads\\Slinker160626update\\.rebuild.local\\evidence\\g3\\chromium-workflow-90Pkd6",
+        "passed": true
+      }
+    },
+    {
+      "gate": 4,
+      "script": "verify-g4-input.mjs",
+      "engine": "webkit",
+      "startedAt": "2026-12-06T18:17:20.803Z",
+      "finishedAt": "2026-12-06T18:17:24.440Z",
+      "exitCode": 0,
+      "passed": true,
+      "evidence": {
+        "output": "C:\\Users\\jaket\\Downloads\\Slinker160626update\\.rebuild.local\\evidence\\g4\\webkit-input-DNpaKx",
+        "results": [
+          {
+            "check": "trusted touch tap creates one joint",
+            "passed": true
+          },
+          {
+            "check": "DPR2 backing pixels match CSS-space input",
+            "passed": true,
+            "pixel": {
+              "width": 1832,
+              "height": 2562,
+              "cssWidth": 916,
+              "cssHeight": 1281,
+              "dpr": 2
+            }
+          },
+          {
+            "check": "Select on empty canvas never creates geometry",
+            "passed": true
+          },
+          {
+            "check": "trusted WebKit multi-pointer/pen dispatch unavailable; pure ownership tests cover code",
+            "passed": true,
+            "qualification": "limited"
+          },
+          {
+            "check": "box/lasso selection, body exclusion, keyboard panel resize and reset",
+            "passed": true
+          },
+          {
+            "check": "project-name Escape discards draft without blur commit",
+            "passed": true
+          },
+          {
+            "check": "Split View canvas/toolbars remain reachable",
+            "passed": true,
+            "split": {
+              "x": 54,
+              "y": 85,
+              "width": 404,
+              "height": 915
+            }
+          },
+          {
+            "check": "actual overlap click cycles; intervening hover never consumes click",
+            "passed": true
+          }
+        ],
+        "passed": true
+      }
+    },
+    {
+      "gate": 4,
+      "script": "verify-g4-input.mjs",
+      "engine": "chromium",
+      "startedAt": "2026-12-06T18:17:24.441Z",
+      "finishedAt": "2026-12-06T18:17:33.512Z",
+      "exitCode": 0,
+      "passed": true,
+      "evidence": {
+        "output": "C:\\Users\\jaket\\Downloads\\Slinker160626update\\.rebuild.local\\evidence\\g4\\chromium-input-Kh2dce",
+        "results": [
+          {
+            "check": "trusted touch tap creates one joint",
+            "passed": true
+          },
+          {
+            "check": "DPR2 backing pixels match CSS-space input",
+            "passed": true,
+            "pixel": {
+              "width": 1832,
+              "height": 2562,
+              "cssWidth": 916,
+              "cssHeight": 1281,
+              "dpr": 2
+            }
+          },
+          {
+            "check": "Select on empty canvas never creates geometry",
+            "passed": true
+          },
+          {
+            "check": "trusted touch cancel restores graph and history boundary; keyboard redo",
+            "passed": true
+          },
+          {
+            "check": "second finger rolls back document drag before pinch",
+            "passed": true
+          },
+          {
+            "check": "finger pan does not create geometry",
+            "passed": true
+          },
+          {
+            "check": "two-finger pinch keeps midpoint/world anchor stable",
+            "passed": true
+          },
+          {
+            "check": "trusted pen path ignores concurrent finger/palm without ending pen",
+            "passed": true
+          },
+          {
+            "check": "finger input resumes after pen release",
+            "passed": true
+          },
+          {
+            "check": "Escape cancels active captured mouse drag",
+            "passed": true
+          },
+          {
+            "check": "undo/redo during capture cancels first; no stale drag restoration",
+            "passed": true
+          },
+          {
+            "check": "native lost capture rolls back active drag",
+            "passed": true
+          },
+          {
+            "check": "orientation/container resize cancels active document drag",
+            "passed": true
+          },
+          {
+            "check": "box/lasso selection, body exclusion, keyboard panel resize and reset",
+            "passed": true
+          },
+          {
+            "check": "project-name Escape discards draft without blur commit",
+            "passed": true
+          },
+          {
+            "check": "Split View canvas/toolbars remain reachable",
+            "passed": true,
+            "split": {
+              "x": 54,
+              "y": 85,
+              "width": 404,
+              "height": 915
+            }
+          },
+          {
+            "check": "actual overlap click cycles; intervening hover never consumes click",
+            "passed": true
+          }
+        ],
+        "passed": true
+      }
+    },
+    {
+      "gate": 4,
+      "script": "verify-g4-bodies.mjs",
+      "engine": "webkit",
+      "startedAt": "2026-12-06T18:17:33.513Z",
+      "finishedAt": "2026-12-06T18:17:55.333Z",
+      "exitCode": 0,
+      "passed": true,
+      "evidence": {
+        "output": "C:\\Users\\jaket\\Downloads\\Slinker160626update\\.rebuild.local\\evidence\\g4\\bodies-dK6lUg",
+        "stableSource": true,
+        "passed": true
+      }
+    },
+    {
+      "gate": 4,
+      "script": "verify-g4-bodies.mjs",
+      "engine": "chromium",
+      "startedAt": "2026-12-06T18:17:55.334Z",
+      "finishedAt": "2026-12-06T18:18:04.754Z",
+      "exitCode": 0,
+      "passed": true,
+      "evidence": {
+        "output": "C:\\Users\\jaket\\Downloads\\Slinker160626update\\.rebuild.local\\evidence\\g4\\bodies-hiZiXj",
+        "stableSource": true,
+        "passed": true
+      }
+    },
+    {
+      "gate": 4,
+      "script": "verify-ui16-browser.mjs",
+      "engine": "webkit",
+      "startedAt": "2026-12-06T18:18:04.756Z",
+      "finishedAt": "2026-12-06T18:18:52.837Z",
+      "exitCode": 0,
+      "passed": true,
+      "evidence": {
+        "output": "C:\\Users\\jaket\\Downloads\\Slinker160626update\\.rebuild.local\\evidence\\ui16\\webkit-2wif2B",
+        "passed": true
+      }
+    },
+    {
+      "gate": 4,
+      "script": "verify-ui16-browser.mjs",
+      "engine": "chromium",
+      "startedAt": "2026-12-06T18:18:52.839Z",
+      "finishedAt": "2026-12-06T18:19:31.391Z",
+      "exitCode": 0,
+      "passed": true,
+      "evidence": {
+        "output": "C:\\Users\\jaket\\Downloads\\Slinker160626update\\.rebuild.local\\evidence\\ui16\\chromium-hpI4no",
+        "passed": true
+      }
+    },
+    {
+      "gate": 5,
+      "script": "verify-g5-browser.mjs",
+      "engine": "webkit",
+      "startedAt": "2026-12-06T18:19:31.393Z",
+      "finishedAt": "2026-12-06T18:26:26.388Z",
+      "exitCode": 0,
+      "passed": true,
+      "evidence": {
+        "output": "C:\\Users\\jaket\\Downloads\\Slinker160626update\\.rebuild.local\\evidence\\g5\\webkit-browser-OKo31f",
+        "stableSource": true,
+        "passed": true,
+        "gateAcceptance": false,
+        "results": [
+          {
+            "profile": "desktop",
+            "passed": true,
+            "failures": []
+          },
+          {
+            "profile": "tablet",
+            "passed": true,
+            "failures": []
+          }
+        ]
+      }
+    },
+    {
+      "gate": 5,
+      "script": "verify-g5-browser.mjs",
+      "engine": "chromium",
+      "startedAt": "2026-12-06T18:26:26.396Z",
+      "finishedAt": "2026-12-06T18:30:44.483Z",
+      "exitCode": 0,
+      "passed": true,
+      "evidence": {
+        "output": "C:\\Users\\jaket\\Downloads\\Slinker160626update\\.rebuild.local\\evidence\\g5\\chromium-browser-fkZMzB",
+        "stableSource": true,
+        "passed": true,
+        "gateAcceptance": false,
+        "results": [
+          {
+            "profile": "desktop",
+            "passed": true,
+            "failures": []
+          },
+          {
+            "profile": "tablet",
+            "passed": true,
+            "failures": []
+          }
+        ]
+      }
+    },
+    {
+      "gate": 6,
+      "script": "verify-g6-browser.mjs",
+      "engine": "webkit",
+      "startedAt": "2026-12-06T18:30:44.486Z",
+      "finishedAt": "2026-12-06T18:34:16.417Z",
+      "exitCode": 1,
+      "passed": false,
+      "evidence": {
+        "output": "C:\\Users\\jaket\\Downloads\\Slinker160626update\\.rebuild.local\\evidence\\g6\\webkit-browser-1g1rrB",
+        "stableSource": true,
+        "passed": false,
+        "gateAcceptance": false,
+        "results": [
+          {
+            "profile": "desktop",
+            "passed": false,
+            "failures": [
+              {
+                "name": "torsion-placement-properties-roundtrip-and-signed-motion",
+                "passed": false,
+                "elapsedMs": 7947,
+                "failure": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n... Skipped lines\n\n  {\n    baseBodyId: 'base',\n    bodies: {\n      armA: {\n        color: '#4caf50',\n...\n        prestressDelta: 0,\n+       restLength: 1.5707963267948966,\n-       restLength: 0.5,\n        stiffness: 8000\n      }\n    },\n    tracers: {}\n  }\n\n    at file:///C:/Users/jaket/Downloads/Slinker160626update/scripts/rebuild/verify-g6-browser.mjs:619:83\n    at check (file:///C:/Users/jaket/Downloads/Slinker160626update/scripts/rebuild/verify-g6-browser.mjs:132:7)\n    at async file:///C:/Users/jaket/Downloads/Slinker160626update/scripts/rebuild/verify-g6-browser.mjs:619:9\n    at async run (file:///C:/Users/jaket/Downloads/Slinker160626update/scripts/rebuild/verify-g6-browser.mjs:140:9)\n    at async file:///C:/Users/jaket/Downloads/Slinker160626update/scripts/rebuild/verify-g6-browser.mjs:587:7",
+                "classification": "assertion-needs-review"
+              }
+            ]
+          },
+          {
+            "profile": "tablet",
+            "passed": false,
+            "failures": [
+              {
+                "name": "torsion-placement-properties-roundtrip-and-signed-motion",
+                "passed": false,
+                "elapsedMs": 18520,
+                "failure": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n... Skipped lines\n\n  {\n    baseBodyId: 'base',\n    bodies: {\n      armA: {\n        color: '#4caf50',\n...\n        prestressDelta: 0,\n+       restLength: 1.5707963267948966,\n-       restLength: 0.5,\n        stiffness: 8000\n      }\n    },\n    tracers: {}\n  }\n\n    at file:///C:/Users/jaket/Downloads/Slinker160626update/scripts/rebuild/verify-g6-browser.mjs:619:83\n    at check (file:///C:/Users/jaket/Downloads/Slinker160626update/scripts/rebuild/verify-g6-browser.mjs:132:7)\n    at async file:///C:/Users/jaket/Downloads/Slinker160626update/scripts/rebuild/verify-g6-browser.mjs:619:9\n    at async run (file:///C:/Users/jaket/Downloads/Slinker160626update/scripts/rebuild/verify-g6-browser.mjs:140:9)\n    at async file:///C:/Users/jaket/Downloads/Slinker160626update/scripts/rebuild/verify-g6-browser.mjs:587:7",
+                "classification": "assertion-needs-review"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "plannedRuns": 24,
+  "abortedAfterFailure": true,
+  "passed": false
+}

@@ -1,5 +1,17 @@
 # Rebuild Progress Tracker
 
+## 17.2.1 Playground Defaults (Integration Checkpoint)
+
+User requests immediate effect from new components using Playground values.
+Implementation complete: linear1200/10/rest50; damper40 damping; torsion8000/3000/
+rest0.5rad. Shared placement/preview table; existing files and reattachment
+parameters unchanged.1060 domain and30 tooling tests PASS; lint/build/audit0 PASS.
+Initial cumulative caught a no-op anchor rest-reset bug; fixed and final G6 both
+engines/profiles PASS. Checkpoint accepted for the next sensor patch, not a full
+release gate. One combined final qualification/publication follows the new scope.
+No routine user QA unlock; no worker needed for defaults.
+See [plan](v17.2.1-defaults.md) and [qualification](evidence/v17.2.1/acceptance.md).
+
 ## 17.2.0 Placement And Contextual Guidance (Published)
 
 2026-12-06. User requests consistent dark placement UI, clearer mechanism/force

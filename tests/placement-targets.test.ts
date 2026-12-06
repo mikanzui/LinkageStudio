@@ -26,10 +26,10 @@ test('torsion candidates exclude hidden links and preserve endpoint order', () =
   assert.equal(pivotLinks('a',{...joints,c:{...joints.c,hidden:true}},links).length,1);
 });
 
-test('preview and commitment share torsion geometry eligibility and signed rest angle', () => {
+test('preview and commitment share torsion geometry eligibility and Playground rest preset', () => {
   const candidate=createTorsionCandidate('a','ab','ac',joints,links)!;
-  assert.equal(candidate.kind,'torsional');assert.equal(candidate.restLength,Math.PI/2);
-  assert.equal(createTorsionCandidate('a','ac','ab',joints,links)!.restLength,-Math.PI/2);
+  assert.equal(candidate.kind,'torsional');assert.equal(candidate.restLength,0.5);
+  assert.equal(createTorsionCandidate('a','ac','ab',joints,links)!.restLength,0.5);
   assert.equal(createTorsionCandidate('a','ab','ab',joints,links),null);
   const collapsed={...joints,b:{...joints.b,position:{x:0,y:0}}};
   assert.equal(pivotLinks('a',collapsed,links).length,1);

@@ -5,6 +5,7 @@ import { hitTestJoint, hitTestLink } from './hit-test';
 import { resolveSpringAnchor } from '../core/springs/spring-model';
 import { setProjectMessage } from '../document/project';
 import { pickSpringAnchor, pivotLinks, createTorsionCandidate } from './placement-targets';
+import { SPRING_DEFAULTS } from '../core/springs/spring-defaults';
 
 export function placeSpring(world: Vec2): boolean {
   const e = useEditorStore.getState(), m = useMechanismStore.getState();
@@ -36,8 +37,8 @@ export function placeSpring(world: Vec2): boolean {
       }
       const a = resolveSpringAnchor(pending.anchorA, m.joints, m.links), b = resolveSpringAnchor(anchor, m.joints, m.links);
       if (!a || !b || Math.hypot(b.x - a.x, b.y - a.y) < 1e-8) { setProjectMessage('Choose a different attachment for B.'); return true; }
-      spring = { kind: e.createTool === 'damper' ? 'damper' : 'linear', anchorA: pending.anchorA, anchorB: anchor,
-        stiffness: e.createTool === 'damper' ? 0 : 150, damping: 12, restLength: Math.hypot(b.x - a.x, b.y - a.y), prestressDelta: 0 };
+      const kind = e.createTool === 'damper' ? 'damper' : 'linear';
+      spring = { kind, anchorA: pending.anchorA, anchorB: anchor, ...SPRING_DEFAULTS[kind] };
     }
     let number = 1;
     const names = new Set(Object.values(m.springs).map(s => s.name));

@@ -1,5 +1,20 @@
 # Changelog
 
+## 17.2.1 - 2026-12-06
+
+- New linear springs use Playground crank-return settings: stiffness1200,
+  damping10 and rest length50. Dampers use carriage dashpot damping40. Torsion
+  springs use gripper settings: stiffness8000, damping3000 and rest angle0.5rad.
+- New springs no longer start automatically relaxed at the placement geometry.
+  All values remain editable; saved projects and existing parameters are unchanged.
+- Preview and placement share one default table. Added exact-example provenance,
+  placement/edit/history and immediate-motion tests at30/60/120Hz; retained native
+  cancellation, reattachment, explicit equilibrium and edited signed-motion tests.
+- Dampers still only resist motion. Fully constrained or equilibrium mechanisms
+  are not promised automatic movement. No solver, units or authentication change.
+- Fixed unchanged attachment selections resetting a custom rest value. Only actual
+  attachment changes recapture natural rest; added regressions for all three kinds.
+
 ## 17.2.0 - 2026-12-06
 
 - Matched contextual drawing/placement controls to the dark editor theme.

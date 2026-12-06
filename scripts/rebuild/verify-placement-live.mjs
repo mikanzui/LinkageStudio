@@ -8,7 +8,7 @@ const paths=resolveBrowserPaths(),engine=process.argv[2]??'chromium',url=process
 assert(['chromium','webkit'].includes(engine));
 const target=new URL(url);assert(target.href==='https://mikanzui.github.io/LinkageStudio/'||target.protocol==='http:'&&['localhost','127.0.0.1'].includes(target.hostname)&&target.pathname==='/LinkageStudio/');
 const pkg=JSON.parse(await readFile(join(paths.candidate,'package.json'),'utf8'));
-const parent=join(paths.local,'evidence/v17.2');await mkdir(parent,{recursive:true});const output=await mkdtemp(join(parent,engine+'-placement-'));
+const parent=join(paths.local,'evidence','v'+pkg.version);await mkdir(parent,{recursive:true});const output=await mkdtemp(join(parent,engine+'-placement-'));
 const browser=engine==='webkit'?await webkit.launch():await chromium.launch(process.argv.includes('--bundled-chromium')?{}:{channel:'chrome'});
 const results=[],qualifications=[];
 const key='slinker:tool-help:v1';
@@ -63,6 +63,7 @@ try {
    await activate(guide.getByRole('checkbox',{name:'Do not show this tool tip again',exact:true}));await activate(guide.getByRole('button',{name:'Dismiss tool tip',exact:true}));
    await stage('2Attachment B');await tap(300,200);
    const placed=await save('spring-after-guidance');const springs=Object.values(placed.springs);assert.equal(springs.length,1);assert.deepEqual(springs[0].anchorA,{type:'joint',jointId:'a'});assert.deepEqual(springs[0].anchorB,{type:'joint',jointId:'b'});
+   for(const [key,value] of Object.entries({stiffness:1200,damping:10,restLength:50,prestressDelta:0}))assert.equal(springs[0][key],value,'New linear Playground preset '+key);
    assert.deepEqual(placed.forceSensors,before.forceSensors);assert.equal(placed.writerVersion,pkg.version);
    await activate(button('Undo'));assert.deepEqual(graph(await save('spring-undo')),graph(before));await activate(button('Redo'));assert.deepEqual(graph(await save('spring-redo')),graph(placed));
    checks.push('Help dismissal preserves the partial attachment; one native spring placement, exact undo/redo and unchanged mechanics');
@@ -93,6 +94,7 @@ try {
    await activate(button('Previous placement step'));await stage('2First link');await tap(575,250);await stage('3Second link');
    await tap(575,250);await stage('3Second link');await activate(button('Cancel spring placement'));assert.deepEqual(graph(await save('cancelled-torsion')),graph(sensorBefore));
    await tap(500,250);await tap(575,250);await tap(500,325);const torsion=await save('torsion-placed');assert.equal(Object.values(torsion.springs)[0].kind,'torsional');
+   for(const [key,value] of Object.entries({stiffness:8000,damping:3000,restLength:0.5,prestressDelta:0}))assert.equal(Object.values(torsion.springs)[0][key],value,'New torsion Playground preset '+key);
    await activate(button('Spring properties'));await page.getByLabel('Spring name',{exact:true}).waitFor();await activate(button('Collapse panel'));
    await activate(button('Finish placement'));assert.equal(await button('Select').getAttribute('aria-pressed'),'true');assert.deepEqual(graph(await save('finished-placement')),graph(torsion));
    checks.push('Torsion shared-pivot validation, visible three-step order, Back, repeated-leg rejection and cancellation preserve history');

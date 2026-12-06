@@ -7,9 +7,10 @@ import { resolveBrowserPaths } from './source-paths.mjs';
 const paths = resolveBrowserPaths();
 const production = process.argv.includes('--production');
 const uiOnly = process.argv.includes('--ui16-only');
+const springsOnly = process.argv.includes('--springs-only');
 const bundled = process.argv.includes('--bundled-chromium');
-for (const flag of process.argv.slice(2)) if (!['--production','--ui16-only','--bundled-chromium'].includes(flag)) throw new Error('Unknown option: '+flag);
-if (production && uiOnly) throw new Error('Choose production or UI16 observation, not both');
+for (const flag of process.argv.slice(2)) if (!['--production','--ui16-only','--springs-only','--bundled-chromium'].includes(flag)) throw new Error('Unknown option: '+flag);
+if ([production,uiOnly,springsOnly].filter(Boolean).length > 1) throw new Error('Choose only one gate mode');
 if (bundled && !production) throw new Error('Bundled Chromium is qualified only for production smoke');
 const manifest = production ? { output: join(paths.candidate, 'dist'), sourceStart: { base: '/LinkageStudio/' } }
   : JSON.parse(await readFile(join(paths.local, 'current-gate-build.json'), 'utf8'));
@@ -33,7 +34,7 @@ try {
   }
   if (!ready) throw new Error('Preview readiness deadline exceeded');
   for (const engine of ['chromium', 'webkit']) {
-    for (const script of production ? ['verify-pages-live.mjs','verify-drawing-live.mjs','verify-placement-live.mjs'] : uiOnly ? ['verify-ui16-browser.mjs'] : ['verify-g5-browser.mjs', 'verify-g4-input.mjs']) {
+    for (const script of production ? ['verify-pages-live.mjs','verify-drawing-live.mjs','verify-placement-live.mjs'] : springsOnly ? ['verify-g6-browser.mjs'] : uiOnly ? ['verify-ui16-browser.mjs'] : ['verify-g5-browser.mjs', 'verify-g4-input.mjs']) {
       const child = spawn(process.execPath, [join(paths.root, 'scripts/rebuild', script), engine, url, ...(bundled ? ['--bundled-chromium'] : [])],
         { cwd: paths.root, windowsHide: true, stdio: 'inherit' });
       const code = await new Promise((resolve, reject) => { child.on('exit', resolve); child.on('error', reject); });

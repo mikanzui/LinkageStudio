@@ -455,19 +455,19 @@ try {
       await run('linear-damper-parameters-anchors-and-roundtrip', async () => {
         await openData();
         const linearId = await place('Linear spring', [{ x: 100, y: 180 }, { x: 320, y: 300 }]);
-        await check('linear-defaults-capture-current-rest', state => {
+        await check('linear-defaults-match-playground', state => {
           const s = state.graph.springs[linearId];
-          assert.equal(s.kind, 'linear'); assert.equal(s.stiffness, 150); assert.equal(s.damping, 12);
-          assert.equal(s.prestressDelta, 0); near(s.restLength, Math.hypot(220, 120), 'linear natural rest');
+          assert.equal(s.kind, 'linear'); assert.equal(s.stiffness, 1200); assert.equal(s.damping, 10);
+          assert.equal(s.prestressDelta, 0); near(s.restLength, 50, 'Playground crank-return rest');
           assert.deepEqual(s.anchorA, { type: 'joint', jointId: 'a' }); assert.deepEqual(s.anchorB, { type: 'joint', jointId: 'c' });
         });
         const damperId = await place('Damper', [{ x: 160, y: 180 }, { x: 280, y: 360 }]);
         await check('damper-defaults-link-and-world', state => {
           const s = state.graph.springs[damperId];
-          assert.equal(s.kind, 'damper'); assert.equal(s.stiffness, 0); assert.equal(s.damping, 12); assert.equal(s.prestressDelta, 0);
+          assert.equal(s.kind, 'damper'); assert.equal(s.stiffness, 0); assert.equal(s.damping, 40); assert.equal(s.prestressDelta, 0);
           assert.deepEqual(s.anchorA, { type: 'link', linkId: 'rod', t: .5 });
           assert.deepEqual(s.anchorB, { type: 'world', position: { x: 280, y: 360 } });
-          near(s.restLength, Math.hypot(120, 180), 'damper natural rest');
+          near(s.restLength, 0, 'Playground dashpot rest');
         });
         await openProperties(linearId);
         await edit('Spring motion stiffness', 210, g => assert.equal(g.springs[linearId].stiffness, 210));
@@ -568,6 +568,10 @@ try {
           assert(afterPixels.distinctColors > 1, 'Spring region is nonblank');
         }, { beforePixels, afterPixels });
         const metric = g => distance(resolve(g.springs[id].anchorA, g), resolve(g.springs[id].anchorB, g));
+        const defaults = await simulate('linear-playground-default-motion', metric);
+        await check('linear-default-contracts-without-parameter-edits', () => assert(defaults.some(s => s.value < 215)), { values: defaults.map(s => s.value) });
+        await openProperties(id);
+        await edit('Spring rest length', 220, g => assert.equal(g.springs[id].restLength, 220));
         const baseline = await simulate('linear-current-rest-baseline', metric);
         await check('linear-equilibrium-baseline', () => assert(baseline.every(s => Math.abs(s.value - 220) < .05)), { values: baseline.map(s => s.value) });
         await openProperties(id);
@@ -594,13 +598,15 @@ try {
         await page.keyboard.press('Escape');
         await check('torsion-partial-cancel', state => { assert.equal(state.editor.springPlacement, null); assert.deepEqual(graphOnly(state.graph), blank); });
         const id = await place('Torsion spring', [{ x: 100, y: 160 }, { x: 160, y: 160 }, { x: 100, y: 220 }]);
-        await check('torsion-current-signed-angle-and-defaults', state => {
+        await check('torsion-playground-defaults-and-signed-geometry', state => {
           const s = state.graph.springs[id]; assert.equal(s.kind, 'torsional');
           assert.deepEqual(s.anchorA, { type: 'link', linkId: 'legA', t: 0 });
           assert.deepEqual(s.anchorB, { type: 'link', linkId: 'legB', t: 0 });
-          near(s.restLength, Math.PI / 2, 'torsion rest'); near(signedAngle(state.graph, s), s.restLength, 'independent signed angle');
-          assert.equal(s.stiffness, 20); assert.equal(s.damping, 4); assert.equal(s.prestressDelta, 0);
+          near(s.restLength, 0.5, 'Playground torsion rest'); near(signedAngle(state.graph, s), Math.PI / 2, 'independent placement angle differs from rest');
+          assert.equal(s.stiffness, 8000); assert.equal(s.damping, 3000); assert.equal(s.prestressDelta, 0);
         });
+        const defaultMotion = await simulate('torsion-playground-default-motion', g => signedAngle(g, g.springs[id]));
+        await check('torsion-default-acts-without-parameter-edits', () => assert(defaultMotion.some(s => s.value < Math.PI / 2 - 0.025)), { values: defaultMotion.map(s => s.value) });
         await openProperties(id);
         await target(field('Attachment A link'), 'Torsion Attachment A link');
         await target(field('Attachment B link'), 'Torsion Attachment B link');

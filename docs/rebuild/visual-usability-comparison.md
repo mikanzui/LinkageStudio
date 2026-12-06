@@ -1,5 +1,15 @@
 # Visual And Usability Reference
 
+## 17.2.1 Default Mechanism Response
+
+C03/C08: same17.2 controls; editable values now start from the Playground preset.
+C06/C07: new springs have example rest values rather than zero initial strain;
+browser checks must prove movement before edits, preserve explicit equilibrium
+tests and check signed target motion. C11/C12: keep existing imports, undo/cancel
+and user-edited reattachment settings. No geometry/layout redesign. Help wording
+and four-profile card bounds remain checked. See [plan](v17.2.1-defaults.md).
+Qualification is running; this is not acceptance or physical-iPad certification.
+
 ## 17.2.0 Placement And Guidance
 
 C03/C05/C08: replace the white contextual strip with the editor's dark control

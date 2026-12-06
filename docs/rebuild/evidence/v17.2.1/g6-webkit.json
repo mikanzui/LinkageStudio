@@ -1,0 +1,2453 @@
+{
+  "startedAt": "2026-12-06T18:38:51.847Z",
+  "finishedAt": "2026-12-06T18:42:19.429Z",
+  "engine": "webkit",
+  "browser": "27.2",
+  "url": "http://127.0.0.1:50820/LinkageStudio/",
+  "harnessSha256": "e0eddfb1ad9d6218cf6f6d13b62a90ca85e66891110db334d051d0e1a0bbdf9a",
+  "sourceStart": {
+    "commit": "1e29c54ad37ba04ea09ec0c93c5281a4d8c836c7",
+    "sourceSha256": "5cfc5eb5e32f3ff876a317c2c8e4855b2e8e20988798d5f1be27528b55c214c0",
+    "sourceFiles": 156,
+    "cloudBoundary": "mock",
+    "base": "/LinkageStudio/"
+  },
+  "sourceEnd": {
+    "commit": "1e29c54ad37ba04ea09ec0c93c5281a4d8c836c7",
+    "sourceSha256": "5cfc5eb5e32f3ff876a317c2c8e4855b2e8e20988798d5f1be27528b55c214c0",
+    "sourceFiles": 156,
+    "cloudBoundary": "mock",
+    "base": "/LinkageStudio/"
+  },
+  "stableSource": true,
+  "results": [
+    {
+      "profile": {
+        "id": "desktop",
+        "width": 1440,
+        "height": 1000,
+        "touch": false,
+        "dpr": 1
+      },
+      "build": {
+        "id": "candidate",
+        "commit": "1e29c54ad37ba04ea09ec0c93c5281a4d8c836c7",
+        "sourceSha256": "5cfc5eb5e32f3ff876a317c2c8e4855b2e8e20988798d5f1be27528b55c214c0",
+        "sourceFiles": 156,
+        "cloudBoundary": "mock",
+        "base": "/LinkageStudio/"
+      },
+      "steps": [
+        {
+          "name": "expanded-collapsed-and-split-view-controls",
+          "passed": true,
+          "elapsedMs": 3591
+        },
+        {
+          "name": "first-anchor-cancel-and-history",
+          "passed": true,
+          "elapsedMs": 4661
+        },
+        {
+          "name": "linear-damper-parameters-anchors-and-roundtrip",
+          "passed": true,
+          "elapsedMs": 15700
+        },
+        {
+          "name": "linear-restoring-motion-and-visible-spring",
+          "passed": true,
+          "elapsedMs": 12996
+        },
+        {
+          "name": "torsion-placement-properties-roundtrip-and-signed-motion",
+          "passed": true,
+          "elapsedMs": 23840
+        },
+        {
+          "name": "console-and-trusted-input-health",
+          "passed": true,
+          "elapsedMs": 223
+        }
+      ],
+      "checks": [
+        {
+          "name": "observer-and-dpr-contract",
+          "passed": true
+        },
+        {
+          "name": "canvas-dpr",
+          "passed": true
+        },
+        {
+          "name": "opened-through-chooser",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "named-tool-active-without-edit",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "named-tool-active-without-edit",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "named-tool-active-without-edit",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "named-tool-active-without-edit",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "named-tool-active-without-edit",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "named-tool-active-without-edit",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "split-view-valid-draft",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "split-view-cancel-no-edit",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "split-view-valid-draft",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "split-view-cancel-no-edit",
+          "passed": true
+        },
+        {
+          "name": "opened-through-chooser",
+          "passed": true
+        },
+        {
+          "name": "split-view-valid-draft",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "split-view-cancel-no-edit",
+          "passed": true
+        },
+        {
+          "name": "opened-through-chooser",
+          "passed": true
+        },
+        {
+          "name": "incomplete-placement-no-entity",
+          "passed": true
+        },
+        {
+          "name": "placement-atomic",
+          "passed": true
+        },
+        {
+          "name": "placement-one-undo",
+          "passed": true
+        },
+        {
+          "name": "placement-redo",
+          "passed": true
+        },
+        {
+          "name": "first-anchor-pending",
+          "passed": true
+        },
+        {
+          "name": "cancel-no-entities",
+          "passed": true
+        },
+        {
+          "name": "cancel-no-history-entry",
+          "passed": true
+        },
+        {
+          "name": "cancel-history-redo",
+          "passed": true
+        },
+        {
+          "name": "first-anchor-pending",
+          "passed": true
+        },
+        {
+          "name": "cancel-no-entities",
+          "passed": true
+        },
+        {
+          "name": "cancel-no-history-entry",
+          "passed": true
+        },
+        {
+          "name": "cancel-history-redo",
+          "passed": true
+        },
+        {
+          "name": "native-drag-cancel-restores-graph",
+          "passed": true
+        },
+        {
+          "name": "opened-through-chooser",
+          "passed": true
+        },
+        {
+          "name": "incomplete-placement-no-entity",
+          "passed": true
+        },
+        {
+          "name": "placement-atomic",
+          "passed": true
+        },
+        {
+          "name": "placement-one-undo",
+          "passed": true
+        },
+        {
+          "name": "placement-redo",
+          "passed": true
+        },
+        {
+          "name": "linear-defaults-match-playground",
+          "passed": true
+        },
+        {
+          "name": "incomplete-placement-no-entity",
+          "passed": true
+        },
+        {
+          "name": "placement-atomic",
+          "passed": true
+        },
+        {
+          "name": "placement-one-undo",
+          "passed": true
+        },
+        {
+          "name": "placement-redo",
+          "passed": true
+        },
+        {
+          "name": "damper-defaults-link-and-world",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-preserves-graph",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-no-history",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-redo",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-preserves-graph",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-no-history",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-redo",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-preserves-graph",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-no-history",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-redo",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-preserves-graph",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-no-history",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-redo",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-preserves-graph",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-no-history",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-redo",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-preserves-graph",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-no-history",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-redo",
+          "passed": true
+        },
+        {
+          "name": "attachment-joint-selector",
+          "passed": true
+        },
+        {
+          "name": "attachment-selector-one-undo",
+          "passed": true
+        },
+        {
+          "name": "attachment-joint-selector",
+          "passed": true
+        },
+        {
+          "name": "attachment-selector-one-undo",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-preserves-graph",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-no-history",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-redo",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "reattach-pending-id",
+          "passed": true
+        },
+        {
+          "name": "reattach-preserves-identity-and-parameters",
+          "passed": true
+        },
+        {
+          "name": "reattach-one-undo",
+          "passed": true
+        },
+        {
+          "name": "damper-fields",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "delete-spring-only",
+          "passed": true
+        },
+        {
+          "name": "delete-one-undo",
+          "passed": true
+        },
+        {
+          "name": "download-completed",
+          "passed": true
+        },
+        {
+          "name": "saved-complete-springs-and-metadata",
+          "passed": true
+        },
+        {
+          "name": "opened-through-chooser",
+          "passed": true
+        },
+        {
+          "name": "opened-through-chooser",
+          "passed": true
+        },
+        {
+          "name": "reopened-complete-springs",
+          "passed": true
+        },
+        {
+          "name": "download-completed",
+          "passed": true
+        },
+        {
+          "name": "second-save-preserves-metadata-and-graph",
+          "passed": true
+        },
+        {
+          "name": "invalid-import-atomic-graph-preserved",
+          "passed": true
+        },
+        {
+          "name": "opened-through-chooser",
+          "passed": true
+        },
+        {
+          "name": "incomplete-placement-no-entity",
+          "passed": true
+        },
+        {
+          "name": "placement-atomic",
+          "passed": true
+        },
+        {
+          "name": "placement-one-undo",
+          "passed": true
+        },
+        {
+          "name": "placement-redo",
+          "passed": true
+        },
+        {
+          "name": "spring-rendered-pixels",
+          "passed": true
+        },
+        {
+          "name": "motion-samples-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-time-and-graph",
+          "passed": true
+        },
+        {
+          "name": "create-exact-restore",
+          "passed": true
+        },
+        {
+          "name": "linear-default-contracts-without-parameter-edits",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "motion-samples-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-time-and-graph",
+          "passed": true
+        },
+        {
+          "name": "create-exact-restore",
+          "passed": true
+        },
+        {
+          "name": "linear-equilibrium-baseline",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "motion-samples-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-time-and-graph",
+          "passed": true
+        },
+        {
+          "name": "create-exact-restore",
+          "passed": true
+        },
+        {
+          "name": "linear-signed-restoring-toward-target",
+          "passed": true
+        },
+        {
+          "name": "opened-through-chooser",
+          "passed": true
+        },
+        {
+          "name": "torsion-rejects-repeated-leg",
+          "passed": true
+        },
+        {
+          "name": "torsion-partial-cancel",
+          "passed": true
+        },
+        {
+          "name": "incomplete-placement-no-entity",
+          "passed": true
+        },
+        {
+          "name": "incomplete-placement-no-entity",
+          "passed": true
+        },
+        {
+          "name": "placement-atomic",
+          "passed": true
+        },
+        {
+          "name": "placement-one-undo",
+          "passed": true
+        },
+        {
+          "name": "placement-redo",
+          "passed": true
+        },
+        {
+          "name": "torsion-playground-defaults-and-signed-geometry",
+          "passed": true
+        },
+        {
+          "name": "motion-samples-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-time-and-graph",
+          "passed": true
+        },
+        {
+          "name": "create-exact-restore",
+          "passed": true
+        },
+        {
+          "name": "torsion-default-acts-without-parameter-edits",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "torsion-invalid-same-leg-edit-preserves-graph",
+          "passed": true
+        },
+        {
+          "name": "torsion-invalid-pivot-edit-preserves-graph",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "valid-spring-edit-clears-old-input-error",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-preserves-graph",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-no-history",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-redo",
+          "passed": true
+        },
+        {
+          "name": "torsion-reattach-reversed-order-natural-rest",
+          "passed": true
+        },
+        {
+          "name": "torsion-reattach-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "motion-samples-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-time-and-graph",
+          "passed": true
+        },
+        {
+          "name": "create-exact-restore",
+          "passed": true
+        },
+        {
+          "name": "torsion-equilibrium-baseline",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "motion-samples-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-time-and-graph",
+          "passed": true
+        },
+        {
+          "name": "create-exact-restore",
+          "passed": true
+        },
+        {
+          "name": "torsion-signed-motion-toward-60-not-displacement-only",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "motion-samples-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-time-and-graph",
+          "passed": true
+        },
+        {
+          "name": "create-exact-restore",
+          "passed": true
+        },
+        {
+          "name": "torsion-signed-motion-reverses-toward-120",
+          "passed": true
+        },
+        {
+          "name": "download-completed",
+          "passed": true
+        },
+        {
+          "name": "torsion-download-graph",
+          "passed": true
+        },
+        {
+          "name": "opened-through-chooser",
+          "passed": true
+        },
+        {
+          "name": "opened-through-chooser",
+          "passed": true
+        },
+        {
+          "name": "torsion-reopen-graph",
+          "passed": true
+        },
+        {
+          "name": "console-and-trusted-input",
+          "passed": true
+        }
+      ],
+      "errors": [],
+      "targets": [
+        {
+          "label": "collapsed Linear spring",
+          "x": 17.5,
+          "y": 347,
+          "width": 28,
+          "height": 26,
+          "reachable": true,
+          "hit": "svg",
+          "coarse": false
+        },
+        {
+          "label": "collapsed Damper",
+          "x": 17.5,
+          "y": 420,
+          "width": 28,
+          "height": 26,
+          "reachable": true,
+          "hit": "svg",
+          "coarse": false
+        },
+        {
+          "label": "collapsed Torsion spring",
+          "x": 17.5,
+          "y": 448,
+          "width": 28,
+          "height": 26,
+          "reachable": true,
+          "hit": "line",
+          "coarse": false
+        },
+        {
+          "label": "expanded Linear spring",
+          "x": 69.5,
+          "y": 459.5,
+          "width": 123,
+          "height": 31,
+          "reachable": true,
+          "hit": "SPAN",
+          "coarse": false
+        },
+        {
+          "label": "expanded Damper",
+          "x": 69.5,
+          "y": 492.5,
+          "width": 123,
+          "height": 31,
+          "reachable": true,
+          "hit": "SPAN",
+          "coarse": false
+        },
+        {
+          "label": "expanded Torsion spring",
+          "x": 69.5,
+          "y": 525.5,
+          "width": 123,
+          "height": 31,
+          "reachable": true,
+          "hit": "SPAN",
+          "coarse": false
+        },
+        {
+          "label": "512px Linear spring snap",
+          "x": 449.4375,
+          "y": 84,
+          "width": 88,
+          "height": 26,
+          "reachable": true,
+          "hit": "INPUT",
+          "coarse": false
+        },
+        {
+          "label": "512px Linear spring cancel",
+          "x": 414,
+          "y": 124,
+          "width": 32,
+          "height": 32,
+          "reachable": true,
+          "hit": "path",
+          "coarse": false
+        },
+        {
+          "label": "512px Damper snap",
+          "x": 422.390625,
+          "y": 84,
+          "width": 88,
+          "height": 26,
+          "reachable": true,
+          "hit": "INPUT",
+          "coarse": false
+        },
+        {
+          "label": "512px Damper cancel",
+          "x": 414,
+          "y": 124,
+          "width": 32,
+          "height": 32,
+          "reachable": true,
+          "hit": "path",
+          "coarse": false
+        },
+        {
+          "label": "512px Torsion spring cancel",
+          "x": 414,
+          "y": 114,
+          "width": 32,
+          "height": 32,
+          "reachable": true,
+          "hit": "path",
+          "coarse": false
+        },
+        {
+          "label": "Attachment A link",
+          "x": 1324.15625,
+          "y": 380.5,
+          "width": 211.6875,
+          "height": 31,
+          "reachable": true,
+          "hit": "SELECT",
+          "coarse": false
+        },
+        {
+          "label": "Reattach spring",
+          "x": 1208,
+          "y": 580,
+          "width": 34,
+          "height": 30,
+          "reachable": true,
+          "hit": "svg",
+          "coarse": false
+        },
+        {
+          "label": "Delete spring",
+          "x": 1248,
+          "y": 580,
+          "width": 34,
+          "height": 30,
+          "reachable": true,
+          "hit": "svg",
+          "coarse": false
+        },
+        {
+          "label": "Torsion Attachment A link",
+          "x": 1324.15625,
+          "y": 298.5,
+          "width": 211.6875,
+          "height": 31,
+          "reachable": true,
+          "hit": "SELECT",
+          "coarse": false
+        },
+        {
+          "label": "Torsion Attachment B link",
+          "x": 1324.15625,
+          "y": 403.5,
+          "width": 211.6875,
+          "height": 31,
+          "reachable": true,
+          "hit": "SELECT",
+          "coarse": false
+        },
+        {
+          "label": "Torsion Attachment A endpoint",
+          "x": 1337.390625,
+          "y": 335.5,
+          "width": 185.21875,
+          "height": 31,
+          "reachable": true,
+          "hit": "SELECT",
+          "coarse": false
+        },
+        {
+          "label": "Torsion Attachment B endpoint",
+          "x": 1337.390625,
+          "y": 440.5,
+          "width": 185.21875,
+          "height": 31,
+          "reachable": true,
+          "hit": "SELECT",
+          "coarse": false
+        }
+      ],
+      "passed": true,
+      "input": "Native mouse and keyboard",
+      "comparisons": [
+        "C03",
+        "C06",
+        "C08",
+        "C10",
+        "C11",
+        "C12",
+        "C13"
+      ],
+      "screens": [
+        "S02",
+        "S03",
+        "S07",
+        "S09",
+        "S10"
+      ]
+    },
+    {
+      "profile": {
+        "id": "tablet",
+        "width": 1024,
+        "height": 1366,
+        "touch": true,
+        "dpr": 2
+      },
+      "build": {
+        "id": "candidate",
+        "commit": "1e29c54ad37ba04ea09ec0c93c5281a4d8c836c7",
+        "sourceSha256": "5cfc5eb5e32f3ff876a317c2c8e4855b2e8e20988798d5f1be27528b55c214c0",
+        "sourceFiles": 156,
+        "cloudBoundary": "mock",
+        "base": "/LinkageStudio/"
+      },
+      "steps": [
+        {
+          "name": "expanded-collapsed-and-split-view-controls",
+          "passed": true,
+          "elapsedMs": 10490
+        },
+        {
+          "name": "first-anchor-cancel-and-history",
+          "passed": true,
+          "elapsedMs": 11007
+        },
+        {
+          "name": "linear-damper-parameters-anchors-and-roundtrip",
+          "passed": true,
+          "elapsedMs": 45191
+        },
+        {
+          "name": "linear-restoring-motion-and-visible-spring",
+          "passed": true,
+          "elapsedMs": 22791
+        },
+        {
+          "name": "torsion-placement-properties-roundtrip-and-signed-motion",
+          "passed": true,
+          "elapsedMs": 49831
+        },
+        {
+          "name": "console-and-trusted-input-health",
+          "passed": true,
+          "elapsedMs": 608
+        }
+      ],
+      "checks": [
+        {
+          "name": "observer-and-dpr-contract",
+          "passed": true
+        },
+        {
+          "name": "canvas-dpr",
+          "passed": true
+        },
+        {
+          "name": "opened-through-chooser",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "named-tool-active-without-edit",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "named-tool-active-without-edit",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "named-tool-active-without-edit",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "named-tool-active-without-edit",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "named-tool-active-without-edit",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "named-tool-active-without-edit",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "split-view-valid-draft",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "split-view-cancel-no-edit",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "split-view-valid-draft",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "split-view-cancel-no-edit",
+          "passed": true
+        },
+        {
+          "name": "opened-through-chooser",
+          "passed": true
+        },
+        {
+          "name": "split-view-valid-draft",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "split-view-cancel-no-edit",
+          "passed": true
+        },
+        {
+          "name": "opened-through-chooser",
+          "passed": true
+        },
+        {
+          "name": "incomplete-placement-no-entity",
+          "passed": true
+        },
+        {
+          "name": "placement-atomic",
+          "passed": true
+        },
+        {
+          "name": "placement-one-undo",
+          "passed": true
+        },
+        {
+          "name": "placement-redo",
+          "passed": true
+        },
+        {
+          "name": "first-anchor-pending",
+          "passed": true
+        },
+        {
+          "name": "cancel-no-entities",
+          "passed": true
+        },
+        {
+          "name": "cancel-no-history-entry",
+          "passed": true
+        },
+        {
+          "name": "cancel-history-redo",
+          "passed": true
+        },
+        {
+          "name": "first-anchor-pending",
+          "passed": true
+        },
+        {
+          "name": "cancel-no-entities",
+          "passed": true
+        },
+        {
+          "name": "cancel-no-history-entry",
+          "passed": true
+        },
+        {
+          "name": "cancel-history-redo",
+          "passed": true
+        },
+        {
+          "name": "native-drag-cancel-restores-graph",
+          "passed": true
+        },
+        {
+          "name": "opened-through-chooser",
+          "passed": true
+        },
+        {
+          "name": "incomplete-placement-no-entity",
+          "passed": true
+        },
+        {
+          "name": "placement-atomic",
+          "passed": true
+        },
+        {
+          "name": "placement-one-undo",
+          "passed": true
+        },
+        {
+          "name": "placement-redo",
+          "passed": true
+        },
+        {
+          "name": "linear-defaults-match-playground",
+          "passed": true
+        },
+        {
+          "name": "incomplete-placement-no-entity",
+          "passed": true
+        },
+        {
+          "name": "placement-atomic",
+          "passed": true
+        },
+        {
+          "name": "placement-one-undo",
+          "passed": true
+        },
+        {
+          "name": "placement-redo",
+          "passed": true
+        },
+        {
+          "name": "damper-defaults-link-and-world",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-preserves-graph",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-no-history",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-redo",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-preserves-graph",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-no-history",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-redo",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-preserves-graph",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-no-history",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-redo",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-preserves-graph",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-no-history",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-redo",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-preserves-graph",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-no-history",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-redo",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-preserves-graph",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-no-history",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-redo",
+          "passed": true
+        },
+        {
+          "name": "attachment-joint-selector",
+          "passed": true
+        },
+        {
+          "name": "attachment-selector-one-undo",
+          "passed": true
+        },
+        {
+          "name": "attachment-joint-selector",
+          "passed": true
+        },
+        {
+          "name": "attachment-selector-one-undo",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-preserves-graph",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-no-history",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-redo",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "reattach-pending-id",
+          "passed": true
+        },
+        {
+          "name": "reattach-preserves-identity-and-parameters",
+          "passed": true
+        },
+        {
+          "name": "reattach-one-undo",
+          "passed": true
+        },
+        {
+          "name": "damper-fields",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "delete-spring-only",
+          "passed": true
+        },
+        {
+          "name": "delete-one-undo",
+          "passed": true
+        },
+        {
+          "name": "download-completed",
+          "passed": true
+        },
+        {
+          "name": "saved-complete-springs-and-metadata",
+          "passed": true
+        },
+        {
+          "name": "opened-through-chooser",
+          "passed": true
+        },
+        {
+          "name": "opened-through-chooser",
+          "passed": true
+        },
+        {
+          "name": "reopened-complete-springs",
+          "passed": true
+        },
+        {
+          "name": "download-completed",
+          "passed": true
+        },
+        {
+          "name": "second-save-preserves-metadata-and-graph",
+          "passed": true
+        },
+        {
+          "name": "invalid-import-atomic-graph-preserved",
+          "passed": true
+        },
+        {
+          "name": "opened-through-chooser",
+          "passed": true
+        },
+        {
+          "name": "incomplete-placement-no-entity",
+          "passed": true
+        },
+        {
+          "name": "placement-atomic",
+          "passed": true
+        },
+        {
+          "name": "placement-one-undo",
+          "passed": true
+        },
+        {
+          "name": "placement-redo",
+          "passed": true
+        },
+        {
+          "name": "spring-rendered-pixels",
+          "passed": true
+        },
+        {
+          "name": "motion-samples-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-time-and-graph",
+          "passed": true
+        },
+        {
+          "name": "create-exact-restore",
+          "passed": true
+        },
+        {
+          "name": "linear-default-contracts-without-parameter-edits",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "motion-samples-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-time-and-graph",
+          "passed": true
+        },
+        {
+          "name": "create-exact-restore",
+          "passed": true
+        },
+        {
+          "name": "linear-equilibrium-baseline",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "motion-samples-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-time-and-graph",
+          "passed": true
+        },
+        {
+          "name": "create-exact-restore",
+          "passed": true
+        },
+        {
+          "name": "linear-signed-restoring-toward-target",
+          "passed": true
+        },
+        {
+          "name": "opened-through-chooser",
+          "passed": true
+        },
+        {
+          "name": "torsion-rejects-repeated-leg",
+          "passed": true
+        },
+        {
+          "name": "torsion-partial-cancel",
+          "passed": true
+        },
+        {
+          "name": "incomplete-placement-no-entity",
+          "passed": true
+        },
+        {
+          "name": "incomplete-placement-no-entity",
+          "passed": true
+        },
+        {
+          "name": "placement-atomic",
+          "passed": true
+        },
+        {
+          "name": "placement-one-undo",
+          "passed": true
+        },
+        {
+          "name": "placement-redo",
+          "passed": true
+        },
+        {
+          "name": "torsion-playground-defaults-and-signed-geometry",
+          "passed": true
+        },
+        {
+          "name": "motion-samples-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-time-and-graph",
+          "passed": true
+        },
+        {
+          "name": "create-exact-restore",
+          "passed": true
+        },
+        {
+          "name": "torsion-default-acts-without-parameter-edits",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "target-hit-reachability",
+          "passed": true
+        },
+        {
+          "name": "torsion-invalid-same-leg-edit-preserves-graph",
+          "passed": true
+        },
+        {
+          "name": "torsion-invalid-pivot-edit-preserves-graph",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "valid-spring-edit-clears-old-input-error",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-preserves-graph",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-no-history",
+          "passed": true
+        },
+        {
+          "name": "invalid-or-escaped-field-redo",
+          "passed": true
+        },
+        {
+          "name": "torsion-reattach-reversed-order-natural-rest",
+          "passed": true
+        },
+        {
+          "name": "torsion-reattach-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "motion-samples-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-time-and-graph",
+          "passed": true
+        },
+        {
+          "name": "create-exact-restore",
+          "passed": true
+        },
+        {
+          "name": "torsion-equilibrium-baseline",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "motion-samples-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-time-and-graph",
+          "passed": true
+        },
+        {
+          "name": "create-exact-restore",
+          "passed": true
+        },
+        {
+          "name": "torsion-signed-motion-toward-60-not-displacement-only",
+          "passed": true
+        },
+        {
+          "name": "field-draft-isolated",
+          "passed": true
+        },
+        {
+          "name": "field-commit",
+          "passed": true
+        },
+        {
+          "name": "field-one-undo",
+          "passed": true
+        },
+        {
+          "name": "field-redo",
+          "passed": true
+        },
+        {
+          "name": "motion-samples-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-time-and-graph",
+          "passed": true
+        },
+        {
+          "name": "create-exact-restore",
+          "passed": true
+        },
+        {
+          "name": "torsion-signed-motion-reverses-toward-120",
+          "passed": true
+        },
+        {
+          "name": "download-completed",
+          "passed": true
+        },
+        {
+          "name": "torsion-download-graph",
+          "passed": true
+        },
+        {
+          "name": "opened-through-chooser",
+          "passed": true
+        },
+        {
+          "name": "opened-through-chooser",
+          "passed": true
+        },
+        {
+          "name": "torsion-reopen-graph",
+          "passed": true
+        },
+        {
+          "name": "console-and-trusted-input",
+          "passed": true
+        }
+      ],
+      "errors": [],
+      "targets": [
+        {
+          "label": "collapsed Linear spring",
+          "x": 26.5,
+          "y": 527,
+          "width": 44,
+          "height": 44,
+          "reachable": true,
+          "hit": "svg",
+          "coarse": true
+        },
+        {
+          "label": "collapsed Damper",
+          "x": 26.5,
+          "y": 630,
+          "width": 44,
+          "height": 44,
+          "reachable": true,
+          "hit": "svg",
+          "coarse": true
+        },
+        {
+          "label": "collapsed Torsion spring",
+          "x": 26.5,
+          "y": 676,
+          "width": 44,
+          "height": 44,
+          "reachable": true,
+          "hit": "line",
+          "coarse": true
+        },
+        {
+          "label": "expanded Linear spring",
+          "x": 69.5,
+          "y": 597,
+          "width": 123,
+          "height": 44,
+          "reachable": true,
+          "hit": "SPAN",
+          "coarse": true
+        },
+        {
+          "label": "expanded Damper",
+          "x": 69.5,
+          "y": 643,
+          "width": 123,
+          "height": 44,
+          "reachable": true,
+          "hit": "SPAN",
+          "coarse": true
+        },
+        {
+          "label": "expanded Torsion spring",
+          "x": 69.5,
+          "y": 689,
+          "width": 123,
+          "height": 44,
+          "reachable": true,
+          "hit": "SPAN",
+          "coarse": true
+        },
+        {
+          "label": "512px Linear spring snap",
+          "x": 449.4375,
+          "y": 113,
+          "width": 88,
+          "height": 44,
+          "reachable": true,
+          "hit": "INPUT",
+          "coarse": true
+        },
+        {
+          "label": "512px Linear spring cancel",
+          "x": 384,
+          "y": 167,
+          "width": 44,
+          "height": 44,
+          "reachable": true,
+          "hit": "path",
+          "coarse": true
+        },
+        {
+          "label": "512px Damper snap",
+          "x": 422.390625,
+          "y": 113,
+          "width": 88,
+          "height": 44,
+          "reachable": true,
+          "hit": "INPUT",
+          "coarse": true
+        },
+        {
+          "label": "512px Damper cancel",
+          "x": 384,
+          "y": 167,
+          "width": 44,
+          "height": 44,
+          "reachable": true,
+          "hit": "path",
+          "coarse": true
+        },
+        {
+          "label": "512px Torsion spring cancel",
+          "x": 384,
+          "y": 141,
+          "width": 44,
+          "height": 44,
+          "reachable": true,
+          "hit": "path",
+          "coarse": true
+        },
+        {
+          "label": "Attachment A link",
+          "x": 908.15625,
+          "y": 564,
+          "width": 211.6875,
+          "height": 44,
+          "reachable": true,
+          "hit": "SELECT",
+          "coarse": true
+        },
+        {
+          "label": "Reattach spring",
+          "x": 797,
+          "y": 859,
+          "width": 44,
+          "height": 44,
+          "reachable": true,
+          "hit": "svg",
+          "coarse": true
+        },
+        {
+          "label": "Delete spring",
+          "x": 847,
+          "y": 859,
+          "width": 44,
+          "height": 44,
+          "reachable": true,
+          "hit": "path",
+          "coarse": true
+        },
+        {
+          "label": "Torsion Attachment A link",
+          "x": 908.15625,
+          "y": 457,
+          "width": 211.6875,
+          "height": 44,
+          "reachable": true,
+          "hit": "SELECT",
+          "coarse": true
+        },
+        {
+          "label": "Torsion Attachment B link",
+          "x": 908.15625,
+          "y": 588,
+          "width": 211.6875,
+          "height": 44,
+          "reachable": true,
+          "hit": "SELECT",
+          "coarse": true
+        },
+        {
+          "label": "Torsion Attachment A endpoint",
+          "x": 921.390625,
+          "y": 507,
+          "width": 185.21875,
+          "height": 44,
+          "reachable": true,
+          "hit": "SELECT",
+          "coarse": true
+        },
+        {
+          "label": "Torsion Attachment B endpoint",
+          "x": 921.390625,
+          "y": 638,
+          "width": 185.21875,
+          "height": 44,
+          "reachable": true,
+          "hit": "SELECT",
+          "coarse": true
+        }
+      ],
+      "passed": true,
+      "input": "Trusted WebKit UI/canvas taps; native mouse canvas cancellation drag",
+      "comparisons": [
+        "C03",
+        "C06",
+        "C08",
+        "C10",
+        "C11",
+        "C12",
+        "C13"
+      ],
+      "screens": [
+        "S02",
+        "S03",
+        "S07",
+        "S09",
+        "S10"
+      ]
+    }
+  ],
+  "passed": true,
+  "gateAcceptance": false,
+  "physicalIPadVerified": false,
+  "usage": "unknown",
+  "limits": [
+    "Harness-only evidence; lead owns integration, cumulative G1-G5, domain/stress/anchor-remap/mirror qualification and gate acceptance.",
+    "Physical iPad/Safari/Home Screen/Apple Pencil/VoiceOver unavailable; no actual-device certification.",
+    "WebKit exposes trusted taps but no trusted touch drag/cancel injection here; canvas cancellation drag uses native mouse/Escape.",
+    "Chromium uses single-touch with 300ms held before drag release; rapid native flick limitation not certified resolved.",
+    "Spring coefficients qualify motion direction/restoring behavior, not SI accuracy or engineering force calibration.",
+    "Damper placement/edit/persistence are covered; dissipative power/stiffness/timestep extremes remain lead domain checks."
+  ]
+}

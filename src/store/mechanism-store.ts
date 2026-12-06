@@ -12,7 +12,7 @@ import { compileMechanism, snapshotMechanism } from '../core/compile-mechanism';
 import { resolveFrozenOutlines } from '../core/frozen-outlines';
 import type { MechanismSpring, ForceSensor } from '../types';
 import { remapSensorLinks } from '../core/sensor-links';
-import { remapSpringAnchors } from '../core/spring-anchors';
+import { remapSpringAnchors, sameSpringAnchor } from '../core/spring-anchors';
 import { validateSpring, resolveSpringAnchor, torsionGeometry } from '../core/springs/spring-model';
 
 interface HistorySnapshot {
@@ -209,7 +209,7 @@ export const useMechanismStore = create<MechanismStore>((publish, get) => {
   editSpring(id, updates) {
     const previous = get().springs[id]; if (!previous) return;
     const next = { ...previous, ...structuredClone(updates), id };
-    if (updates.anchorA || updates.anchorB) {
+    if (!sameSpringAnchor(previous.anchorA, next.anchorA) || !sameSpringAnchor(previous.anchorB, next.anchorB)) {
       if (next.kind === 'torsional') {
         const geometry = torsionGeometry(next, get().joints, get().links);
         if (!geometry) throw new Error('Torsion attachments must share a pivot on two distinct links.');

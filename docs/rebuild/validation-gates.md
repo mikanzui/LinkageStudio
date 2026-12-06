@@ -1,5 +1,11 @@
 # Rebuild Verification Gates
 
+17.2.1 reopens G6 for Playground-derived new-component defaults. Exact default
+parameters and default motion must pass without manual edits; neutral/edited
+motion and legacy import/history checks remain required. Retain G1-G10 cumulative
+and normal production browser checks. [17.2.1 qualification](evidence/v17.2.1/acceptance.md)
+is RUNNING, not accepted from unit tests alone.
+
 17.2.0 reopens G4/G6/G7/G10 for consistent placement UI, shared attachment
 previews and reusable guidance. Native help tests must cover temporary/durable
 dismissal, restore, keyboard, blocked/corrupt storage, partial-placement isolation,

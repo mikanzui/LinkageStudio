@@ -4,6 +4,7 @@ import { hitTestJoint, hitTestLink } from '../interaction/hit-test';
 import { resolveSpringAnchor } from '../core/springs/spring-model';
 import { springPolyline } from '../core/spring-geometry';
 import { drawSensors } from './draw-loads';
+import { SPRING_DEFAULTS } from '../core/springs/spring-defaults';
 
 export type PendingSpring = { anchorA?: SpringAnchor; pivotId?: string; linkAId?: string } | null;
 export function drawPlacement(ctx: CanvasRenderingContext2D, tool: CreateTool | null, pending: PendingSpring, cursor: Vec2 | null,
@@ -59,7 +60,8 @@ export function drawPlacement(ctx: CanvasRenderingContext2D, tool: CreateTool | 
       const valid = !first || Math.hypot(target.x - first.x, target.y - first.y) >= 1e-8;
       if (anchor.type === 'link' && links[anchor.linkId]) strokeLink(links[anchor.linkId], '#1976d255');
       if (first && pending?.anchorA) {
-        ghost({ kind: tool === 'damper' ? 'damper' : 'linear', anchorA: pending.anchorA, anchorB: anchor, stiffness: 150, damping: 12, restLength: Math.hypot(target.x - first.x, target.y - first.y), prestressDelta: 0 });
+        const kind = tool === 'damper' ? 'damper' : 'linear';
+        ghost({ kind, anchorA: pending.anchorA, anchorB: anchor, ...SPRING_DEFAULTS[kind] });
         marker(first, 'A');
       }
       marker(target, `${first ? 'B: ' : 'A: '}${anchor.type === 'joint' ? 'Joint' : anchor.type === 'link' ? `Link ${Math.round(anchor.t * 100)}%` : 'Fixed world point'}`, valid);

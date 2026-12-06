@@ -1,8 +1,8 @@
 # Linkage Studio Rebuild Master Plan
 
 Updated: 2026-12-06. Owner: Codex; product scope follows user direction.
-Current release work: **17.2.0**, consistent placement controls, attachment
-previews and dismissible contextual guidance. See [v17.2-plan.md](v17.2-plan.md).
+Current release work: **17.2.1**, Playground-derived defaults for new spring,
+damper and torsion placements. See [defaults plan](v17.2.1-defaults.md).
 The earlier17.1.0 selection/trim release remains qualified. Earlier
 dated release scopes below are historical, not the current release identity.
 Historical stage summary: G0-G7 accepted; G8 code/browser/DXF checkpoint verified. User resumed
@@ -20,6 +20,15 @@ G7: [tracing and model-load acceptance](evidence/g7/acceptance.md).
 G8: [versioned checkpoint and open target limits](evidence/g8/acceptance.md).
 
 ## Start Here Every Session
+
+### 17.2.1 Playground Defaults
+
+Defaults integration checkpoint PASS. New components use the example's
+full parameter sets, including rest settings, instead of starting relaxed at
+placement geometry. Existing projects are not retuned.1060 domain/30 tooling,
+lint/build/audit0 and focused G6 both engines/profiles PASS. The subsequently
+requested sensor patch precedes one final combined qualification/deployment. See
+[plan](v17.2.1-defaults.md) and [evidence](evidence/v17.2.1/acceptance.md).
 
 ### 17.2.0 Placement And Tool Guidance
 
