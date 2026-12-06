@@ -1,5 +1,21 @@
 # Rebuild Progress Tracker
 
+## 17.2.2 Force Sensor Workflow (Active)
+
+Defaults checkpointa97a663 is separately committed; picker helper integrated as
+a9d5329. Lead implementation complete. Public17.2 baseline reproduced ambiguous
+auto-placement and no direct reading. New production Chrome/WebKit four-profile
+tests PASS for targeting, preview pixels,250 model units, paused inspection,
+zero/disabled/unavailable states, duplicate edits and native save/reopen.
+1095 domain/30 tooling, typecheck/lint/build/audit0 and all eight normal-production
+reports PASS. A native held-pull stress case caught and fixed a narrow readout
+resize/cancellation bug; it now passes every profile/both engines. Earlier
+unaccepted cumulative/menu-frame attempts are retained, not counted as passes.
+Final refrozen cumulative through-g10-pdJptT24/24 and48 independent CAD parses
+PASS. Extended multiple-gauge switching/held-pull tests PASS in both engines and
+all four profiles. Local scope ACCEPTED; publication pending. [Plan](force-sensor-follow-up.md),
+[evidence](evidence/v17.2.2/acceptance.md). Physical iPad/Pencil remains unverified.
+
 ## 17.2.1 Playground Defaults (Integration Checkpoint)
 
 User requests immediate effect from new components using Playground values.

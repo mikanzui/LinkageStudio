@@ -1,7 +1,7 @@
 import type { Vec2 } from '../types';
 import { useEditorStore } from '../store/editor-store';
 import { useMechanismStore } from '../store/mechanism-store';
-import { hitTest, hitTestJoint, hitTestLink, hitTestOutline, hitTestOutlineFilled, hitTestSensor, hitTestTracer } from './hit-test';
+import { hitTest, hitTestJoint, hitTestOutline, hitTestOutlineFilled, hitTestSensor, hitTestTracer } from './hit-test';
 import { hitTestImage, hitTestRotateHandle, hitTestScaleHandle } from '../renderer/draw-images';
 import { screenToWorld } from '../renderer/camera';
 import { snapToGrid, distance, sub, dot, lengthSq } from '../core/math/vec2';
@@ -14,6 +14,8 @@ import { beginGeometry, moveGeometry, finishGeometry, commitOutline } from './ge
 import { placeSpring } from './spring-tools';
 import { hitTestSpring } from '../core/spring-geometry';
 import { setProjectMessage } from '../document/project';
+import { placeForceSensor } from './sensor-tools';
+import { sensorMarkers } from './sensor-targets';
 import { arcTarget, chooseRadialBody, currentRadialLayout, dismissRadialMenu, openRadialMenu, radialAction, targetForId, targetExists, radialAnchor, radialUsesToggle } from './radial-menu';
 import { radialHit } from './radial-layout';
 
@@ -236,6 +238,8 @@ export function handleMouseDown(e: PointerEvent | MouseEvent, canvas: HTMLCanvas
   }
   if (editor.mode === 'simulate') {
     if (e.button !== 0) return;
+    const sensor = sensorMarkers(worldPos, mechanism.forceSensors, mechanism.links, mechanism.joints, editor.camera.zoom, lastPointerType === 'touch' ? 18 : 12)[0];
+    if (sensor) { editor.setSimDrag(null); editor.select(sensor.id); return; }
 
     const hit = hitTest(worldPos, mechanism.joints, mechanism.links, editor.camera.zoom, true);
     if (hit) {
@@ -332,9 +336,7 @@ export function handleMouseDown(e: PointerEvent | MouseEvent, canvas: HTMLCanvas
   // --- CREATE MODE ---
   if (e.button !== 0) return;
   if (editor.activeTool === 'joint' && editor.createTool === 'force-sensor') {
-    const link = hitTestLink(worldPos, mechanism.links, mechanism.joints, editor.camera.zoom);
-    if (link) { editor.select(mechanism.addForceSensor(link.id)); useEditorStore.setState({ placementCommitted: true }); }
-    else setProjectMessage('Choose a link to attach the force sensor.');
+    placeForceSensor(worldPos, lastPointerType);
     return;
   }
   if (editor.activeTool === 'joint' && placeSpring(worldPos)) return;
@@ -346,9 +348,9 @@ export function handleMouseDown(e: PointerEvent | MouseEvent, canvas: HTMLCanvas
       useEditorStore.setState({ selectionGesture: region });
       return;
     }
-    const sensorId = hitTestSensor(worldPos, mechanism.forceSensors, mechanism.links, mechanism.joints, editor.camera.zoom);
+    const sensorId = hitTestSensor(worldPos, mechanism.forceSensors, mechanism.links, mechanism.joints, editor.camera.zoom, lastPointerType === 'touch' ? 18 : 12);
     const tracerId = hitTestTracer(worldPos, mechanism.tracers, mechanism.bodies, mechanism.joints, editor.camera.zoom);
-    if (!hitTestJoint(worldPos, mechanism.joints, editor.camera.zoom) && (sensorId || tracerId)) {
+    if (sensorId || (!hitTestJoint(worldPos, mechanism.joints, editor.camera.zoom) && tracerId)) {
       editor.select(sensorId || tracerId!);
       if (tracerId && !sensorId) { tracerDragId = tracerId; mechanism.pushHistory(); }
       return;
@@ -1116,7 +1118,9 @@ export function handleKeyDown(e: KeyboardEvent) {
     switch (e.key) {
       case 'g': editor.cycleGrid(); return;
       case 'Escape':
-        if (editor.springPlacement || editor.springReattachId) {
+        if (editor.forceSensorPlacement) {
+          useEditorStore.setState({ forceSensorPlacement: null }); setProjectMessage('');
+        } else if (editor.springPlacement || editor.springReattachId) {
           useEditorStore.setState({ springPlacement: null, springReattachId: null });
           setProjectMessage('');
         } else if (editor.editingOutlineId) {

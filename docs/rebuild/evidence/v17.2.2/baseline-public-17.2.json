@@ -1,0 +1,23 @@
+{
+  "url": "https://mikanzui.github.io/LinkageStudio/",
+  "engine": "chromium",
+  "baselineOnly": true,
+  "baselineDefectReproduced": true,
+  "passed": false,
+  "results": [
+    {
+      "profile": {
+        "id": "desktop",
+        "width": 1440,
+        "height": 1000,
+        "touch": false
+      },
+      "passed": true,
+      "checks": [
+        "Baseline reproduced: overlapping target commits without disambiguation; gauge tap in Simulate has no direct readout"
+      ],
+      "errors": []
+    }
+  ],
+  "physicalIPadVerified": false
+}

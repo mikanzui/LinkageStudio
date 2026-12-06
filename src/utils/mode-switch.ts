@@ -18,6 +18,7 @@ export function switchMode(newMode: AppMode): void {
   cancelInteractions();
   const editor = useEditorStore.getState();
   const mech = useMechanismStore.getState();
+  const sensorId = [...editor.selectedIds].find(id => mech.forceSensors[id]);
 
   // Clean up any temp joint from sim drag
   if (editor.simDrag?.tempJointId) {
@@ -93,6 +94,7 @@ export function switchMode(newMode: AppMode): void {
   }
 
   editorFresh.setMode(newMode);
+  if (sensorId && useMechanismStore.getState().forceSensors[sensorId]) useEditorStore.getState().select(sensorId);
 
   // After switching back to create mode, capture fresh frozen outline points
   if (newMode === 'create') {

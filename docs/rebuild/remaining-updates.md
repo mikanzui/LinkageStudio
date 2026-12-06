@@ -1,6 +1,14 @@
 # Remaining Updates
 
-## Current Follow-Up Map (17.2.0)
+## Current Follow-Up Map (17.2.2)
+
+17.2.1 defaults checkpoint and17.2.2 sensor targeting/direct-readout work are
+implemented, with final combined local scope ACCEPTED (24/24 cumulative and48
+independent CAD parses); hosted/live release checks pending. New mechanisms use
+Playground values without retuning saved models. Force sensors gain explicit
+crowded-link selection, Measure and stable live/paused readout. See
+[17.2.2 qualification](evidence/v17.2.2/acceptance.md). Full tutorial lessons,
+hardware qualification and Azure hardening below remain OPEN.
 
 17.2 delivers dark placement controls, snap previews and contextual Tool help with
 per-topic dismissal/restore. Full runnable tutorial lessons are still planned;

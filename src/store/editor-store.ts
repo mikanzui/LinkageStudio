@@ -23,6 +23,7 @@ function gridLevelToSize(level: GridLevel): number {
 const GRID_CYCLE: GridLevel[] = ['normal', 'fine', 'ultrafine', 'off'];
 
 interface EditorStore {
+  forceSensorPlacement: { candidateLinkIds: string[]; targetLinkId: string; documentEpoch: number } | null;
   springPlacement: { anchorA?: SpringAnchor; pivotId?: string; linkAId?: string } | null;
   springSnapSteps: number;
   springReattachId: string | null;
@@ -162,6 +163,7 @@ export const useEditorStore = create<EditorStore>((set, get) => ({
   simDrag: null,
   savedPositions: null,
   simulationDesign: null,
+  forceSensorPlacement: null,
   springPlacement: null,
   springSnapSteps: 20,
   springReattachId: null,
@@ -206,6 +208,7 @@ export const useEditorStore = create<EditorStore>((set, get) => ({
   arcSelector: null,
 
   setMode(mode) {
+    set({ forceSensorPlacement: null, springPlacement: null, springReattachId: null, placementCommitted: false });
     set({ shapeGesture: null, selectionGesture: null, trimStroke: [], trimPreview: [], trimMode: 'power' });
     set({ selectMode: 'single', selectionGesture: null, excludedBodies: new Set() });
     resetHitTesting();
@@ -214,7 +217,7 @@ export const useEditorStore = create<EditorStore>((set, get) => ({
   },
 
   setTool(tool) {
-    set({ selectionGesture: null });
+    set({ selectionGesture: null, forceSensorPlacement: null });
     if (get().mode === 'create') get().setCreateTool('joints');
     resetHitTesting();
     set({ activeTool: tool, linkStartJointId: null });
@@ -240,7 +243,7 @@ export const useEditorStore = create<EditorStore>((set, get) => ({
 
   clearSelection() {
     if (get().editingOutlineId) get().setCreateTool('joints');
-    set({ selectedIds: new Set(), springPlacement: null, springReattachId: null });
+    set({ selectedIds: new Set(), springPlacement: null, springReattachId: null, forceSensorPlacement: null });
   },
 
   setHovered(id) {
@@ -331,6 +334,7 @@ export const useEditorStore = create<EditorStore>((set, get) => ({
   },
 
   setCreateTool(tool) {
+    set({ forceSensorPlacement: null });
     set({ shapeGesture: null, selectionGesture: null, trimStroke: [], trimPreview: [], springPlacement: null, springReattachId: null, placementCommitted: false });
     const previous = get();
     if (previous.editingOutlineId) {
@@ -423,6 +427,6 @@ useMechanismStore.subscribe((state, previous) => {
   const e = useEditorStore.getState();
   const exists = (id: string) => state.joints[id] || state.links[id] || state.outlines[id] || state.images[id] || state.sliders[id] || state.colliders[id] || state.tracers[id] || state.springs[id] || state.forceSensors[id];
   const editing = e.editingOutlineId && state.outlines[e.editingOutlineId] ? e.editingOutlineId : null;
-  useEditorStore.setState({ frozenOutlineWorldPoints: new Map(), trimPreview: [], trimStroke: [], springPlacement: null, springReattachId: null, placementCommitted: false, selectedIds: new Set([...e.selectedIds].filter(exists)),
+  useEditorStore.setState({ frozenOutlineWorldPoints: new Map(), trimPreview: [], trimStroke: [], springPlacement: null, springReattachId: null, forceSensorPlacement: null, placementCommitted: false, selectedIds: new Set([...e.selectedIds].filter(exists)),
     editingOutlineId: editing, editingVertexIndex: editing && e.editingVertexIndex !== null && e.editingVertexIndex < state.outlines[editing].points.length ? e.editingVertexIndex : null });
 });

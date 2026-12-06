@@ -171,6 +171,7 @@ export const useMechanismStore = create<MechanismStore>((publish, get) => {
     const old = get().forceSensors[id]; if (!old) return;
     const next = { ...old, ...updates, id };
     if (!get().links[next.linkId] || typeof next.enabled !== 'boolean' || (next.name !== undefined && typeof next.name !== 'string')) throw new Error('Invalid force sensor settings.');
+    if (next.linkId !== old.linkId && Object.values(get().forceSensors).some(sensor => sensor.id !== id && sensor.linkId === next.linkId)) throw new Error('That link already has a force sensor.');
     if (JSON.stringify(old) === JSON.stringify(next)) return;
     get().pushHistory(); set({ forceSensors: { ...get().forceSensors, [id]: next } });
   },

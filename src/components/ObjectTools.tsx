@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef } from 'react';
-import { CircleDot, FlipHorizontal2, Trash2, X, Check, SlidersHorizontal } from 'lucide-react';
+import { CircleDot, FlipHorizontal2, Trash2, X, Check, SlidersHorizontal, Play, Plus } from 'lucide-react';
 import { ForceSensorIcon } from './Toolbar/ToolIcons';
 import { useEditorStore } from '../store/editor-store';
 import { useMechanismStore } from '../store/mechanism-store';
@@ -11,6 +11,10 @@ import type { ForceSample } from '../store/simulation-store';
 import type { ForceSensor, Tracer } from '../types';
 import './ObjectTools.css';
 import { PlacementSteps } from './PlacementSteps';
+import { attachForceSensor, chooseSensorTarget } from '../interaction/sensor-tools';
+import { sensorLinkLabel, visibleSensorLinks } from '../interaction/sensor-targets';
+import { switchMode } from '../utils/mode-switch';
+import { sensorReading } from '../core/sensor-reading';
 
 const short = (id: string) => id.slice(0, 8);
 const number = (value: number | null | undefined) => typeof value === 'number' && Number.isFinite(value) ? Number(value.toPrecision(6)).toString() : 'Unavailable';
@@ -30,15 +34,52 @@ export function SensorToolButton({ compact = false }: { compact?: boolean }) {
 }
 
 export function SensorOptions() {
-  const e = useEditorStore(), sensors = useMechanismStore(s => s.forceSensors);
+  const e = useEditorStore(), m = useMechanismStore();
   if (e.mode !== 'create' || e.activeTool !== 'joint' || e.createTool !== 'force-sensor') return null;
-  const selected = [...e.selectedIds].some(id => sensors[id]);
+  const selected = [...e.selectedIds].find(id => m.forceSensors[id]);
+  const draft = e.forceSensorPlacement?.documentEpoch === m.documentEpoch ? e.forceSensorPlacement : null;
+  const links = visibleSensorLinks(m.links, m.joints), candidates = links.filter(link => draft?.candidateLinkIds.includes(link.id));
+  const other = links.filter(link => !draft?.candidateLinkIds.includes(link.id));
+  const options = (items: typeof links) => items.map(link => <option key={link.id} value={link.id}>{sensorLinkLabel(link, m.joints, m.bodies)}</option>);
   return <div className="geometry-options" role="group" aria-label="Force sensor options">
     <span className="placement-identity"><ForceSensorIcon size={17}/>Force sensor</span>
     <PlacementSteps steps={['Choose a link']} current={0}/>
+    <label className="sensor-target">Target<select aria-label="Sensor target link" value={draft?.targetLinkId ?? ''} disabled={!links.length} onChange={event => chooseSensorTarget(event.target.value)}>
+      <option value="">{candidates.length > 1 ? 'Choose overlapping link' : 'Choose target link'}</option>
+      {candidates.length > 0 && <optgroup label="Under pointer">{options(candidates)}</optgroup>}
+      {other.length > 0 && <optgroup label={candidates.length ? 'Other links' : 'All links'}>{options(other)}</optgroup>}
+    </select></label>
     <div className="placement-actions">
-      <button type="button" className="tool-btn" aria-label="Sensor properties" title="Sensor properties" disabled={!selected} onClick={() => useEditorStore.setState({ rightCollapsed: false })}><SlidersHorizontal size={18}/></button>
+      <button type="button" className="tool-btn" aria-label="Attach force sensor" title="Attach force sensor" disabled={!draft?.targetLinkId} onClick={() => { if (draft) attachForceSensor(draft.targetLinkId, draft.documentEpoch); }}><Plus size={18}/></button>
+      <button type="button" className="tool-btn" aria-label="Cancel sensor target" title="Cancel sensor target" disabled={!draft} onClick={() => { useEditorStore.setState({ forceSensorPlacement: null }); setProjectMessage(''); }}><X size={18}/></button>
+      <button type="button" className="tool-btn" aria-label="Measure force" title="Measure force" disabled={!selected || !!draft} onClick={() => switchMode('simulate')}><Play size={18}/></button>
+      <button type="button" className="tool-btn" aria-label="Sensor properties" title="Sensor properties" disabled={!selected || !!draft} onClick={() => useEditorStore.setState({ rightCollapsed: false })}><SlidersHorizontal size={18}/></button>
       <button type="button" className="tool-btn" aria-label="Finish sensor placement" title="Finish sensor placement" onClick={() => e.setSelectMode('single')}><Check size={18}/></button>
+    </div>
+  </div>;
+}
+
+export function SensorReadout() {
+  const e = useEditorStore(), m = useMechanismStore(), s = useSimulationStore();
+  const id = [...e.selectedIds].find(id => m.forceSensors[id]), sensor = id ? m.forceSensors[id] : null;
+  if (e.mode !== 'simulate' || !sensor) return null;
+  const analysis = s.solverResult?.forceAnalysis;
+  const reading = sensorReading(sensor, analysis, s.isPlaying, !!s.solverResult, s.stepError);
+  const value = reading.value, magnitude = Math.abs(value ?? 0);
+  const display = value !== null && magnitude > 0 && (magnitude < .001 || magnitude >= 1e7) ? value.toExponential(5) : number(value);
+  return <div className="geometry-options sensor-readout" role="group" aria-label="Force sensor reading">
+    <span className="placement-identity" title={m.links[sensor.linkId] ? sensorLinkLabel(m.links[sensor.linkId], m.joints, m.bodies) : 'Unavailable'}><ForceSensorIcon size={17}/>{sensor.name || `Sensor ${short(sensor.id)}`}</span>
+    <label className="sensor-reading-value">Axial force<output aria-label="Sensor force reading (model units)" aria-live="off" title={number(value)}>{display}</output><span>model units</span></label>
+    <div className="sensor-reading-state">
+      <output className="sensor-reading-status" aria-label="Force sensor status" title={s.stepError ?? ''}>{reading.status}</output>
+      <span className="sensor-partial" title={analysis?.limitations.join('\n')}>{reading.partial ? 'Partial analysis' : ''}</span>
+    </div>
+    {Object.keys(m.forceSensors).length > 1 && <label className="sensor-target">Sensor<select aria-label="Active force sensor" value={sensor.id} onChange={event => e.select(event.target.value)}>
+      {Object.values(m.forceSensors).map(item => <option key={item.id} value={item.id}>{item.name || short(item.id)}{item.enabled ? '' : ' (disabled)'}</option>)}
+    </select></label>}
+    <div className="placement-actions">
+      <button type="button" className="tool-btn" aria-label="Force history and properties" title="Force history and properties" onClick={() => useEditorStore.setState({ rightCollapsed: false })}><SlidersHorizontal size={18}/></button>
+      <button type="button" className="tool-btn" aria-label="Close force readout" title="Close force readout" onClick={() => e.clearSelection()}><X size={18}/></button>
     </div>
   </div>;
 }
@@ -60,13 +101,14 @@ export function RuntimeObjects() {
   if (e.mode !== 'simulate') return null;
   const visibleJoints = Object.values(m.joints).filter(j => !j.hidden && !j.id.startsWith('__temp_'));
   const visibleLinks = Object.values(m.links).filter(l => l.jointIds.every(id => m.joints[id] && !m.joints[id].hidden));
-  const ids = [...visibleJoints.map(j => j.id), ...visibleLinks.map(l => l.id), ...Object.keys(m.tracers)];
+  const ids = [...visibleJoints.map(j => j.id), ...visibleLinks.map(l => l.id), ...Object.keys(m.tracers), ...Object.keys(m.forceSensors)];
   const selected = [...e.selectedIds].find(id => ids.includes(id)) ?? '';
   return <div className="panel-content object-tools"><label>Inspect<select aria-label="Runtime object" value={selected} onChange={event => { if (event.target.value) e.select(event.target.value); }}>
     <option value="">Choose object</option>
     <optgroup label="Joints">{visibleJoints.map(j => <option key={j.id} value={j.id}>{j.label || `Joint ${short(j.id)}`}</option>)}</optgroup>
     <optgroup label="Links">{visibleLinks.map(l => <option key={l.id} value={l.id}>{l.jointIds.map(id => m.joints[id]?.label || short(id)).join(' / ')}</option>)}</optgroup>
     <optgroup label="Tracers">{Object.values(m.tracers).map(t => <option key={t.id} value={t.id}>{t.name || `Tracer ${short(t.id)}`}</option>)}</optgroup>
+    <optgroup label="Force sensors">{Object.values(m.forceSensors).map(sensor => <option key={sensor.id} value={sensor.id}>{sensor.name || `Sensor ${short(sensor.id)}`}</option>)}</optgroup>
   </select></label></div>;
 }
 
@@ -153,13 +195,13 @@ function SensorFields({ sensor, create }: { sensor: ForceSensor; create: boolean
     {create ? <>
       <label>Name<CommitInput key={sensor.id + sensor.name} label="Sensor name" value={sensor.name ?? ''} commit={name => edit({ name })}/></label>
       <label>Link<select aria-label="Sensor link" value={sensor.linkId} onChange={event => edit({ linkId: event.target.value })}>
-        {Object.values(m.links).filter(link => link.jointIds.every(id => m.joints[id] && !m.joints[id].hidden)).map(link => <option key={link.id} value={link.id}>{link.jointIds.map(id => m.joints[id]?.label || short(id)).join(' / ')}</option>)}
+        {visibleSensorLinks(m.links, m.joints).map(link => <option key={link.id} value={link.id}>{sensorLinkLabel(link, m.joints, m.bodies)}</option>)}
       </select></label>
       <label className="object-checkbox"><input type="checkbox" aria-label="Sensor enabled" checked={sensor.enabled} onChange={event => edit({ enabled: event.target.checked })}/>Enabled</label>
       <button type="button" className="tool-btn" aria-label="Delete sensor" title="Delete sensor" onClick={() => report(() => { m.removeForceSensor(sensor.id); e.clearSelection(); })}><Trash2 size={16}/></button>
     </> : <>
       <Readout label="Sensor name" value={sensor.name || `Sensor ${short(sensor.id)}`}/>
-      <Readout label="Sensor link" value={m.links[sensor.linkId] ? `Link ${short(sensor.linkId)}` : 'Unavailable'}/>
+      <Readout label="Sensor link" value={m.links[sensor.linkId] ? sensorLinkLabel(m.links[sensor.linkId], m.joints, m.bodies) : 'Unavailable'}/>
       <Readout label="Sensor enabled" value={sensor.enabled ? 'Yes' : 'No'}/>
       <SensorHistory samples={samples} current={current}/>
     </>}

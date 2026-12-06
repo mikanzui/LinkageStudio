@@ -23,6 +23,7 @@ export interface RenderState {
   placementTool?: CreateTool | null;
   springPlacement?: PendingSpring;
   springSnapSteps?: number;
+  sensorTargetLinkId?: string | null;
   joints: Record<string, Joint>;
   links: Record<string, Link>;
   bodies: Record<string, Body>;
@@ -90,7 +91,7 @@ export function render(
   drawSprings(ctx, state.springs, state.joints, state.links, state.camera.zoom, state.selectedIds);
   drawLoads(ctx, state.forceAnalysis, state.joints, state.links, state.camera.zoom, state.showLoads, state.showReactions, state.showForceUnits);
   drawSensors(ctx, state.forceSensors, state.links, state.joints, state.camera.zoom, state.selectedIds);
-  drawPlacement(ctx, state.placementTool ?? null, state.springPlacement ?? null, state.cursorWorld, state.joints, state.links, state.camera.zoom, state.springSnapSteps ?? 10);
+  drawPlacement(ctx, state.placementTool ?? null, state.springPlacement ?? null, state.cursorWorld, state.joints, state.links, state.camera.zoom, state.springSnapSteps ?? 10, state.sensorTargetLinkId);
 
   drawPathTraces(ctx, state.pathTraces, state.camera.zoom);
 

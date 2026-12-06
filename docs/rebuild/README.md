@@ -3,8 +3,8 @@
 Start with the [master plan](MASTER-PLAN.md) and [progress tracker](progress-tracker.md).
 For every UI change, use the [visual and usability comparison](visual-usability-comparison.md).
 
-Current work:17.2.0 dark mechanism placement and contextual Tool help. See the
-[delivery plan](v17.2-plan.md) and [qualification record](evidence/v17.2/acceptance.md)
+Current work:17.2.2 force-sensor targeting/readout plus Playground defaults. See the
+[delivery plan](force-sensor-follow-up.md) and [qualification record](evidence/v17.2.2/acceptance.md)
 for current status. The dated baseline audit below is historical, not the current
 release's acceptance or a request for manual user gate approval.
 

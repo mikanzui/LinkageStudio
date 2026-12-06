@@ -94,3 +94,34 @@ confirmed stable code-unit ID ties, finite/hidden filtering and distinct labels.
 Lead input-routing baseline probe confirmed selected=[] and simDrag.active=true
 for a mouse-down at an enabled gauge midpoint in Simulate, with no history edit.
 This reproduces the routing defect in code; it is not native-browser evidence.
+
+## Integrated Candidate
+
+Defaults checkpoint committeda97a663, helper cherry-picked asa9d5329. Lead has
+implemented the shared UI/state/renderer integration for17.2.2. Initial1095 domain
+and30 tooling, typecheck/lint/build PASS. Both engines pass four-profile normal
+production sensor checks, including explicit overlap choice, blue preview pixels,
+known250-unit reading, paused inspection,0/disabled/unavailable distinctions,
+duplicate reassignment and native save/reopen. Native public17.2 baseline also
+reproduced immediate ambiguous placement and no direct gauge readout.
+
+Final source is frozen for integrated G1-G10 qualification. The same worker may
+perform a bounded read-only review of lead-owned state/gesture/readout changes;
+it authored the pure picker, so this is not an independent review of that module.
+No browser/server or Git/source writes. Lead owns the remaining production gates,
+reports, integration and publication. No release acceptance claimed yet.
+
+Read-only integration review COMPLETE: no concrete data/history/pointer/stale-
+project/readout-truthfulness regression found. Worker reran35 pure tests (PASS),
+did not run native browsers or edit files, and is closed. Its own picker is not
+independently reviewed by that worker; lead reviewed it and native cases exercise
+it. This review does not replace the remaining integrated gates.
+
+Native stress validation subsequently reproduced57->111->57px readout growth and
+pull cancellation in512px Split View as Partial analysis appeared. Lead fixed
+numeric/status dimensions and retained the failure-detecting held-pull test.
+Final source refrozen; full qualification PASS24/24,1095 domain/30 tooling,
+all eight normal-production reports and48 independent CAD parses. Extended
+multiple-gauge identity and held-pull tests PASS both engines/four profiles.
+Local scope ACCEPTED; hosted/live publication pending. See the acceptance record for
+the earlier unaccepted menu-frame run and exact layout evidence.

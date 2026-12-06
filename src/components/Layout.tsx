@@ -15,7 +15,7 @@ import { ViewportTools } from './Canvas/ViewportTools';
 import { PanelResizeHandle } from './PanelResizeHandle';
 import { DrawToolButton, DrawPalette, MirrorToolButton, GeometryOptions } from './GeometryTools';
 import { SpringTools, SpringOptions, SpringList } from './SpringTools';
-import { SensorList, RuntimeObjects, SensorToolButton, SensorOptions } from './ObjectTools';
+import { SensorList, RuntimeObjects, SensorToolButton, SensorOptions, SensorReadout } from './ObjectTools';
 import './ControlTheme.css';
 import { ToolGuidance } from './ToolGuidance';
 
@@ -252,6 +252,7 @@ export function Layout() {
       <GeometryOptions />
       <SpringOptions />
       <SensorOptions />
+      <SensorReadout />
       <div className="app-main">
 
         {/* ---- LEFT TOOLBAR ---- */}

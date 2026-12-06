@@ -5,11 +5,12 @@ import { resolveSpringAnchor } from '../core/springs/spring-model';
 import { springPolyline } from '../core/spring-geometry';
 import { drawSensors } from './draw-loads';
 import { SPRING_DEFAULTS } from '../core/springs/spring-defaults';
+import { sensorTargets, visibleSensorLinks } from '../interaction/sensor-targets';
 
 export type PendingSpring = { anchorA?: SpringAnchor; pivotId?: string; linkAId?: string } | null;
 export function drawPlacement(ctx: CanvasRenderingContext2D, tool: CreateTool | null, pending: PendingSpring, cursor: Vec2 | null,
-  joints: Record<string, Joint>, links: Record<string, Link>, zoom: number, divisions: number): void {
-  if (!cursor || !tool || !['spring', 'damper', 'torsion', 'force-sensor'].includes(tool)) return;
+  joints: Record<string, Joint>, links: Record<string, Link>, zoom: number, divisions: number, sensorTargetLinkId?: string | null): void {
+  if (!tool || !['spring', 'damper', 'torsion', 'force-sensor'].includes(tool) || (!cursor && !sensorTargetLinkId)) return;
   ctx.save();
   const strokeLink = (link: Link, color: string) => {
     const a = joints[link.jointIds[0]], b = joints[link.jointIds[1]];
@@ -31,12 +32,15 @@ export function drawPlacement(ctx: CanvasRenderingContext2D, tool: CreateTool | 
     ctx.beginPath(); points.forEach((p, i) => i ? ctx.lineTo(p.x, p.y) : ctx.moveTo(p.x, p.y)); ctx.stroke(); ctx.setLineDash([]);
   };
   if (tool === 'force-sensor') {
-    const link = hitTestLink(cursor, links, joints, zoom);
+    const link = sensorTargetLinkId ? visibleSensorLinks(links, joints).find(link => link.id === sensorTargetLinkId) : cursor ? sensorTargets(cursor, links, joints, zoom)[0] : undefined;
     if (link) {
       strokeLink(link, '#1976d277');
       drawSensors(ctx, { preview: { id: 'preview', linkId: link.id, enabled: true } }, links, joints, zoom, new Set(['preview']));
     }
-  } else if (tool === 'torsion') {
+    ctx.restore(); return;
+  }
+  if (!cursor) { ctx.restore(); return; }
+  if (tool === 'torsion') {
     const pivot = joints[pending?.pivotId ?? ''];
     const joint = hitTestJoint(cursor, joints, zoom), link = hitTestLink(cursor, links, joints, zoom);
     if (!pivot) {

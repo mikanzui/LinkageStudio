@@ -1,4 +1,12 @@
-# Testing Slinker17.2.0
+# Testing Slinker17.2.2
+
+17.2.2 adds sensor-targets.test.ts and sensor-workflow.test.ts plus native
+verify-force-sensor-live.mjs. The production drawing runner requires this suite
+in both engines across four profiles: ambiguous/coincident rods, visible target
+pixels, Measure/paused inspection, independent250-model-unit load, true0,
+disabled/unavailable, duplicate edits and native saved-file reopen. The baseline
+flag is a separate defect-reproduction tool and never a passing release gate.
+17.2.1's defaults/rest-preservation tests remain in spring-defaults.test.ts.
 
 17.2 adds placement-target, reattachment-cancellation and help-preference domain
 regressions. verify-placement-live.mjs tests the real production app without a

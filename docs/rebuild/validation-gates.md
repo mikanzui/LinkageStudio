@@ -1,10 +1,21 @@
 # Rebuild Verification Gates
 
+17.2.2 reopens G4/G7 for force-specific targeting, marker inspection and the direct
+readout, retaining G6 defaults qualification. Require known250-model-unit/true0/
+disabled/unavailable cases, overlap selection, preview pixels, cancellation,
+history and save/reopen in Chrome/WebKit and coarse/narrow profiles. Final
+integrated G1-G10 PASS24/24 on the final held-pull layout fix; all eight normal
+production reports and48 independent CAD parses PASS. Extended multiple-gauge
+and held-pull checks PASS in both engines/four profiles. Local scope ACCEPTED;
+hosted/live gate pending. No acceptance from focused passes alone.
+[17.2.2 evidence](evidence/v17.2.2/acceptance.md).
+
 17.2.1 reopens G6 for Playground-derived new-component defaults. Exact default
 parameters and default motion must pass without manual edits; neutral/edited
 motion and legacy import/history checks remain required. Retain G1-G10 cumulative
 and normal production browser checks. [17.2.1 qualification](evidence/v17.2.1/acceptance.md)
-is RUNNING, not accepted from unit tests alone.
+records its separate checkpoint. Its defaults are now also qualified by the
+accepted full17.2.2 local gate above, not unit tests alone.
 
 17.2.0 reopens G4/G6/G7/G10 for consistent placement UI, shared attachment
 previews and reusable guidance. Native help tests must cover temporary/durable

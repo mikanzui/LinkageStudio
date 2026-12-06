@@ -1,5 +1,22 @@
 # Visual And Usability Reference
 
+## 17.2.2 Force Sensor Workflow
+
+C03/C05/C08: labelled Target dropdown, explicit Attach for ambiguous rods,
+retained one-click isolated placement and matching selected-link highlight.
+C07: Measure opens a dark readout without requiring expanded Properties; sensor
+marker taps inspect instead of applying a pull. Sensors are available in Inspect.
+Live/Paused/Disabled/Unavailable and model units remain explicit;0 is not missing.
+C10/C12:8px mouse/18px finger targeting,44px coarse controls, portrait/Split View
+readout bounds, cancel/stale-project protection and single-step history. Native
+four-profile Chrome/WebKit checks PASS, with before/after captures in
+[17.2.2 evidence](evidence/v17.2.2/acceptance.md). Final integrated local gate PASS
+(24/24 cumulative,48 CAD parses, multiple-gauge/held-pull extensions); hosted pending;
+no physical iPad certification or force-calibration claim.
+Numeric/status dimensions are stable during live pulls: the native tiny-force
+stress reproduced a57/111/57px narrow-band jump before the fix and now requires
+constant height as Partial analysis appears in every profile/both engines.
+
 ## 17.2.1 Default Mechanism Response
 
 C03/C08: same17.2 controls; editable values now start from the Playground preset.
@@ -8,7 +25,8 @@ browser checks must prove movement before edits, preserve explicit equilibrium
 tests and check signed target motion. C11/C12: keep existing imports, undo/cancel
 and user-edited reattachment settings. No geometry/layout redesign. Help wording
 and four-profile card bounds remain checked. See [plan](v17.2.1-defaults.md).
-Qualification is running; this is not acceptance or physical-iPad certification.
+The separate defaults checkpoint and final integrated17.2.2 local gate PASS;
+see its acceptance record. This is not physical-iPad certification.
 
 ## 17.2.0 Placement And Guidance
 

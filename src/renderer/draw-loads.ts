@@ -2,10 +2,14 @@ import type { ForceAnalysisResult, ForceSensor, Joint, Link, Vec2 } from '../typ
 
 export function drawSensors(ctx: CanvasRenderingContext2D, sensors: Record<string, ForceSensor>, links: Record<string, Link>, joints: Record<string, Joint>, zoom: number, selected: ReadonlySet<string>): void {
   ctx.save();
-  for (const sensor of Object.values(sensors)) {
+  for (const sensor of Object.values(sensors).sort((a, b) => Number(selected.has(a.id)) - Number(selected.has(b.id)))) {
     const link = links[sensor.linkId]; if (!link || !sensor.enabled) continue;
     const a = joints[link.jointIds[0]], b = joints[link.jointIds[1]];
     if (!a || !b || a.hidden || b.hidden) continue;
+    if (selected.has(sensor.id)) {
+      ctx.strokeStyle = '#1976d266'; ctx.lineWidth = 5 / zoom;
+      ctx.beginPath(); ctx.moveTo(a.position.x, a.position.y); ctx.lineTo(b.position.x, b.position.y); ctx.stroke();
+    }
     const x = (a.position.x + b.position.x) / 2, y = (a.position.y + b.position.y) / 2, size = 6 / zoom;
     ctx.beginPath(); ctx.moveTo(x, y - size); ctx.lineTo(x + size, y); ctx.lineTo(x, y + size); ctx.lineTo(x - size, y); ctx.closePath();
     ctx.fillStyle = '#fff'; ctx.fill(); ctx.strokeStyle = selected.has(sensor.id) ? '#1976d2' : '#bd2875'; ctx.lineWidth = 2 / zoom; ctx.stroke();

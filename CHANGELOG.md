@@ -1,5 +1,23 @@
 # Changelog
 
+## 17.2.2 - 2026-12-06
+
+- Added explicit body/endpoint-labelled force-sensor targets for overlapping
+  links, a dropdown fallback, wider finger targeting and matching blue previews.
+  Isolated links retain one-click placement. Draft targets do not edit history.
+- Added Measure, selection retention across mode changes and a compact dark
+  force readout with Live/Paused/Disabled/Unavailable states and explicit model
+  units. Canvas gauge taps inspect rather than pulling the underlying linkage.
+- Added sensors to Inspect and rejected duplicate-link reassignment atomically.
+  Existing disabled gauges are not silently enabled. No force solver/unit change.
+- Stabilized live numeric/status dimensions so partial-analysis updates cannot
+  resize the narrow canvas and cancel an active pull.
+- Verified native targeting/readout, known250-model-unit loads, real0, disabled
+  and zero-rest unavailability, cancellation, undo and native save/reopen; final
+  integrated release qualification is tracked separately.
+- Includes the separately committed17.2.1 Playground placement defaults and
+  unchanged-attachment rest preservation. Original example source files retained.
+
 ## 17.2.1 - 2026-12-06
 
 - New linear springs use Playground crank-return settings: stiffness1200,

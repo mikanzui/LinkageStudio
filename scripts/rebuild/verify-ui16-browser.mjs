@@ -137,9 +137,9 @@ try{for(const profile of profiles){
   checks.push('many-body bounded scrolling menu reaches the last full accessible name');
   const events=await page.evaluate(()=>__ui16Events);assert(events.some(e=>e.trusted&&e.type==='pointerdown'));assert.equal(errors.length,0,errors.join('\n'));
   results.push({profile,passed:true,checks,motion:motionEvidence,glyph,surface,radio,errors,trustedEvents:events.filter(e=>e.trusted).length});
- }catch(error){await snap('FAILED');results.push({profile,passed:false,checks,errors,failure:error.stack});}
+ }catch(error){await snap('FAILED');results.push({profile,passed:false,checks,motion:motionEvidence,errors,failure:error.stack});}
  finally{await context.close();}
- const last=results.at(-1);console.log(JSON.stringify({...last,motion:last.motion?{delay:last.motion.delay,frames:last.motion.frames.length,opening:last.motion.opening.map(b=>({key:b.key,duration:b.timing.duration,delay:b.timing.delay}))}:undefined}));
+  const last=results.at(-1);console.log(JSON.stringify({...last,motion:last.motion?.frames?{delay:last.motion.delay,frames:last.motion.frames.length,opening:last.motion.opening.map(b=>({key:b.key,duration:b.timing.duration,delay:b.timing.delay}))}:undefined}));
 }}
 finally{await browser.close();}
 const sourceEnd=await candidateFingerprint(),passed=sourceStart.sourceSha256===sourceEnd.sourceSha256&&results.every(r=>r.passed);

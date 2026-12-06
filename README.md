@@ -1,6 +1,6 @@
 # Slinker / Linkage Studio
 
-Version **17.2.1**, an isolated rebuild based on
+Version **17.2.2**, an isolated rebuild based on
 [Huggabiz / Hugo Wilson's Linkage Studio](https://github.com/Huggabiz/linkage-studio)
 v0.12.3 (`3dfe10512e105f863a582ce5cc4b3bb8a2006306`).
 
@@ -25,7 +25,12 @@ to the browser and never enter design files.
 New springs/dampers/torsion springs use the Mechanism Playground presets, including
 rest length/angle, so springs need no manual parameter edits to act on a free
 mechanism. All values remain editable; existing files retain their saved settings.
-See the [17.2 qualification plan](docs/rebuild/v17.2-plan.md).
+Force sensors have a labelled Target selector for overlapping links and a Measure
+action. Selected gauges show a live/paused force readout with panels collapsed;
+tapping a gauge inspects it instead of pulling its link. Zero, disabled and
+unavailable readings stay distinct.
+See the [17.2.2 qualification and comparisons](docs/rebuild/evidence/v17.2.2/acceptance.md)
+and [sensor workflow plan](docs/rebuild/force-sensor-follow-up.md).
 See [trim comparison and validation](docs/rebuild/v17.1-plan.md) and the
 [historical drawing palette comparison](docs/rebuild/drawing-toolbar-restoration.md).
 

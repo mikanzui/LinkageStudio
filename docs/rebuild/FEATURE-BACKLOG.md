@@ -1,11 +1,17 @@
 # Feature And Patch Backlog
 
 Owner: Codex (implementation and verification), Jake (product direction).
-Updated 2026-12-06 for 17.2.0. This consolidates the rebuild audit, remaining
+Updated 2026-12-06 for 17.2.2. This consolidates the rebuild audit, remaining
 qualifications and user requests. It is not a promise that every proposed idea
 will ship. Historical gate results remain in their original reports.
 
 ## Status And Priority
+
+17.2.1/17.2.2 implement Playground-derived new-component defaults and explicit
+force-sensor targeting/measurement. Final integrated local scope is ACCEPTED
+(24/24 cumulative, normal production and48 CAD parses); hosted/live pending;
+see [17.2.2 evidence](evidence/v17.2.2/acceptance.md). This does not complete the
+full tutorial, physical-device or Azure-hardening backlog.
 
 17.2 implements reusable contextual Tool help, durable per-topic suppression and
 restore, plus consistent placement controls/previews. Its local release gate is

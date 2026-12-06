@@ -3,6 +3,7 @@ import { distance } from '../core/math/vec2';
 import { distToSegment } from '../core/math/vec2';
 import { HIT_RADIUS, LINK_HIT_THRESHOLD } from '../utils/constants';
 import { computeBodyTransform, localToWorld } from '../core/body-transform';
+import { sensorMarkers } from './sensor-targets';
 
 function finitePoint(point: Vec2): boolean {
   return Number.isFinite(point.x) && Number.isFinite(point.y);
@@ -21,14 +22,8 @@ export function hitTestTracer(world: Vec2, tracers: Record<string, Tracer>, bodi
   return null;
 }
 
-export function hitTestSensor(world: Vec2, sensors: Record<string, ForceSensor>, links: Record<string, Link>, joints: Record<string, Joint>, zoom: number): string | null {
-  if (!validQuery(world, zoom)) return null;
-  for (const sensor of Object.values(sensors).reverse()) {
-    const link = links[sensor.linkId]; if (!link || !sensor.enabled) continue;
-    const a = joints[link.jointIds[0]], b = joints[link.jointIds[1]];
-    if (a && b && distance(world, { x: (a.position.x + b.position.x) / 2, y: (a.position.y + b.position.y) / 2 }) <= HIT_RADIUS / zoom) return sensor.id;
-  }
-  return null;
+export function hitTestSensor(world: Vec2, sensors: Record<string, ForceSensor>, links: Record<string, Link>, joints: Record<string, Joint>, zoom: number, radiusPx = 12): string | null {
+  return sensorMarkers(world, sensors, links, joints, zoom, radiusPx)[0]?.id ?? null;
 }
 
 /**

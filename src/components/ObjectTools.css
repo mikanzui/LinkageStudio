@@ -24,3 +24,11 @@
   .object-tools input:not([type="checkbox"]), .object-tools select, .object-tools .tool-btn, .object-checkbox { min-height: 44px; }
   .object-tools .tool-btn { min-width: 44px; }
 }
+.geometry-options .sensor-target { flex: 1 1 240px; min-width: 0; max-width: 440px; }
+.geometry-options .sensor-target select { flex: 1; width: 0; min-width: 120px; }
+.sensor-reading-value { flex-wrap: wrap; }
+.sensor-reading-value output { flex: 0 0 14ch; width: 14ch; font-size: 16px; font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; }
+.sensor-reading-state { flex: 0 0 24ch; display: grid; grid-template-rows: 15px 15px; align-content: center; font-size: 11px; }
+.sensor-partial { min-height: 15px; }
+.sensor-reading-value > span, .sensor-reading-status, .sensor-partial { color: #bbb; font-size: 11px; }
+.sensor-readout .placement-identity { max-width: 240px; white-space: normal; overflow-wrap: anywhere; }

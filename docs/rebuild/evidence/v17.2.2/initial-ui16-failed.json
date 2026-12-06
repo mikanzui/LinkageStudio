@@ -1,0 +1,1028 @@
+{
+  "output": "C:\\Users\\jaket\\Downloads\\Slinker160626update\\.rebuild.local\\evidence\\ui16\\webkit-VoiAta",
+  "engine": "webkit",
+  "browser": "27.2",
+  "sourceStart": {
+    "commit": "a9d5329c147ff2409495c2071471cc5e194a60ea",
+    "sourceSha256": "2f0667139d6aae9d646737fbf32da97b97a6a68dc6f9e3ccb1c1ed8006a495a6",
+    "sourceFiles": 159,
+    "cloudBoundary": "mock",
+    "base": "/LinkageStudio/"
+  },
+  "sourceEnd": {
+    "commit": "a9d5329c147ff2409495c2071471cc5e194a60ea",
+    "sourceSha256": "2f0667139d6aae9d646737fbf32da97b97a6a68dc6f9e3ccb1c1ed8006a495a6",
+    "sourceFiles": 159,
+    "cloudBoundary": "mock",
+    "base": "/LinkageStudio/"
+  },
+  "passed": false,
+  "results": [
+    {
+      "profile": {
+        "id": "desktop",
+        "width": 1440,
+        "height": 1000,
+        "touch": false
+      },
+      "passed": true,
+      "checks": [
+        "real-time translated/scaled fan, 220ms/38ms stagger, 340ms hold and inert closing frames",
+        "actual held sweep assigns once on release; undo/redo restores whole graph",
+        "reduced-motion keeps the compact menu without opening or closing animation",
+        "Escape rolls back a held membership edit without late release",
+        "hold sweep debounces within a pill and rearms after leaving, as in the fork",
+        "right-click targets the tracer rather than prior joint; held single assignment can revisit the final body",
+        "container resize cancels a held edit and late release cannot restore it",
+        "add-and-assign only on release, one graph undo",
+        "delete only on release, one graph undo",
+        "native right-click context menu and arrow/Enter/Escape route",
+        "actual menu stays inside all four canvas edges; dismissal click does not draw",
+        "Shift+F10 and focus return work without pointer hold",
+        "tap/keyboard-accessible object actions without mandatory hold",
+        "custom native checkbox/range paint, focus/Space/arrows, coarse hit rows and saved physics values",
+        "twelve-body legacy-sized projects retain a fan instead of the old six-body list cutoff",
+        "many-body bounded scrolling menu reaches the last full accessible name"
+      ],
+      "motion": {
+        "delay": 361,
+        "opening": [
+          {
+            "key": "body:base",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 220,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "frames": [
+              {
+                "composite": "auto",
+                "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+                "offset": 0,
+                "computedOffset": 0,
+                "transform": "translate(calc(-50% + 73.898586px), calc(-50% - 3.872861px)) rotate(357deg) scale(0.7)",
+                "opacity": "0"
+              },
+              {
+                "composite": "auto",
+                "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+                "offset": 1,
+                "computedOffset": 1,
+                "transform": "translate(-50%, -50%) rotate(357deg) scale(1)",
+                "opacity": "1"
+              }
+            ]
+          },
+          {
+            "key": "body:body1",
+            "timing": {
+              "delay": 38,
+              "direction": "normal",
+              "duration": 220,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "frames": [
+              {
+                "composite": "auto",
+                "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+                "offset": 0,
+                "computedOffset": 0,
+                "transform": "translate(calc(-50% + 64.721858px), calc(-50% + 35.875912px)) rotate(29deg) scale(0.7)",
+                "opacity": "0"
+              },
+              {
+                "composite": "auto",
+                "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+                "offset": 1,
+                "computedOffset": 1,
+                "transform": "translate(-50%, -50%) rotate(29deg) scale(1)",
+                "opacity": "1"
+              }
+            ]
+          },
+          {
+            "key": "body:body2",
+            "timing": {
+              "delay": 76,
+              "direction": "normal",
+              "duration": 220,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "frames": [
+              {
+                "composite": "auto",
+                "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+                "offset": 0,
+                "computedOffset": 0,
+                "transform": "translate(calc(-50% + 35.875912px), calc(-50% + 64.721858px)) rotate(61deg) scale(0.7)",
+                "opacity": "0"
+              },
+              {
+                "composite": "auto",
+                "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+                "offset": 1,
+                "computedOffset": 1,
+                "transform": "translate(-50%, -50%) rotate(61deg) scale(1)",
+                "opacity": "1"
+              }
+            ]
+          },
+          {
+            "key": "body:body3",
+            "timing": {
+              "delay": 114,
+              "direction": "normal",
+              "duration": 220,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "frames": [
+              {
+                "composite": "auto",
+                "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+                "offset": 0,
+                "computedOffset": 0,
+                "transform": "translate(calc(-50% - 3.872861px), calc(-50% + 73.898586px)) rotate(-87deg) scale(0.7)",
+                "opacity": "0"
+              },
+              {
+                "composite": "auto",
+                "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+                "offset": 1,
+                "computedOffset": 1,
+                "transform": "translate(-50%, -50%) rotate(-87deg) scale(1)",
+                "opacity": "1"
+              }
+            ]
+          }
+        ],
+        "frames": [
+          {
+            "time": 0,
+            "closing": false,
+            "transform": "matrix(0.699041, -0.036635, 0.036635, 0.699041, 48.672024, -13.872861)",
+            "opacity": "0",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 27,
+            "closing": false,
+            "transform": "matrix(0.711379, -0.037282, 0.037282, 0.711379, 45.628502, -13.713357)",
+            "opacity": "0.041185",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 43,
+            "closing": false,
+            "transform": "matrix(0.736907, -0.03862, 0.03862, 0.736907, 39.331741, -13.383357)",
+            "opacity": "0.126393",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 58,
+            "closing": false,
+            "transform": "matrix(0.78002, -0.040879, 0.040879, 0.78002, 28.697226, -12.826026)",
+            "opacity": "0.2703",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 74,
+            "closing": false,
+            "transform": "matrix(0.838402, -0.043939, 0.043939, 0.838402, 14.296275, -12.071304)",
+            "opacity": "0.465175",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 90,
+            "closing": false,
+            "transform": "matrix(0.888297, -0.046554, 0.046554, 0.888297, 1.988803, -11.426297)",
+            "opacity": "0.63172",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 105,
+            "closing": false,
+            "transform": "matrix(0.922317, -0.048337, 0.048337, 0.922317, -6.40276, -10.986514)",
+            "opacity": "0.745275",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 121,
+            "closing": false,
+            "transform": "matrix(0.948202, -0.049693, 0.049693, 0.948202, -12.787834, -10.651886)",
+            "opacity": "0.831678",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 151,
+            "closing": false,
+            "transform": "matrix(0.978093, -0.05126, 0.05126, 0.978093, -20.160997, -10.265475)",
+            "opacity": "0.931452",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 166,
+            "closing": false,
+            "transform": "matrix(0.98695, -0.051724, 0.051724, 0.98695, -22.345688, -10.15098)",
+            "opacity": "0.961016",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 183,
+            "closing": false,
+            "transform": "matrix(0.993546, -0.05207, 0.05207, 0.993546, -23.972567, -10.06572)",
+            "opacity": "0.983031",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 198,
+            "closing": false,
+            "transform": "matrix(0.996938, -0.052247, 0.052247, 0.996938, -24.809326, -10.021867)",
+            "opacity": "0.994354",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 214,
+            "closing": false,
+            "transform": "matrix(0.998511, -0.05233, 0.05233, 0.998511, -25.197323, -10.001533)",
+            "opacity": "0.999604",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 229,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -25.226563, -10)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 245,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -25.226563, -10)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 260,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -25.226563, -10)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 276,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -25.226563, -10)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 293,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -25.226563, -10)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 308,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -25.226563, -10)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 324,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -25.226563, -10)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 340,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -25.226563, -10)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 355,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -25.226563, -10)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 370,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -25.226563, -10)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 386,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -25.226563, -10)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 401,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -25.226563, -10)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 416,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -25.226563, -10)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 432,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -25.226563, -10)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 448,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -25.226563, -10)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 464,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -25.226563, -10)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 479,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -25.226563, -10)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 495,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -25.226563, -10)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 549,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -25.226563, -10)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 563,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -25.226563, -10)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 570,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -25.226563, -10)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 590,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -25.226563, -10)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 621,
+            "closing": true,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -25.226563, -10)",
+            "opacity": "1",
+            "inert": true,
+            "disabled": true
+          },
+          {
+            "time": 636,
+            "closing": true,
+            "transform": "matrix(0.997864, -0.052296, 0.052296, 0.997864, -25.037703, -10.009898)",
+            "opacity": "0.997444",
+            "inert": true,
+            "disabled": true
+          },
+          {
+            "time": 652,
+            "closing": true,
+            "transform": "matrix(0.995149, -0.052154, 0.052154, 0.995149, -24.367933, -10.044999)",
+            "opacity": "0.988381",
+            "inert": true,
+            "disabled": true
+          },
+          {
+            "time": 668,
+            "closing": true,
+            "transform": "matrix(0.990062, -0.051887, 0.051887, 0.990062, -23.11315, -10.11076)",
+            "opacity": "0.971401",
+            "inert": true,
+            "disabled": true
+          },
+          {
+            "time": 684,
+            "closing": true,
+            "transform": "matrix(0.982025, -0.051466, 0.051466, 0.982025, -21.130861, -10.214646)",
+            "opacity": "0.944577",
+            "inert": true,
+            "disabled": true
+          },
+          {
+            "time": 699,
+            "closing": true,
+            "transform": "matrix(0.971083, -0.050892, 0.050892, 0.971083, -18.431709, -10.356103)",
+            "opacity": "0.908052",
+            "inert": true,
+            "disabled": true
+          },
+          {
+            "time": 715,
+            "closing": true,
+            "transform": "matrix(0.954623, -0.05003, 0.05003, 0.954623, -14.371616, -10.568884)",
+            "opacity": "0.85311",
+            "inert": true,
+            "disabled": true
+          },
+          {
+            "time": 730,
+            "closing": true,
+            "transform": "matrix(0.933089, -0.048901, 0.048901, 0.933089, -9.059953, -10.847256)",
+            "opacity": "0.781232",
+            "inert": true,
+            "disabled": true
+          },
+          {
+            "time": 746,
+            "closing": true,
+            "transform": "matrix(0.900896, -0.047214, 0.047214, 0.900896, -1.119006, -11.263424)",
+            "opacity": "0.673775",
+            "inert": true,
+            "disabled": true
+          },
+          {
+            "time": 761,
+            "closing": true,
+            "transform": "matrix(0.858807, -0.045008, 0.045008, 0.858807, 9.26297, -11.80752)",
+            "opacity": "0.533286",
+            "inert": true,
+            "disabled": true
+          },
+          {
+            "time": 778,
+            "closing": true,
+            "transform": "matrix(0.797956, -0.041819, 0.041819, 0.797956, 24.273016, -12.594163)",
+            "opacity": "0.330169",
+            "inert": true,
+            "disabled": true
+          },
+          {
+            "time": 793,
+            "closing": true,
+            "transform": "matrix(0.749114, -0.039259, 0.039259, 0.749114, 36.320694, -13.225555)",
+            "opacity": "0.167139",
+            "inert": true,
+            "disabled": true
+          },
+          {
+            "time": 808,
+            "closing": true,
+            "transform": "matrix(0.718805, -0.037671, 0.037671, 0.718805, 43.79681, -13.617362)",
+            "opacity": "0.065972",
+            "inert": true,
+            "disabled": true
+          },
+          {
+            "time": 823,
+            "closing": true,
+            "transform": "matrix(0.70401, -0.036896, 0.036896, 0.70401, 47.446159, -13.808616)",
+            "opacity": "0.016588",
+            "inert": true,
+            "disabled": true
+          },
+          {
+            "time": 839,
+            "closing": true,
+            "transform": "matrix(0.699093, -0.036638, 0.036638, 0.699093, 48.659069, -13.872182)",
+            "opacity": "0.000175",
+            "inert": true,
+            "disabled": true
+          },
+          {
+            "time": 855,
+            "closing": true,
+            "transform": "matrix(0.699041, -0.036635, 0.036635, 0.699041, 48.672024, -13.872861)",
+            "opacity": "0",
+            "inert": true,
+            "disabled": true
+          },
+          {
+            "time": 871,
+            "closing": false,
+            "disabled": true
+          }
+        ]
+      },
+      "glyph": {
+        "width": 14,
+        "height": 14,
+        "appearance": "none",
+        "borderRadius": "4px",
+        "after": "matrix(0, 0, 0, 0, 0, 0)",
+        "labelHeight": 16
+      },
+      "surface": {
+        "height": 24,
+        "background": "rgba(0, 0, 0, 0)",
+        "appearance": "none",
+        "thumb": "",
+        "thumbSize": "14px"
+      },
+      "radio": {
+        "radius": "50%",
+        "appearance": "none"
+      },
+      "errors": [],
+      "trustedEvents": 133
+    },
+    {
+      "profile": {
+        "id": "portrait",
+        "width": 1024,
+        "height": 1366,
+        "touch": true
+      },
+      "passed": false,
+      "checks": [],
+      "errors": [],
+      "failure": "AssertionError [ERR_ASSERTION]: Closing must really retract\n    at file:///C:/Users/jaket/Downloads/Slinker160626update/scripts/rebuild/verify-ui16-browser.mjs:62:3"
+    },
+    {
+      "profile": {
+        "id": "split",
+        "width": 512,
+        "height": 900,
+        "touch": true
+      },
+      "passed": true,
+      "checks": [
+        "real-time translated/scaled fan, 220ms/38ms stagger, 340ms hold and inert closing frames",
+        "actual held sweep assigns once on release; undo/redo restores whole graph",
+        "reduced-motion keeps the compact menu without opening or closing animation",
+        "Escape rolls back a held membership edit without late release",
+        "hold sweep debounces within a pill and rearms after leaving, as in the fork",
+        "right-click targets the tracer rather than prior joint; held single assignment can revisit the final body",
+        "container resize cancels a held edit and late release cannot restore it",
+        "add-and-assign only on release, one graph undo",
+        "delete only on release, one graph undo",
+        "native right-click context menu and arrow/Enter/Escape route",
+        "actual menu stays inside all four canvas edges; dismissal click does not draw",
+        "Shift+F10 and focus return work without pointer hold",
+        "tap/keyboard-accessible object actions without mandatory hold",
+        "custom native checkbox/range paint, focus/Space/arrows, coarse hit rows and saved physics values",
+        "twelve-body legacy-sized projects retain a fan instead of the old six-body list cutoff",
+        "many-body bounded scrolling menu reaches the last full accessible name"
+      ],
+      "motion": {
+        "delay": 360,
+        "opening": [
+          {
+            "key": "body:base",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 220,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "frames": [
+              {
+                "composite": "auto",
+                "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+                "offset": 0,
+                "computedOffset": 0,
+                "transform": "translate(calc(-50% + 127.82458px), calc(-50% - 6.699002px)) rotate(357deg) scale(0.7)",
+                "opacity": "0"
+              },
+              {
+                "composite": "auto",
+                "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+                "offset": 1,
+                "computedOffset": 1,
+                "transform": "translate(-50%, -50%) rotate(357deg) scale(1)",
+                "opacity": "1"
+              }
+            ]
+          },
+          {
+            "key": "body:body1",
+            "timing": {
+              "delay": 38,
+              "direction": "normal",
+              "duration": 220,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "frames": [
+              {
+                "composite": "auto",
+                "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+                "offset": 0,
+                "computedOffset": 0,
+                "transform": "translate(calc(-50% + 111.951323px), calc(-50% + 62.055631px)) rotate(29deg) scale(0.7)",
+                "opacity": "0"
+              },
+              {
+                "composite": "auto",
+                "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+                "offset": 1,
+                "computedOffset": 1,
+                "transform": "translate(-50%, -50%) rotate(29deg) scale(1)",
+                "opacity": "1"
+              }
+            ]
+          },
+          {
+            "key": "body:body2",
+            "timing": {
+              "delay": 76,
+              "direction": "normal",
+              "duration": 220,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "frames": [
+              {
+                "composite": "auto",
+                "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+                "offset": 0,
+                "computedOffset": 0,
+                "transform": "translate(calc(-50% + 62.055631px), calc(-50% + 111.951323px)) rotate(61deg) scale(0.7)",
+                "opacity": "0"
+              },
+              {
+                "composite": "auto",
+                "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+                "offset": 1,
+                "computedOffset": 1,
+                "transform": "translate(-50%, -50%) rotate(61deg) scale(1)",
+                "opacity": "1"
+              }
+            ]
+          },
+          {
+            "key": "body:body3",
+            "timing": {
+              "delay": 114,
+              "direction": "normal",
+              "duration": 220,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "forwards",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "frames": [
+              {
+                "composite": "auto",
+                "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+                "offset": 0,
+                "computedOffset": 0,
+                "transform": "translate(calc(-50% - 6.699002px), calc(-50% + 127.82458px)) rotate(-87deg) scale(0.7)",
+                "opacity": "0"
+              },
+              {
+                "composite": "auto",
+                "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+                "offset": 1,
+                "computedOffset": 1,
+                "transform": "translate(-50%, -50%) rotate(-87deg) scale(1)",
+                "opacity": "1"
+              }
+            ]
+          }
+        ],
+        "frames": [
+          {
+            "time": 0,
+            "closing": false,
+            "transform": "matrix(0.699093, -0.036638, 0.036638, 0.699093, 100.638115, -28.697828)",
+            "opacity": "0.000175",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 26,
+            "closing": false,
+            "transform": "matrix(0.712463, -0.037339, 0.037339, 0.712463, 94.933846, -28.39888)",
+            "opacity": "0.044801",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 56,
+            "closing": false,
+            "transform": "matrix(0.78002, -0.040879, 0.040879, 0.78002, 66.109512, -26.888262)",
+            "opacity": "0.2703",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 88,
+            "closing": false,
+            "transform": "matrix(0.888297, -0.046554, 0.046554, 0.888297, 19.911163, -24.467108)",
+            "opacity": "0.63172",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 112,
+            "closing": false,
+            "transform": "matrix(0.937971, -0.049157, 0.049157, 0.937971, -1.2829, -23.356375)",
+            "opacity": "0.797526",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 135,
+            "closing": false,
+            "transform": "matrix(0.966538, -0.050654, 0.050654, 0.966538, -13.471754, -22.717583)",
+            "opacity": "0.892882",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 169,
+            "closing": false,
+            "transform": "matrix(0.989232, -0.051843, 0.051843, 0.989232, -23.154648, -22.210125)",
+            "opacity": "0.968633",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 197,
+            "closing": false,
+            "transform": "matrix(0.997094, -0.052255, 0.052255, 0.997094, -26.509014, -22.03433)",
+            "opacity": "0.994875",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 216,
+            "closing": false,
+            "transform": "matrix(0.998617, -0.052335, 0.052335, 0.998617, -27.158522, -22.00029)",
+            "opacity": "0.999957",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 257,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -27.164063, -22)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 289,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -27.164063, -22)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 322,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -27.164063, -22)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 352,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -27.164063, -22)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 386,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -27.164063, -22)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 416,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -27.164063, -22)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 448,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -27.164063, -22)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 480,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -27.164063, -22)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 559,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -27.164063, -22)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 579,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -27.164063, -22)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 591,
+            "closing": false,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -27.164063, -22)",
+            "opacity": "1",
+            "inert": false,
+            "disabled": false
+          },
+          {
+            "time": 623,
+            "closing": true,
+            "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, -27.164063, -22)",
+            "opacity": "1",
+            "inert": true,
+            "disabled": true
+          },
+          {
+            "time": 653,
+            "closing": true,
+            "transform": "matrix(0.995383, -0.052166, 0.052166, 0.995383, -25.778784, -22.072599)",
+            "opacity": "0.989163",
+            "inert": true,
+            "disabled": true
+          },
+          {
+            "time": 688,
+            "closing": true,
+            "transform": "matrix(0.980776, -0.0514, 0.0514, 0.980776, -19.546494, -22.39922)",
+            "opacity": "0.940406",
+            "inert": true,
+            "disabled": true
+          },
+          {
+            "time": 729,
+            "closing": true,
+            "transform": "matrix(0.937971, -0.049157, 0.049157, 0.937971, -1.2829, -23.356375)",
+            "opacity": "0.797526",
+            "inert": true,
+            "disabled": true
+          },
+          {
+            "time": 776,
+            "closing": true,
+            "transform": "matrix(0.812802, -0.042597, 0.042597, 0.812802, 52.122379, -26.155226)",
+            "opacity": "0.379725",
+            "inert": true,
+            "disabled": true
+          },
+          {
+            "time": 814,
+            "closing": true,
+            "transform": "matrix(0.713605, -0.037398, 0.037398, 0.713605, 94.446373, -28.373333)",
+            "opacity": "0.048615",
+            "inert": true,
+            "disabled": true
+          },
+          {
+            "time": 855,
+            "closing": true,
+            "transform": "matrix(0.699041, -0.036635, 0.036635, 0.699041, 100.660515, -28.699003)",
+            "opacity": "0",
+            "inert": true,
+            "disabled": true
+          },
+          {
+            "time": 887,
+            "closing": false,
+            "disabled": true
+          }
+        ]
+      },
+      "glyph": {
+        "width": 14,
+        "height": 14,
+        "appearance": "none",
+        "borderRadius": "4px",
+        "after": "matrix(0, 0, 0, 0, 0, 0)",
+        "labelHeight": 44
+      },
+      "surface": {
+        "height": 44,
+        "background": "rgba(0, 0, 0, 0)",
+        "appearance": "none",
+        "thumb": "",
+        "thumbSize": "18px"
+      },
+      "radio": {
+        "radius": "50%",
+        "appearance": "none"
+      },
+      "errors": [],
+      "trustedEvents": 136
+    }
+  ],
+  "nativePicker": "actual native chooser event and file input",
+  "physicalIPadVerified": false
+}

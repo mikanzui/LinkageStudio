@@ -28,7 +28,7 @@ function interactionCheckpoint() {
   return {
     mechanism: { ...snapshotMechanism(m), angleConstraints: structuredClone(m.angleConstraints), past: m.past, future: m.future },
     editor: structuredClone({ selectedIds: e.selectedIds, outlinePoints: e.outlinePoints, frozenOutlineWorldPoints: e.frozenOutlineWorldPoints, arcSelector: e.arcSelector,
-      sliderPointA: e.sliderPointA, colliderPointA: e.colliderPointA, editingOutlineId: e.editingOutlineId, editingVertexIndex: e.editingVertexIndex, selectionGesture: e.selectionGesture, shapeGesture: e.shapeGesture, trimStroke: e.trimStroke, trimPreview: e.trimPreview, springPlacement: e.springPlacement, springReattachId: e.springReattachId, placementCommitted: e.placementCommitted }),
+      sliderPointA: e.sliderPointA, colliderPointA: e.colliderPointA, editingOutlineId: e.editingOutlineId, editingVertexIndex: e.editingVertexIndex, selectionGesture: e.selectionGesture, shapeGesture: e.shapeGesture, trimStroke: e.trimStroke, trimPreview: e.trimPreview, springPlacement: e.springPlacement, springReattachId: e.springReattachId, forceSensorPlacement: e.forceSensorPlacement, placementCommitted: e.placementCommitted }),
   };
 }
 
@@ -70,7 +70,7 @@ export function MechanismCanvas() {
     }
     checkpoint.current = null;
     setInteractionActive(interactionOwner.current, false);
-    if (active) useEditorStore.setState({ springPlacement: null, springReattachId: null, placementCommitted: false });
+    if (active) useEditorStore.setState({ springPlacement: null, springReattachId: null, forceSensorPlacement: null, placementCommitted: false });
   }, []);
 
   const renderLoop = useCallback(function drawFrame() {
@@ -98,6 +98,7 @@ export function MechanismCanvas() {
         placementTool: editor.mode === 'create' && editor.activeTool === 'joint' ? editor.createTool : null,
         springPlacement: editor.springPlacement,
         springSnapSteps: editor.springSnapSteps,
+        sensorTargetLinkId: editor.forceSensorPlacement?.documentEpoch === mechanism.documentEpoch ? editor.forceSensorPlacement.targetLinkId : null,
         forceSensors: mechanism.forceSensors,
         forceAnalysis: editor.mode === 'simulate' ? sim.solverResult?.forceAnalysis : undefined,
         showLoads: editor.showLoads,
@@ -296,7 +297,7 @@ export function MechanismCanvas() {
   useEffect(() => registerInteractionCancellation(cancelGesture), [cancelGesture]);
 
   useEffect(() => {
-    const blur = () => { cancelGesture(); useEditorStore.setState({ springPlacement: null, springReattachId: null }); if (useEditorStore.getState().mode === 'simulate') useSimulationStore.getState().pause(); };
+    const blur = () => { cancelGesture(); useEditorStore.setState({ springPlacement: null, springReattachId: null, forceSensorPlacement: null }); if (useEditorStore.getState().mode === 'simulate') useSimulationStore.getState().pause(); };
     const hidden = () => { if (document.hidden) blur(); };
     const palm = (event: PointerEvent) => {
       if (gesture.current.penId !== null && event.pointerType === 'touch') { event.preventDefault(); event.stopPropagation(); }
@@ -416,7 +417,7 @@ export function MechanismCanvas() {
         }
 
         if (componentHit || hitTestSpring(worldPos, mechanism.springs, mechanism.joints, mechanism.links, editor.camera.zoom)
-          || hitTestSensor(worldPos, mechanism.forceSensors, mechanism.links, mechanism.joints, editor.camera.zoom)
+          || hitTestSensor(worldPos, mechanism.forceSensors, mechanism.links, mechanism.joints, editor.camera.zoom, 18)
           || hitTestTracer(worldPos, mechanism.tracers, mechanism.bodies, mechanism.joints, editor.camera.zoom)
           || editor.activeTool === 'pan' || (editor.activeTool === 'select' && editor.selectMode !== 'single')
           || (editor.activeTool === 'joint' && ['rectangle','circle','ngon','trim','mirror','spring','damper','torsion','force-sensor'].includes(editor.createTool))) {

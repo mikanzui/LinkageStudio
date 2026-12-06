@@ -1,8 +1,8 @@
 # Linkage Studio Rebuild Master Plan
 
 Updated: 2026-12-06. Owner: Codex; product scope follows user direction.
-Current release work: **17.2.1**, Playground-derived defaults for new spring,
-damper and torsion placements. See [defaults plan](v17.2.1-defaults.md).
+Current release work: **17.2.2**, force-sensor targeting and direct measurement,
+including the separately committed17.2.1 defaults. See [sensor plan](force-sensor-follow-up.md).
 The earlier17.1.0 selection/trim release remains qualified. Earlier
 dated release scopes below are historical, not the current release identity.
 Historical stage summary: G0-G7 accepted; G8 code/browser/DXF checkpoint verified. User resumed
@@ -20,6 +20,16 @@ G7: [tracing and model-load acceptance](evidence/g7/acceptance.md).
 G8: [versioned checkpoint and open target limits](evidence/g8/acceptance.md).
 
 ## Start Here Every Session
+
+### 17.2.2 Force Sensor Workflow
+
+Local code/browser release scope ACCEPTED; publication pending. Explicit crowded
+link choices, Measure and a dark live/paused readout; marker taps inspect rather
+than pull.1095 domain/30 tooling, typecheck/lint/build/audit0 and all eight normal
+production reports PASS. Native held-pull stress caught a real narrow readout
+resize/cancellation issue, now fixed and regression-tested. Final cumulative24/24
+and48 independent CAD parses PASS. Hosted release gate pending; see [plan](force-sensor-follow-up.md) and
+[evidence](evidence/v17.2.2/acceptance.md). No user routine gate unlock.
 
 ### 17.2.1 Playground Defaults
 
