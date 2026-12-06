@@ -1,0 +1,98 @@
+{
+  "output": "C:\\Users\\jaket\\Downloads\\Slinker160626update\\.rebuild.local\\evidence\\cumulative\\through-g10-6LLlF0",
+  "sourceStart": {
+    "commit": "b45d76f21d7a02f7698704a67703fb637fb53a64",
+    "sourceSha256": "931390a826bae6e5b91bda213615eba53cdde2bb02f1db1116ae750c5f983d64",
+    "sourceFiles": 159,
+    "cloudBoundary": "mock",
+    "base": "/LinkageStudio/"
+  },
+  "sourceEnd": {
+    "commit": "b45d76f21d7a02f7698704a67703fb637fb53a64",
+    "sourceSha256": "931390a826bae6e5b91bda213615eba53cdde2bb02f1db1116ae750c5f983d64",
+    "sourceFiles": 159,
+    "cloudBoundary": "mock",
+    "base": "/LinkageStudio/"
+  },
+  "results": [
+    {
+      "gate": 10,
+      "script": "verify-g10-production.mjs",
+      "engine": "webkit",
+      "startedAt": "2026-12-06T22:33:32.782Z",
+      "finishedAt": "2026-12-06T22:34:02.049Z",
+      "exitCode": 0,
+      "passed": true,
+      "evidence": {
+        "output": "C:\\Users\\jaket\\Downloads\\Slinker160626update\\.rebuild.local\\evidence\\g10\\webkit-production-ZQ4zh5",
+        "passed": true
+      }
+    },
+    {
+      "gate": 10,
+      "script": "verify-g10-production.mjs",
+      "engine": "chromium",
+      "startedAt": "2026-12-06T22:34:02.051Z",
+      "finishedAt": "2026-12-06T22:34:37.162Z",
+      "exitCode": 0,
+      "passed": true,
+      "evidence": {
+        "output": "C:\\Users\\jaket\\Downloads\\Slinker160626update\\.rebuild.local\\evidence\\g10\\chromium-production-GEJgpp",
+        "passed": true
+      }
+    },
+    {
+      "gate": 1,
+      "script": "verify-g1-browser.mjs",
+      "engine": "webkit",
+      "startedAt": "2026-12-06T22:34:37.163Z",
+      "finishedAt": "2026-12-06T22:35:05.971Z",
+      "exitCode": 0,
+      "passed": true,
+      "evidence": {
+        "output": "C:\\Users\\jaket\\Downloads\\Slinker160626update\\.rebuild.local\\evidence\\g1\\browser-Tq4r8q",
+        "reportSha256": "5325d938451e4e199474f80cd971cc48ad3f4e30f37b365aeaf1c8bda3e6f6f6",
+        "passed": true
+      }
+    },
+    {
+      "gate": 1,
+      "script": "verify-g1-browser.mjs",
+      "engine": "chromium",
+      "startedAt": "2026-12-06T22:35:05.972Z",
+      "finishedAt": "2026-12-06T22:37:00.613Z",
+      "exitCode": 1,
+      "passed": false,
+      "evidence": {
+        "profile": {
+          "id": "tablet-portrait",
+          "width": 1024,
+          "height": 1366,
+          "touch": true
+        },
+        "passed": true,
+        "checks": [
+          "real-pointer create/body assignment/fix/undo/redo",
+          "coordinate commit/undo/Escape cancellation",
+          "text-field shortcuts cannot edit graph",
+          "UI delete/undo",
+          "native-save cancellation is not success",
+          "dirty-open cancellation preserves graph",
+          "airer.slinker: UI import/invalid-preserve/download/complete-reopen",
+          "working-screen.json: UI import/invalid-preserve/download/complete-reopen",
+          "picker cancel cleanup/retry"
+        ],
+        "errors": [],
+        "pixelStats": {
+          "colors": 10937,
+          "width": 1940,
+          "height": 2562,
+          "touchAction": "none"
+        }
+      }
+    }
+  ],
+  "plannedRuns": 24,
+  "abortedAfterFailure": true,
+  "passed": false
+}

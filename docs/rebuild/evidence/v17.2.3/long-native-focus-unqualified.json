@@ -1,0 +1,421 @@
+{
+  "engine": "chromium",
+  "url": "http://127.0.0.1:5188/LinkageStudio/",
+  "version": "Slinker v17.2.3",
+  "seconds": 180,
+  "passed": false,
+  "failure": "AssertionError [ERR_ASSERTION]: A real focus-loss event must be delivered; otherwise the focus test is unqualified\n    at cycle (file:///C:/Users/jaket/Downloads/Slinker160626update/scripts/rebuild/verify-playground-soak.mjs:46:27)\n    at runNextTicks (node:internal/process/task_queues:64:5)\n    at process.processImmediate (node:internal/timers:472:9)\n    at async file:///C:/Users/jaket/Downloads/Slinker160626update/scripts/rebuild/verify-playground-soak.mjs:94:5",
+  "errors": [],
+  "samples": [
+    {
+      "focusEvents": [
+        {
+          "type": "blur",
+          "trusted": true,
+          "visibility": "visible"
+        },
+        {
+          "type": "focus",
+          "trusted": true,
+          "visibility": "visible"
+        }
+      ],
+      "backgroundPlaying": false,
+      "playing": true,
+      "expected": true,
+      "awayStart": 0.07,
+      "awayEnd": 0.07,
+      "returnedTime": 0.7
+    },
+    {
+      "focusEvents": [
+        {
+          "type": "blur",
+          "trusted": true,
+          "visibility": "visible"
+        },
+        {
+          "type": "focus",
+          "trusted": true,
+          "visibility": "visible"
+        }
+      ],
+      "backgroundPlaying": false,
+      "playing": false,
+      "expected": false,
+      "awayStart": 0.85,
+      "awayEnd": 0.85,
+      "returnedTime": 0.85
+    },
+    {
+      "wall": 1796596821052,
+      "time": 6.12,
+      "frames": 847,
+      "maxGap": 433.3000000000002,
+      "longTasks": 0,
+      "last": 9502.4,
+      "alerts": [],
+      "memory": 20438779
+    },
+    {
+      "wall": 1796596826067,
+      "time": 11.33,
+      "frames": 1449,
+      "maxGap": 433.3000000000002,
+      "longTasks": 0,
+      "last": 14519.2,
+      "alerts": [],
+      "memory": 15521108
+    },
+    {
+      "wall": 1796596831090,
+      "time": 16.57,
+      "frames": 2052,
+      "maxGap": 433.3000000000002,
+      "longTasks": 0,
+      "last": 19544.3,
+      "alerts": [],
+      "memory": 10559992
+    },
+    {
+      "wall": 1796596836122,
+      "time": 21.78,
+      "frames": 2655,
+      "maxGap": 433.3000000000002,
+      "longTasks": 0,
+      "last": 24577.7,
+      "alerts": [],
+      "memory": 21503052
+    },
+    {
+      "wall": 1796596841157,
+      "time": 27.03,
+      "frames": 3259,
+      "maxGap": 433.3000000000002,
+      "longTasks": 0,
+      "last": 29611.2,
+      "alerts": [],
+      "memory": 14876484
+    },
+    {
+      "wall": 1796596846198,
+      "time": 32.28,
+      "frames": 3864,
+      "maxGap": 433.3000000000002,
+      "longTasks": 0,
+      "last": 34652.9,
+      "alerts": [],
+      "memory": 24605972
+    },
+    {
+      "wall": 1796596851240,
+      "time": 37.52,
+      "frames": 4466,
+      "maxGap": 433.3000000000002,
+      "longTasks": 0,
+      "last": 39694.6,
+      "alerts": [],
+      "memory": 19584152
+    },
+    {
+      "wall": 1796596856293,
+      "time": 42.78,
+      "frames": 5071,
+      "maxGap": 433.3000000000002,
+      "longTasks": 0,
+      "last": 44744.8,
+      "alerts": [],
+      "memory": 23684284
+    },
+    {
+      "wall": 1796596861326,
+      "time": 48.03,
+      "frames": 5674,
+      "maxGap": 433.3000000000002,
+      "longTasks": 0,
+      "last": 49778.2,
+      "alerts": [],
+      "memory": 27432636
+    },
+    {
+      "wall": 1796596866359,
+      "time": 53.27,
+      "frames": 6278,
+      "maxGap": 433.3000000000002,
+      "longTasks": 0,
+      "last": 54811.7,
+      "alerts": [],
+      "memory": 33885780
+    },
+    {
+      "wall": 1796596871400,
+      "time": 58.52,
+      "frames": 6883,
+      "maxGap": 433.3000000000002,
+      "longTasks": 0,
+      "last": 59853.3,
+      "alerts": [],
+      "memory": 20780132
+    },
+    {
+      "wall": 1796596876441,
+      "time": 63.77,
+      "frames": 7487,
+      "maxGap": 433.3000000000002,
+      "longTasks": 0,
+      "last": 64895,
+      "alerts": [],
+      "memory": 34480013
+    },
+    {
+      "wall": 1796596881471,
+      "time": 69.02,
+      "frames": 8090,
+      "maxGap": 433.3000000000002,
+      "longTasks": 0,
+      "last": 69920.2,
+      "alerts": [],
+      "memory": 23707813
+    },
+    {
+      "wall": 1796596886499,
+      "time": 74.25,
+      "frames": 8678,
+      "maxGap": 433.3000000000002,
+      "longTasks": 0,
+      "last": 74953.5,
+      "alerts": [],
+      "memory": 18649805
+    },
+    {
+      "wall": 1796596891525,
+      "time": 79.48,
+      "frames": 9275,
+      "maxGap": 433.3000000000002,
+      "longTasks": 0,
+      "last": 79978.5,
+      "alerts": [],
+      "memory": 31041157
+    },
+    {
+      "wall": 1796596896560,
+      "time": 84.73,
+      "frames": 9877,
+      "maxGap": 433.3000000000002,
+      "longTasks": 0,
+      "last": 85012.1,
+      "alerts": [],
+      "memory": 29642725
+    },
+    {
+      "wall": 1796596901602,
+      "time": 89.98,
+      "frames": 10482,
+      "maxGap": 433.3000000000002,
+      "longTasks": 0,
+      "last": 90053.9,
+      "alerts": [],
+      "memory": 27304665
+    },
+    {
+      "wall": 1796596906643,
+      "time": 95.23,
+      "frames": 11086,
+      "maxGap": 433.3000000000002,
+      "longTasks": 0,
+      "last": 95095.5,
+      "alerts": [],
+      "memory": 23464305
+    },
+    {
+      "wall": 1796596911678,
+      "time": 100.48,
+      "frames": 11689,
+      "maxGap": 433.3000000000002,
+      "longTasks": 0,
+      "last": 100128.9,
+      "alerts": [],
+      "memory": 39512966
+    },
+    {
+      "wall": 1796596916709,
+      "time": 105.72,
+      "frames": 12292,
+      "maxGap": 433.3000000000002,
+      "longTasks": 0,
+      "last": 105162.4,
+      "alerts": [],
+      "memory": 18550327
+    },
+    {
+      "wall": 1796596921737,
+      "time": 110.95,
+      "frames": 12892,
+      "maxGap": 433.3000000000002,
+      "longTasks": 0,
+      "last": 110187.5,
+      "alerts": [],
+      "memory": 34662023
+    },
+    {
+      "wall": 1796596926775,
+      "time": 116.2,
+      "frames": 13495,
+      "maxGap": 433.3000000000002,
+      "longTasks": 0,
+      "last": 115229.2,
+      "alerts": [],
+      "memory": 33632367
+    },
+    {
+      "wall": 1796596931800,
+      "time": 121.43,
+      "frames": 14097,
+      "maxGap": 433.3000000000002,
+      "longTasks": 0,
+      "last": 120254.2,
+      "alerts": [],
+      "memory": 21038379
+    },
+    {
+      "wall": 1796596936834,
+      "time": 126.68,
+      "frames": 14699,
+      "maxGap": 433.3000000000002,
+      "longTasks": 0,
+      "last": 125287.8,
+      "alerts": [],
+      "memory": 27209419
+    },
+    {
+      "wall": 1796596942194,
+      "time": 132.27,
+      "frames": 15217,
+      "maxGap": 616.6999999999971,
+      "longTasks": 0,
+      "last": 130646.2,
+      "alerts": [],
+      "memory": 24856415
+    },
+    {
+      "wall": 1796596947223,
+      "time": 137.5,
+      "frames": 15812,
+      "maxGap": 616.6999999999971,
+      "longTasks": 0,
+      "last": 135679.7,
+      "alerts": [],
+      "memory": 27555735
+    },
+    {
+      "wall": 1796596952243,
+      "time": 142.73,
+      "frames": 16414,
+      "maxGap": 616.6999999999971,
+      "longTasks": 0,
+      "last": 140696.4,
+      "alerts": [],
+      "memory": 21550343
+    },
+    {
+      "wall": 1796596957273,
+      "time": 147.97,
+      "frames": 17018,
+      "maxGap": 616.6999999999971,
+      "longTasks": 0,
+      "last": 145729.8,
+      "alerts": [],
+      "memory": 23837019
+    },
+    {
+      "wall": 1796596962299,
+      "time": 153.22,
+      "frames": 17621,
+      "maxGap": 616.6999999999971,
+      "longTasks": 0,
+      "last": 150754.8,
+      "alerts": [],
+      "memory": 26686455
+    },
+    {
+      "wall": 1796596967323,
+      "time": 158.43,
+      "frames": 18222,
+      "maxGap": 616.6999999999971,
+      "longTasks": 0,
+      "last": 155771.7,
+      "alerts": [],
+      "memory": 14282087
+    },
+    {
+      "wall": 1796596972371,
+      "time": 163.7,
+      "frames": 18822,
+      "maxGap": 616.6999999999971,
+      "longTasks": 0,
+      "last": 160821.8,
+      "alerts": [],
+      "memory": 32292611
+    },
+    {
+      "wall": 1796596977412,
+      "time": 168.95,
+      "frames": 19426,
+      "maxGap": 616.6999999999971,
+      "longTasks": 0,
+      "last": 165863.5,
+      "alerts": [],
+      "memory": 20372291
+    },
+    {
+      "wall": 1796596982435,
+      "time": 174.18,
+      "frames": 20028,
+      "maxGap": 616.6999999999971,
+      "longTasks": 0,
+      "last": 170888.6,
+      "alerts": [],
+      "memory": 24886167
+    },
+    {
+      "wall": 1796596987461,
+      "time": 179.42,
+      "frames": 20628,
+      "maxGap": 616.6999999999971,
+      "longTasks": 0,
+      "last": 175913.8,
+      "alerts": [],
+      "memory": 40732915
+    },
+    {
+      "wall": 1796596992510,
+      "time": 184.67,
+      "frames": 21227,
+      "maxGap": 616.6999999999971,
+      "longTasks": 0,
+      "last": 180963.6,
+      "alerts": [],
+      "memory": 34131087
+    },
+    {
+      "wall": 1796596997528,
+      "time": 189.88,
+      "frames": 21826,
+      "maxGap": 616.6999999999971,
+      "longTasks": 0,
+      "last": 185980.4,
+      "alerts": [],
+      "memory": 22653223
+    },
+    {
+      "focusEvents": [],
+      "backgroundPlaying": true,
+      "playing": true,
+      "expected": true,
+      "awayStart": 191.43,
+      "awayEnd": 191.73,
+      "returnedTime": 192.42
+    }
+  ],
+  "physicalIPadVerified": false
+}

@@ -1,4 +1,14 @@
-# Testing Slinker17.2.2
+# Testing Slinker17.2.3
+
+17.2.3 adds `simulation-visibility.test.ts` for automatic suspension versus user
+Pause/error/reset intent. `verify-playground-soak.mjs` runs real Projects import,
+long playback, late/repeated native pulls and exact Create restoration. Chrome's
+`--focus-cycle --headed` disables Playwright focus emulation and requires trusted
+blur/focus, background suspension, foreground time advance and capture cancellation.
+Do not run headed focus tests alongside native file-picker suites. WebKit's
+`--lifecycle-code` dispatches explicitly synthetic visibility/focus to exercise
+application routing; it is not native iPad evidence. Normal production and hosted
+CI run the code-route/pull suite in both engines. Physical hardware stays unverified.
 
 17.2.2 adds sensor-targets.test.ts and sensor-workflow.test.ts plus native
 verify-force-sensor-live.mjs. The production drawing runner requires this suite

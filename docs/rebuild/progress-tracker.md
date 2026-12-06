@@ -1,5 +1,20 @@
 # Rebuild Progress Tracker
 
+## 17.2.3 Playground Resume Patch (Qualifying)
+
+Real trusted browser blur/focus reproduces playback remaining paused on17.2.2;
+mode switching resets it. Idle180s/late pull and numerical stress did not freeze.
+Implemented transient automatic-pause intent, visible/focused resume and manual/
+error/reset preservation. Initial native before/after and seven new unit tests
+PASS. Final180s Chrome/WebKit playback, late/repeated pulls, synthetic lifecycle
+routing and all ten normal-production suites PASS. Native focus/capture/manual
+Pause checks PASS separately. Resume checkpoint through-g10-rqe9f4 PASS24/24 and48
+CAD parses. User then requested rounded, less cluttered force gauges before any
+update; that presentation stage and final integrated qualification are next.
+Hosted/live publication pending. One read-only numerical worker is closed, with no edits and unknown
+usage/cost. Lead owns all integration, browser work and acceptance. Original
+dirty checkout remains protected. See [plan](v17.2.3-playground.md).
+
 ## 17.2.2 Force Sensor Workflow (Published)
 
 Defaults checkpointa97a663 is separately committed; picker helper integrated as

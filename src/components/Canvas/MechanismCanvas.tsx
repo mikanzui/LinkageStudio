@@ -297,8 +297,11 @@ export function MechanismCanvas() {
   useEffect(() => registerInteractionCancellation(cancelGesture), [cancelGesture]);
 
   useEffect(() => {
-    const blur = () => { cancelGesture(); useEditorStore.setState({ springPlacement: null, springReattachId: null, forceSensorPlacement: null }); if (useEditorStore.getState().mode === 'simulate') useSimulationStore.getState().pause(); };
-    const hidden = () => { if (document.hidden) blur(); };
+    const blur = () => { cancelGesture(); useEditorStore.setState({ springPlacement: null, springReattachId: null, forceSensorPlacement: null }); if (useEditorStore.getState().mode === 'simulate') useSimulationStore.getState().suspendForBackground(); };
+    const focus = () => {
+      if (!document.hidden && document.hasFocus() && useEditorStore.getState().mode === 'simulate') useSimulationStore.getState().resumeFromBackground();
+    };
+    const visibility = () => { if (document.hidden) blur(); else focus(); };
     const palm = (event: PointerEvent) => {
       if (gesture.current.penId !== null && event.pointerType === 'touch') { event.preventDefault(); event.stopPropagation(); }
     };
@@ -308,11 +311,12 @@ export function MechanismCanvas() {
       }
     };
     window.addEventListener('blur', blur);
-    document.addEventListener('visibilitychange', hidden);
+    window.addEventListener('focus', focus);
+    document.addEventListener('visibilitychange', visibility);
     document.addEventListener('pointerdown', palm, { capture: true, passive: false });
     window.addEventListener('keydown', escape, true);
     return () => {
-      window.removeEventListener('blur', blur); document.removeEventListener('visibilitychange', hidden);
+      window.removeEventListener('blur', blur); window.removeEventListener('focus', focus); document.removeEventListener('visibilitychange', visibility);
       document.removeEventListener('pointerdown', palm, true); window.removeEventListener('keydown', escape, true); cancelGesture();
     };
   }, [cancelGesture]);

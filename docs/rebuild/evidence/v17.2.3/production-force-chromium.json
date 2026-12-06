@@ -1,0 +1,78 @@
+{
+  "url": "http://127.0.0.1:65118/LinkageStudio/",
+  "engine": "chromium",
+  "baselineOnly": false,
+  "baselineDefectReproduced": false,
+  "passed": true,
+  "results": [
+    {
+      "profile": {
+        "id": "desktop",
+        "width": 1440,
+        "height": 1000,
+        "touch": false
+      },
+      "passed": true,
+      "checks": [
+        "Coincident links require an explicit body/endpoint target; preview, cancel, undo/redo and duplicate protection retain the intended link",
+        "Measure immediately exposes the independently known 250-model-unit load; paused canvas gauge taps and Inspect select the sensor without moving the design",
+        "Multiple saved gauges can be selected by their native active-sensor control with matching identity and bounded readout",
+        "Tiny nonzero values and partial-analysis changes retain readout height during a native held pull",
+        "Native save/reopen preserves sensor/link identity; actual zero, disabled and zero-rest unavailable stay distinct; duplicate reassignment rejects atomically"
+      ],
+      "errors": []
+    },
+    {
+      "profile": {
+        "id": "tablet",
+        "width": 1024,
+        "height": 1366,
+        "touch": true
+      },
+      "passed": true,
+      "checks": [
+        "Coincident links require an explicit body/endpoint target; preview, cancel, undo/redo and duplicate protection retain the intended link",
+        "Measure immediately exposes the independently known 250-model-unit load; paused canvas gauge taps and Inspect select the sensor without moving the design",
+        "Multiple saved gauges can be selected by their native active-sensor control with matching identity and bounded readout",
+        "Tiny nonzero values and partial-analysis changes retain readout height during a native held pull",
+        "Native save/reopen preserves sensor/link identity; actual zero, disabled and zero-rest unavailable stay distinct; duplicate reassignment rejects atomically"
+      ],
+      "errors": []
+    },
+    {
+      "profile": {
+        "id": "ipad-portrait",
+        "width": 834,
+        "height": 1194,
+        "touch": true
+      },
+      "passed": true,
+      "checks": [
+        "Coincident links require an explicit body/endpoint target; preview, cancel, undo/redo and duplicate protection retain the intended link",
+        "Measure immediately exposes the independently known 250-model-unit load; paused canvas gauge taps and Inspect select the sensor without moving the design",
+        "Multiple saved gauges can be selected by their native active-sensor control with matching identity and bounded readout",
+        "Tiny nonzero values and partial-analysis changes retain readout height during a native held pull",
+        "Native save/reopen preserves sensor/link identity; actual zero, disabled and zero-rest unavailable stay distinct; duplicate reassignment rejects atomically"
+      ],
+      "errors": []
+    },
+    {
+      "profile": {
+        "id": "split",
+        "width": 512,
+        "height": 440,
+        "touch": true
+      },
+      "passed": true,
+      "checks": [
+        "Coincident links require an explicit body/endpoint target; preview, cancel, undo/redo and duplicate protection retain the intended link",
+        "Measure immediately exposes the independently known 250-model-unit load; paused canvas gauge taps and Inspect select the sensor without moving the design",
+        "Multiple saved gauges can be selected by their native active-sensor control with matching identity and bounded readout",
+        "Tiny nonzero values and partial-analysis changes retain readout height during a native held pull",
+        "Native save/reopen preserves sensor/link identity; actual zero, disabled and zero-rest unavailable stay distinct; duplicate reassignment rejects atomically"
+      ],
+      "errors": []
+    }
+  ],
+  "physicalIPadVerified": false
+}

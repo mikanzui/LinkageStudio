@@ -1,0 +1,719 @@
+{
+  "engine": "webkit",
+  "url": "http://127.0.0.1:5188/LinkageStudio/",
+  "version": "Slinker v17.2.3",
+  "seconds": 180,
+  "passed": true,
+  "errors": [],
+  "samples": [
+    {
+      "lifecycleCodePassed": true,
+      "qualification": "Synthetic visibility/focus events exercise application routing, not physical device evidence"
+    },
+    {
+      "wall": 1796597295021,
+      "time": 2.78,
+      "frames": 266,
+      "maxGap": 34,
+      "longTasks": 0,
+      "last": 5833,
+      "alerts": []
+    },
+    {
+      "wall": 1796597300046,
+      "time": 5.5,
+      "frames": 523,
+      "maxGap": 34,
+      "longTasks": 0,
+      "last": 10857,
+      "alerts": []
+    },
+    {
+      "wall": 1796597305073,
+      "time": 8.2,
+      "frames": 785,
+      "maxGap": 36,
+      "longTasks": 0,
+      "last": 15874,
+      "alerts": []
+    },
+    {
+      "wall": 1796597310092,
+      "time": 10.92,
+      "frames": 1041,
+      "maxGap": 36,
+      "longTasks": 0,
+      "last": 20905,
+      "alerts": []
+    },
+    {
+      "wall": 1796597315112,
+      "time": 13.62,
+      "frames": 1303,
+      "maxGap": 36,
+      "longTasks": 0,
+      "last": 25925,
+      "alerts": []
+    },
+    {
+      "wall": 1796597320133,
+      "time": 16.33,
+      "frames": 1564,
+      "maxGap": 36,
+      "longTasks": 0,
+      "last": 30946,
+      "alerts": []
+    },
+    {
+      "wall": 1796597325154,
+      "time": 19.03,
+      "frames": 1809,
+      "maxGap": 36,
+      "longTasks": 0,
+      "last": 35967,
+      "alerts": []
+    },
+    {
+      "wall": 1796597330167,
+      "time": 21.73,
+      "frames": 2058,
+      "maxGap": 36,
+      "longTasks": 0,
+      "last": 40978,
+      "alerts": []
+    },
+    {
+      "wall": 1796597335193,
+      "time": 24.47,
+      "frames": 2305,
+      "maxGap": 36,
+      "longTasks": 0,
+      "last": 46005,
+      "alerts": []
+    },
+    {
+      "wall": 1796597340216,
+      "time": 27.18,
+      "frames": 2550,
+      "maxGap": 36,
+      "longTasks": 0,
+      "last": 51028,
+      "alerts": []
+    },
+    {
+      "wall": 1796597345233,
+      "time": 29.9,
+      "frames": 2792,
+      "maxGap": 36,
+      "longTasks": 0,
+      "last": 56044,
+      "alerts": []
+    },
+    {
+      "wall": 1796597350257,
+      "time": 32.62,
+      "frames": 3032,
+      "maxGap": 38,
+      "longTasks": 0,
+      "last": 61068,
+      "alerts": []
+    },
+    {
+      "wall": 1796597355273,
+      "time": 35.32,
+      "frames": 3268,
+      "maxGap": 38,
+      "longTasks": 0,
+      "last": 66085,
+      "alerts": []
+    },
+    {
+      "wall": 1796597360286,
+      "time": 38.03,
+      "frames": 3492,
+      "maxGap": 38,
+      "longTasks": 0,
+      "last": 71097,
+      "alerts": []
+    },
+    {
+      "wall": 1796597365300,
+      "time": 40.73,
+      "frames": 3727,
+      "maxGap": 38,
+      "longTasks": 0,
+      "last": 76113,
+      "alerts": []
+    },
+    {
+      "wall": 1796597370324,
+      "time": 43.45,
+      "frames": 3962,
+      "maxGap": 38,
+      "longTasks": 0,
+      "last": 81137,
+      "alerts": []
+    },
+    {
+      "wall": 1796597375352,
+      "time": 46.17,
+      "frames": 4180,
+      "maxGap": 46,
+      "longTasks": 0,
+      "last": 86164,
+      "alerts": []
+    },
+    {
+      "wall": 1796597380370,
+      "time": 48.92,
+      "frames": 4374,
+      "maxGap": 46,
+      "longTasks": 0,
+      "last": 91172,
+      "alerts": []
+    },
+    {
+      "wall": 1796597385389,
+      "time": 51.65,
+      "frames": 4585,
+      "maxGap": 46,
+      "longTasks": 0,
+      "last": 96199,
+      "alerts": []
+    },
+    {
+      "wall": 1796597390410,
+      "time": 54.35,
+      "frames": 4789,
+      "maxGap": 46,
+      "longTasks": 0,
+      "last": 101221,
+      "alerts": []
+    },
+    {
+      "wall": 1796597395431,
+      "time": 57.07,
+      "frames": 4996,
+      "maxGap": 46,
+      "longTasks": 0,
+      "last": 106229,
+      "alerts": []
+    },
+    {
+      "wall": 1796597400452,
+      "time": 59.77,
+      "frames": 5201,
+      "maxGap": 46,
+      "longTasks": 0,
+      "last": 111264,
+      "alerts": []
+    },
+    {
+      "wall": 1796597405478,
+      "time": 62.48,
+      "frames": 5394,
+      "maxGap": 46,
+      "longTasks": 0,
+      "last": 116277,
+      "alerts": []
+    },
+    {
+      "wall": 1796597410502,
+      "time": 65.2,
+      "frames": 5589,
+      "maxGap": 46,
+      "longTasks": 0,
+      "last": 121314,
+      "alerts": []
+    },
+    {
+      "wall": 1796597415520,
+      "time": 67.88,
+      "frames": 5785,
+      "maxGap": 46,
+      "longTasks": 0,
+      "last": 126332,
+      "alerts": []
+    },
+    {
+      "wall": 1796597420537,
+      "time": 70.58,
+      "frames": 5972,
+      "maxGap": 46,
+      "longTasks": 0,
+      "last": 131338,
+      "alerts": []
+    },
+    {
+      "wall": 1796597425565,
+      "time": 73.3,
+      "frames": 6154,
+      "maxGap": 46,
+      "longTasks": 0,
+      "last": 136363,
+      "alerts": []
+    },
+    {
+      "wall": 1796597430587,
+      "time": 76,
+      "frames": 6332,
+      "maxGap": 46,
+      "longTasks": 0,
+      "last": 141386,
+      "alerts": []
+    },
+    {
+      "wall": 1796597435609,
+      "time": 78.73,
+      "frames": 6506,
+      "maxGap": 46,
+      "longTasks": 0,
+      "last": 146419,
+      "alerts": []
+    },
+    {
+      "wall": 1796597440621,
+      "time": 81.43,
+      "frames": 6676,
+      "maxGap": 46,
+      "longTasks": 0,
+      "last": 151417,
+      "alerts": []
+    },
+    {
+      "wall": 1796597445645,
+      "time": 84.15,
+      "frames": 6847,
+      "maxGap": 46,
+      "longTasks": 0,
+      "last": 156456,
+      "alerts": []
+    },
+    {
+      "wall": 1796597450664,
+      "time": 86.85,
+      "frames": 7006,
+      "maxGap": 47,
+      "longTasks": 0,
+      "last": 161460,
+      "alerts": []
+    },
+    {
+      "wall": 1796597455677,
+      "time": 89.57,
+      "frames": 7173,
+      "maxGap": 47,
+      "longTasks": 0,
+      "last": 166473,
+      "alerts": []
+    },
+    {
+      "wall": 1796597460698,
+      "time": 92.25,
+      "frames": 7337,
+      "maxGap": 47,
+      "longTasks": 0,
+      "last": 171509,
+      "alerts": []
+    },
+    {
+      "wall": 1796597465721,
+      "time": 94.95,
+      "frames": 7500,
+      "maxGap": 47,
+      "longTasks": 0,
+      "last": 176533,
+      "alerts": []
+    },
+    {
+      "wall": 1796597470739,
+      "time": 97.67,
+      "frames": 7661,
+      "maxGap": 47,
+      "longTasks": 0,
+      "last": 181540,
+      "alerts": []
+    },
+    {
+      "action": {
+        "id": "output",
+        "offset": {
+          "x": -300,
+          "y": 0
+        },
+        "from": {
+          "x": 452.58823730260355,
+          "y": 442.92946510845866
+        },
+        "to": {
+          "x": 152.58823730260355,
+          "y": 442.92946510845866
+        },
+        "retry": 0,
+        "alerts": []
+      }
+    },
+    {
+      "action": {
+        "id": "output",
+        "offset": {
+          "x": 300,
+          "y": -200
+        },
+        "from": {
+          "x": 440.78210840802393,
+          "y": 442.92946510845866
+        },
+        "to": {
+          "x": 740.782108408024,
+          "y": 242.92946510845866
+        },
+        "retry": 0,
+        "alerts": []
+      }
+    },
+    {
+      "action": {
+        "id": "output",
+        "offset": {
+          "x": 0,
+          "y": 250
+        },
+        "from": {
+          "x": 533.6192573623559,
+          "y": 442.92946510845866
+        },
+        "to": {
+          "x": 533.6192573623559,
+          "y": 692.9294651084587
+        },
+        "retry": 0,
+        "alerts": []
+      }
+    },
+    {
+      "action": {
+        "id": "output",
+        "offset": {
+          "x": -160,
+          "y": -160
+        },
+        "from": {
+          "x": 534.4643960734102,
+          "y": 442.92946510845866
+        },
+        "to": {
+          "x": 374.46439607341017,
+          "y": 282.92946510845866
+        },
+        "retry": 0,
+        "alerts": []
+      }
+    },
+    {
+      "action": {
+        "id": "cart-a",
+        "offset": {
+          "x": -300,
+          "y": 0
+        },
+        "from": {
+          "x": 935.914844216816,
+          "y": 385.56710915455346
+        },
+        "to": {
+          "x": 635.914844216816,
+          "y": 385.56710915455346
+        },
+        "retry": 0,
+        "alerts": []
+      }
+    },
+    {
+      "action": {
+        "id": "cart-a",
+        "offset": {
+          "x": 300,
+          "y": -200
+        },
+        "from": {
+          "x": 879.3431327358088,
+          "y": 385.56710915455346
+        },
+        "to": {
+          "x": 1170,
+          "y": 185.56710915455346
+        },
+        "retry": 0,
+        "alerts": []
+      }
+    },
+    {
+      "action": {
+        "id": "cart-a",
+        "offset": {
+          "x": 0,
+          "y": 250
+        },
+        "from": {
+          "x": 1141.1745625266753,
+          "y": 385.56710915455346
+        },
+        "to": {
+          "x": 1141.1745625266753,
+          "y": 635.5671091545535
+        },
+        "retry": 0,
+        "alerts": []
+      }
+    },
+    {
+      "action": {
+        "id": "cart-a",
+        "offset": {
+          "x": -160,
+          "y": -160
+        },
+        "from": {
+          "x": 1130.0653862569354,
+          "y": 385.56710915455346
+        },
+        "to": {
+          "x": 970.0653862569354,
+          "y": 225.56710915455346
+        },
+        "retry": 0,
+        "alerts": []
+      }
+    },
+    {
+      "action": {
+        "id": "jaw-left-tip",
+        "offset": {
+          "x": -300,
+          "y": 0
+        },
+        "from": {
+          "x": 472.0780537772087,
+          "y": 636.328560285582
+        },
+        "to": {
+          "x": 172.0780537772087,
+          "y": 636.328560285582
+        },
+        "retry": 0,
+        "alerts": []
+      }
+    },
+    {
+      "action": {
+        "id": "jaw-left-tip",
+        "offset": {
+          "x": 300,
+          "y": -200
+        },
+        "from": {
+          "x": 379.2858386683739,
+          "y": 718.1473567004348
+        },
+        "to": {
+          "x": 679.2858386683739,
+          "y": 518.1473567004348
+        },
+        "retry": 0,
+        "alerts": []
+      }
+    },
+    {
+      "action": {
+        "id": "jaw-left-tip",
+        "offset": {
+          "x": 0,
+          "y": 250
+        },
+        "from": {
+          "x": 542.0926333760137,
+          "y": 637.0694907166533
+        },
+        "to": {
+          "x": 542.0926333760137,
+          "y": 887.0694907166533
+        },
+        "retry": 0,
+        "alerts": []
+      }
+    },
+    {
+      "action": {
+        "id": "jaw-left-tip",
+        "offset": {
+          "x": -160,
+          "y": -160
+        },
+        "from": {
+          "x": 503.7000085360649,
+          "y": 903.8465116300122
+        },
+        "to": {
+          "x": 343.7000085360649,
+          "y": 743.8465116300122
+        },
+        "retry": 0,
+        "alerts": []
+      }
+    },
+    {
+      "action": {
+        "id": "crank-pin",
+        "offset": {
+          "x": -300,
+          "y": 0
+        },
+        "from": {
+          "x": 123.776409731114,
+          "y": 433.195073303081
+        },
+        "to": {
+          "x": 150,
+          "y": 433.195073303081
+        },
+        "retry": 0,
+        "alerts": []
+      }
+    },
+    {
+      "action": {
+        "id": "crank-pin",
+        "offset": {
+          "x": 300,
+          "y": -200
+        },
+        "from": {
+          "x": 270.10041826717884,
+          "y": 523.6574207209213
+        },
+        "to": {
+          "x": 570.1004182671788,
+          "y": 323.6574207209213
+        },
+        "retry": 0,
+        "alerts": []
+      }
+    },
+    {
+      "action": {
+        "id": "crank-pin",
+        "offset": {
+          "x": 0,
+          "y": 250
+        },
+        "from": {
+          "x": 297.8370294494239,
+          "y": 389.01841090444674
+        },
+        "to": {
+          "x": 297.8370294494239,
+          "y": 639.0184109044467
+        },
+        "retry": 0,
+        "alerts": []
+      }
+    },
+    {
+      "action": {
+        "id": "crank-pin",
+        "offset": {
+          "x": -160,
+          "y": -160
+        },
+        "from": {
+          "x": 269.0334784464362,
+          "y": 524.3237800892525
+        },
+        "to": {
+          "x": 150,
+          "y": 364.3237800892525
+        },
+        "retry": 0,
+        "alerts": []
+      }
+    },
+    {
+      "action": {
+        "id": "cart-b",
+        "offset": {
+          "x": -300,
+          "y": 0
+        },
+        "from": {
+          "x": 895.7822279129322,
+          "y": 433.3690724494745
+        },
+        "to": {
+          "x": 595.7822279129322,
+          "y": 433.3690724494745
+        },
+        "retry": 0,
+        "alerts": []
+      }
+    },
+    {
+      "action": {
+        "id": "cart-b",
+        "offset": {
+          "x": 300,
+          "y": -200
+        },
+        "from": {
+          "x": 880.5209731113957,
+          "y": 433.3690724494745
+        },
+        "to": {
+          "x": 1170,
+          "y": 233.36907244947452
+        },
+        "retry": 0,
+        "alerts": []
+      }
+    },
+    {
+      "action": {
+        "id": "cart-b",
+        "offset": {
+          "x": 0,
+          "y": 250
+        },
+        "from": {
+          "x": 1143.115322236449,
+          "y": 433.3690724494745
+        },
+        "to": {
+          "x": 1143.115322236449,
+          "y": 683.3690724494745
+        },
+        "retry": 0,
+        "alerts": []
+      }
+    },
+    {
+      "action": {
+        "id": "cart-b",
+        "offset": {
+          "x": -160,
+          "y": -160
+        },
+        "from": {
+          "x": 1131.9201024327785,
+          "y": 433.3690724494745
+        },
+        "to": {
+          "x": 971.9201024327785,
+          "y": 273.3690724494745
+        },
+        "retry": 0,
+        "alerts": []
+      }
+    }
+  ],
+  "physicalIPadVerified": false
+}

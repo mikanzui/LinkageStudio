@@ -8,6 +8,7 @@ interface SimulationStore {
   forceSensorData: Map<string, ForceSample[]>;
   recordForceSensorData(id: string, time: number, force: number): void;
   isPlaying: boolean;
+  backgroundSuspended: boolean;
   stepError: string | null;
   speed: number;
   time: number;
@@ -29,6 +30,8 @@ interface SimulationStore {
 
   play(): void;
   pause(): void;
+  suspendForBackground(): void;
+  resumeFromBackground(): void;
   reset(): void;
   setSpeed(s: number): void;
   setDriver(jointId: string, linkId: string, type: 'motor' | 'slider'): void;
@@ -51,6 +54,7 @@ interface SimulationStore {
 export const useSimulationStore = create<SimulationStore>((set) => ({
   forceSensorData: new Map(),
   isPlaying: false,
+  backgroundSuspended: false,
   stepError: null,
   speed: 1,
   time: 0,
@@ -70,9 +74,15 @@ export const useSimulationStore = create<SimulationStore>((set) => ({
   dragMultiplier: 25,
   dragDamping: 0.25,
 
-  play() { set({ isPlaying: true, stepError: null }); },
-  pause() { set({ isPlaying: false }); },
-  reset() { set({ isPlaying: false, stepError: null, solverResult: null, time: 0, driverAngle: 0, pathTraces: new Map(), tracerPaths: new Map(), forceSensorData: new Map() }); },
+  play() { set({ isPlaying: true, backgroundSuspended: false, stepError: null }); },
+  pause() { set({ isPlaying: false, backgroundSuspended: false }); },
+  suspendForBackground() {
+    set(state => state.isPlaying && !state.stepError ? { isPlaying: false, backgroundSuspended: true } : state);
+  },
+  resumeFromBackground() {
+    set(state => state.backgroundSuspended ? { isPlaying: !state.stepError, backgroundSuspended: false } : state);
+  },
+  reset() { set({ isPlaying: false, backgroundSuspended: false, stepError: null, solverResult: null, time: 0, driverAngle: 0, pathTraces: new Map(), tracerPaths: new Map(), forceSensorData: new Map() }); },
   setSpeed(speed) { if (Number.isFinite(speed) && speed >= .1 && speed <= 5) set({ speed }); },
 
   setDriver(jointId, linkId, type) {

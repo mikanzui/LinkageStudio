@@ -1,11 +1,15 @@
 # Feature And Patch Backlog
 
 Owner: Codex (implementation and verification), Jake (product direction).
-Updated 2026-12-06 for 17.2.2. This consolidates the rebuild audit, remaining
+Updated 2026-12-06 for 17.2.3. This consolidates the rebuild audit, remaining
 qualifications and user requests. It is not a promise that every proposed idea
 will ship. Historical gate results remain in their original reports.
 
 ## Status And Priority
+
+17.2.3 background-resume patch is qualifying. Transient automatic suspension is
+separate from explicit Pause/error/reset, with native Chrome focus and qualified
+WebKit code-route checks. See [evidence](evidence/v17.2.3/acceptance.md).
 
 17.2.1/17.2.2 implement Playground-derived new-component defaults and explicit
 force-sensor targeting/measurement. Final integrated local scope is ACCEPTED

@@ -1,0 +1,88 @@
+{
+  "url": "http://127.0.0.1:65118/LinkageStudio/",
+  "engine": "webkit",
+  "browser": "27.2",
+  "passed": true,
+  "results": [
+    {
+      "profile": {
+        "id": "desktop",
+        "width": 1440,
+        "height": 1000,
+        "touch": false
+      },
+      "passed": true,
+      "checks": [
+        "All four placement strips and native fields share the dark editor theme",
+        "Help dismissal preserves the partial attachment; one native spring placement, exact undo/redo and unchanged mechanics",
+        "Per-topic permanent dismissal, fresh reload, another topic and restore work without project writes",
+        "Force gauge highlights and instruments a link; empty space is a no-op; repeat selection does not duplicate; one undo restores",
+        "Torsion shared-pivot validation, visible three-step order, Back, repeated-leg rejection and cancellation preserve history"
+      ],
+      "errors": []
+    },
+    {
+      "profile": {
+        "id": "tablet",
+        "width": 1024,
+        "height": 1366,
+        "touch": true
+      },
+      "passed": true,
+      "checks": [
+        "All four placement strips and native fields share the dark editor theme",
+        "Help dismissal preserves the partial attachment; one native spring placement, exact undo/redo and unchanged mechanics",
+        "Per-topic permanent dismissal, fresh reload, another topic and restore work without project writes",
+        "Force gauge highlights and instruments a link; empty space is a no-op; repeat selection does not duplicate; one undo restores",
+        "Torsion shared-pivot validation, visible three-step order, Back, repeated-leg rejection and cancellation preserve history"
+      ],
+      "errors": []
+    },
+    {
+      "profile": {
+        "id": "ipad-portrait",
+        "width": 834,
+        "height": 1194,
+        "touch": true
+      },
+      "passed": true,
+      "checks": [
+        "All four placement strips and native fields share the dark editor theme",
+        "Help dismissal preserves the partial attachment; one native spring placement, exact undo/redo and unchanged mechanics",
+        "Per-topic permanent dismissal, fresh reload, another topic and restore work without project writes",
+        "Force gauge highlights and instruments a link; empty space is a no-op; repeat selection does not duplicate; one undo restores",
+        "Torsion shared-pivot validation, visible three-step order, Back, repeated-leg rejection and cancellation preserve history"
+      ],
+      "errors": []
+    },
+    {
+      "profile": {
+        "id": "split",
+        "width": 512,
+        "height": 440,
+        "touch": true
+      },
+      "passed": true,
+      "checks": [
+        "All four placement strips and native fields share the dark editor theme",
+        "Help dismissal preserves the partial attachment; one native spring placement, exact undo/redo and unchanged mechanics",
+        "Per-topic permanent dismissal, fresh reload, another topic and restore work without project writes",
+        "Force gauge highlights and instruments a link; empty space is a no-op; repeat selection does not duplicate; one undo restores",
+        "Torsion shared-pivot validation, visible three-step order, Back, repeated-leg rejection and cancellation preserve history"
+      ],
+      "errors": []
+    }
+  ],
+  "qualifications": [
+    {
+      "name": "Malformed preference storage mounts safely",
+      "passed": true
+    },
+    {
+      "name": "Blocked preference storage retains editing and reports session-only dismissal",
+      "passed": true
+    }
+  ],
+  "physicalIPadVerified": false,
+  "input": "Native UI taps/mouse, not physical iPad evidence"
+}

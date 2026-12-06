@@ -1,5 +1,11 @@
 # Rebuild Verification Gates
 
+17.2.3 reopens G4/playback lifecycle: native focus-cycle failure-before/pass-after,
+background suspension, foreground recovery, explicit Pause preservation, no stale
+pointer capture, long-run time advance and late pull/restore. Retain existing
+regressions. WebKit event-routing is code/browser evidence, not physical iPad
+qualification. [Plan](v17.2.3-playground.md). Final gates pending.
+
 17.2.2 reopens G4/G7 for force-specific targeting, marker inspection and the direct
 readout, retaining G6 defaults qualification. Require known250-model-unit/true0/
 disabled/unavailable cases, overlap selection, preview pixels, cancellation,

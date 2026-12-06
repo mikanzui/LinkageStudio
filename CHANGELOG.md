@@ -1,5 +1,15 @@
 # Changelog
 
+## 17.2.3 - 2026-12-06
+
+- Fixed playback remaining paused after automatic focus/background suspension,
+  which could look like a frozen mechanism until switching Create/Simulate.
+- Resume only previously running, automatically suspended playback on a visible,
+  focused return. Manual Pause, errors, reset and document boundaries cancel that
+  automatic-resume intent. Interrupted pointer grabs remain cancelled.
+- Retained physics, saved model values and geometry; added pause-intent tests,
+  failure-detecting real browser focus cycles and long-running Playground checks.
+
 ## 17.2.2 - 2026-12-06
 
 - Added explicit body/endpoint-labelled force-sensor targets for overlapping

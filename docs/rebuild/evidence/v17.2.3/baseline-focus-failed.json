@@ -1,0 +1,28 @@
+{
+  "engine": "chromium",
+  "url": "https://mikanzui.github.io/LinkageStudio/",
+  "version": "Slinker v17.2.2",
+  "seconds": 30,
+  "passed": false,
+  "failure": "AssertionError [ERR_ASSERTION]: Returning from an automatic background pause must restore previously running simulation\n    at file:///C:/Users/jaket/Downloads/Slinker160626update/scripts/rebuild/verify-playground-soak.mjs:41:5",
+  "errors": [],
+  "samples": [
+    {
+      "focusEvents": [
+        {
+          "type": "blur",
+          "trusted": true,
+          "visibility": "visible"
+        },
+        {
+          "type": "focus",
+          "trusted": true,
+          "visibility": "visible"
+        }
+      ],
+      "playing": false,
+      "resume": true
+    }
+  ],
+  "physicalIPadVerified": false
+}

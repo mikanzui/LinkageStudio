@@ -1,5 +1,15 @@
 # Visual And Usability Reference
 
+## 17.2.3 Playback Lifecycle
+
+C06/C07: playback resumes from its current pose/time after an automatic focus or
+background suspension; no need to reset through Create. C10/C12: cancel captures
+and partial placements on loss as before, never resume while hidden/unfocused,
+and respect explicit Pause/errors/reset/import. No layout/theme/schema change.
+Require native failure-before/pass-after focus events and long-run late pulls;
+WebKit synthetic routing is qualified separately from physical iPad evidence.
+See [plan](v17.2.3-playground.md); release gates are not yet accepted.
+
 ## 17.2.2 Force Sensor Workflow
 
 C03/C05/C08: labelled Target dropdown, explicit Attach for ambiguous rods,
