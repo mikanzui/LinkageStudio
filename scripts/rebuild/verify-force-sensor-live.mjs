@@ -71,9 +71,9 @@ try {
     }
     async function waitValue(expected) {
       await reading.waitFor();await page.waitForFunction(expected=>{
-        const text=document.querySelector('output[aria-label="Sensor force reading (model units)"]')?.textContent;
-        return text!==undefined&&text!==''&&text!=='Unavailable'&&Math.abs(Number(text)-expected)<2.5;
-      },expected);assert(Math.abs(Number(await reading.innerText())-expected)<2.5);
+        const output=document.querySelector('output[aria-label="Sensor force reading (model units)"]');
+        return output&&Math.abs(parseFloat(output.title)-expected)<2.5;
+      },expected);assert(Math.abs(parseFloat(await reading.getAttribute('title'))-expected)<2.5);
     }
     async function highlighted() {
       await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
@@ -109,7 +109,12 @@ try {
       await activate(button('Undo'));assert.deepEqual(graph(await save('attach-undo')),graph(original));await activate(button('Redo'));
       await attach('second');assert.deepEqual(graph(await save('no-duplicate')),graph(placed));
       checks.push('Coincident links require an explicit body/endpoint target; preview, cancel, undo/redo and duplicate protection retain the intended link');
-      await activate(button('Measure force'));await waitValue(250);assert.equal(await status.innerText(),'Live');
+      await activate(button('Measure force'));await waitValue(250);assert.equal(await status.innerText(),'Live');assert.equal(await reading.innerText(),'250');
+      const liveBand=page.getByRole('group',{name:'Force sensor reading',exact:true}),liveHeight=(await liveBand.boundingBox()).height;
+      assert(!(await liveBand.innerText()).includes('model units'),'Model-unit detail belongs on hover, not repeated in the compact bar');
+      await page.evaluate(()=>window.dispatchEvent(new Event('blur')));assert.equal(await status.innerText(),'Paused');
+      await page.evaluate(()=>window.dispatchEvent(new Event('focus')));await waitValue(250);assert.equal(await status.innerText(),'Live');
+      assert(Math.abs((await liveBand.boundingBox()).height-liveHeight)<1,'Background/foreground status changes retain bar height');
       await activate(button('Pause'));const held=await reading.innerText();assert.equal(await status.innerText(),'Paused');
       await activate(button('Close force readout'));assert.equal(await reading.count(),0);
       await tap(260,200,profile.touch?14:0);await waitValue(250);assert.equal(await status.innerText(),'Paused');assert.equal(await reading.innerText(),held);
@@ -131,16 +136,23 @@ try {
       const activeSensor=page.getByLabel('Active force sensor',{exact:true});
       for(const gauge of Object.values(pair.forceSensors)) {
         await activeSensor.selectOption(gauge.id);assert.equal(await activeSensor.inputValue(),gauge.id);await waitValue(250);
-        assert.equal(await band.locator('.placement-identity').innerText(),gauge.name);
+        assert.equal(await activeSensor.locator('option:checked').innerText(),gauge.name);
       }
       const multiBounds=await band.boundingBox();assert(multiBounds.x>=0&&multiBounds.x+multiBounds.width<=profile.width+1&&multiBounds.y+multiBounds.height<=profile.height);
       await page.screenshot({path:join(dir,'multiple-sensors.png')});await activate(button('Create mode'));
       checks.push('Multiple saved gauges can be selected by their native active-sensor control with matching identity and bounded readout');
+      await open({gravityStrength:1234.567});await activate(button('Force sensor'));await attach('first');await activate(button('Measure force'));await waitValue(1234.567);
+      assert.equal(await reading.innerText(),'1.2K');assert((await reading.getAttribute('title')).includes('model units'));await activate(button('Pause'));
+      await page.screenshot({path:join(dir,'compact-value.png')});await activate(button('Force history and properties'));
+      const history=page.locator('.object-history');await history.waitFor();assert.equal(await page.getByLabel('Current axial force (model units)',{exact:true}).innerText(),'1.2K');
+      assert(!(await history.innerText()).includes('model units'));assert.equal(await history.locator('.sensor-history-values label').count(),3);
+      await page.screenshot({path:join(dir,'compact-history.png')});await activate(button('Collapse panel'));await activate(button('Create mode'));
+      checks.push('Compact main/history values show 1.2K while exact model estimates remain on hover; synthetic focus routing does not resize the bar');
       await open({gravityStrength:.00000123456});await activate(button('Force sensor'));await attach('second');await activate(button('Measure force'));
-      await page.waitForFunction(()=>{const v=Number(document.querySelector('output[aria-label="Sensor force reading (model units)"]')?.textContent);return v>0&&v<.001;});
+      await page.waitForFunction(()=>{const v=parseFloat(document.querySelector('output[aria-label="Sensor force reading (model units)"]')?.title);return v>0&&v<.001;});assert.equal(await reading.innerText(),'~0');
       await page.evaluate(()=>{
         const band=document.querySelector('.sensor-readout');globalThis.__forceLayout=[];
-        const sample=()=>globalThis.__forceLayout.push({height:band.getBoundingClientRect().height,partial:band.textContent.includes('Partial analysis')});
+        const sample=()=>globalThis.__forceLayout.push({height:band.getBoundingClientRect().height,partial:!!band.querySelector('[aria-label="Partial analysis"]')});
         sample();globalThis.__forceLayoutObserver=new MutationObserver(sample);globalThis.__forceLayoutObserver.observe(band,{subtree:true,childList:true,characterData:true});
       });
       const pull=await point(260,300);await page.mouse.move(pull.x,pull.y);await page.mouse.down();await page.waitForTimeout(400);
@@ -154,9 +166,9 @@ try {
       await activate(button('Create mode'));await open({gravity:false});await activate(button('Force sensor'));await attach('first');await activate(button('Measure force'));await waitValue(0);assert.equal(await reading.innerText(),'0');
       await activate(button('Create mode'));await open({disabled:true});await activate(button('Force sensor'));await attach('first');
       const disabled=await save('disabled-not-enabled');assert.equal(Object.keys(disabled.forceSensors).length,1);assert.equal(disabled.forceSensors.preset.enabled,false);
-      await activate(button('Measure force'));await status.waitFor();assert.equal(await status.innerText(),'Disabled');assert.equal(await reading.innerText(),'Unavailable');
+      await activate(button('Measure force'));await status.waitFor();assert.equal(await status.innerText(),'Off');assert.equal(await reading.innerText(),'--');
       await activate(button('Create mode'));await open({zeroRest:true});await activate(button('Force sensor'));await attach('first');await activate(button('Measure force'));
-      await page.waitForFunction(()=>document.querySelector('output[aria-label="Force sensor status"]')?.textContent==='Unavailable');assert.equal(await reading.innerText(),'Unavailable');
+      await page.waitForFunction(()=>document.querySelector('output[aria-label="Force sensor status"]')?.textContent==='No reading');assert.equal(await reading.innerText(),'--');
       checks.push('Native save/reopen preserves sensor/link identity; actual zero, disabled and zero-rest unavailable stay distinct; duplicate reassignment rejects atomically');
       assert.deepEqual(errors,[]);passed=true;
     } finally {

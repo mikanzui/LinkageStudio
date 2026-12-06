@@ -1,6 +1,6 @@
 # Rebuild Progress Tracker
 
-## 17.2.3 Playground Resume Patch (Qualifying)
+## 17.2.3 Playback And Compact Gauges (Locally Accepted)
 
 Real trusted browser blur/focus reproduces playback remaining paused on17.2.2;
 mode switching resets it. Idle180s/late pull and numerical stress did not freeze.
@@ -10,8 +10,12 @@ PASS. Final180s Chrome/WebKit playback, late/repeated pulls, synthetic lifecycle
 routing and all ten normal-production suites PASS. Native focus/capture/manual
 Pause checks PASS separately. Resume checkpoint through-g10-rqe9f4 PASS24/24 and48
 CAD parses. User then requested rounded, less cluttered force gauges before any
-update; that presentation stage and final integrated qualification are next.
-Hosted/live publication pending. One read-only numerical worker is closed, with no edits and unknown
+update. That separate presentation stage is now ACCEPTED:1126 domain/30 tooling,
+typecheck/lint/build/audit0, six G4/G7 runs, all ten normal-production reports and
+native focus/capture/manual Pause PASS. Full estimates/data unchanged; compact
+readout/history/canvas labels and short statuses inspected desktop/narrow in both
+engines. The checkpoint24/48 is not reassigned to final UI source. Hosted/live
+publication pending. One read-only numerical worker is closed, with no edits and unknown
 usage/cost. Lead owns all integration, browser work and acceptance. Original
 dirty checkout remains protected. See [plan](v17.2.3-playground.md).
 

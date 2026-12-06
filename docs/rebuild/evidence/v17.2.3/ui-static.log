@@ -1,0 +1,52 @@
+
+> linkage-studio@17.2.3 test:tooling
+> node --test tests/rebuild-portability.test.mjs tests/toolchain-compat.test.mjs
+
+✔ public checkout falls back to repository root without worktrees or runtimes (38.8616ms)
+✔ workspace prefers the existing nested candidate, and explicit env selects a different source (58.8988ms)
+✔ bad explicit source fails instead of falling back to a different checkout (13.6404ms)
+✔ config preparation is idempotent and never alters existing runtime/config/source files (31.1783ms)
+✔ full suite refuses absent private originals before config/archive/tooling writes (19.4224ms)
+✔ fixed public fixture contract contains only canonical names, known original names and exact SHA256 pins (0.1863ms)
+✔ canonical and original filenames are recognized but incorrect hashes are always refused (25.284ms)
+✔ empty fixture env and malformed/missing existing archives are refused without replacing runtimes (31.9675ms)
+✔ tooling package+lock are pinned to existing 1.65.1 tarball integrity, and default preparation never installs (24.0292ms)
+✔ explicit tooling install runs npm ci only in ignored tooling with scripts/browser downloads disabled (29.4358ms)
+✔ already installed pinned tooling is reused; wrong versions are refused without reinstall (33.3486ms)
+✔ real source fingerprints work without cloud mock file and track source/config/observer changes (99.3728ms)
+✔ cloud mock is optional in real mode, required and fingerprinted in mock mode; mode cannot collide (99.1834ms)
+✔ hosting base override is validated and cannot share another path fingerprint (43.3437ms)
+✔ fingerprint selects explicit source rather than the nested/parent tree (78.7991ms)
+✔ generated config imports the chosen candidate and exposes cloned read-only getters, including Sets/Maps (55.5898ms)
+✔ mock alias config preserves existing resolver settings and uses exact MSAL package match (25.3514ms)
+✔ rendered fingerprint mismatch or missing identity is refused (0.4974ms)
+✔ proposed build/run entry points are import-safe and reject before any browser/server on invalid inputs (20.7764ms)
+✔ wrong existing tooling manifest is preserved and refused, not rewritten (25.4506ms)
+✔ fixtures are not embedded anywhere in the package, and lock integrity strings are not fixture hashes (1.1514ms)
+✔ Workbox resolves the actual patched glob override, not an unused root package (2.0409ms)
+✔ cross-major glob override enumerates exactly the independently walked build assets (8.4178ms)
+✔ Workbox getManifest consumes the override and hashes both HTML entrypoints and icons (1144.1951ms)
+✔ glob cancellation rejects a pre-aborted walk without filesystem traversal (3.0686ms)
+✔ typescript-estree patched minimatch retains the matching APIs used for ignore patterns (3.2199ms)
+✔ build tooling resolves the qualified patched cross-spawn and terser versions (1.1058ms)
+✔ a proto-key minimatch caller cannot poison later default matching (0.4122ms)
+✔ terser does not copy input sourcesContent into an opted-out output map (10.0976ms)
+✔ remaining node-resolve deepmerge call merges only the static internal defaults (146.7138ms)
+ℹ tests 30
+ℹ suites 0
+ℹ pass 30
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1424.3239
+
+> linkage-studio@17.2.3 typecheck
+> tsc -b
+
+
+> linkage-studio@17.2.3 lint
+> eslint .
+
+found 0 vulnerabilities
+FINAL STATIC CHECKS PASS

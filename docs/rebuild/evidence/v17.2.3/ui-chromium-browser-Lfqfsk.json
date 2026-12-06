@@ -1,0 +1,2058 @@
+{
+  "startedAt": "2026-12-06T23:34:00.722Z",
+  "finishedAt": "2026-12-06T23:34:46.753Z",
+  "engine": "chromium",
+  "url": "http://127.0.0.1:63640/LinkageStudio/",
+  "harnessSha256": "48ee75064b0627361fa6ad1d49d5c1771dc64765ebe7a6582d475921266eae57",
+  "sourceStart": {
+    "commit": "bd135fde3ab7b666e0edc1dae65fe1cca85e3c6a",
+    "sourceSha256": "155d000a54c888f70abddb55004c62902e1356c907351dff9f040cc16988cb91",
+    "sourceFiles": 158,
+    "cloudBoundary": "real",
+    "base": "/LinkageStudio/"
+  },
+  "sourceEnd": {
+    "commit": "bd135fde3ab7b666e0edc1dae65fe1cca85e3c6a",
+    "sourceSha256": "155d000a54c888f70abddb55004c62902e1356c907351dff9f040cc16988cb91",
+    "sourceFiles": 158,
+    "cloudBoundary": "real",
+    "base": "/LinkageStudio/"
+  },
+  "stableSource": true,
+  "results": [
+    {
+      "profile": {
+        "id": "desktop",
+        "width": 1440,
+        "height": 1000,
+        "touch": false,
+        "dpr": 1
+      },
+      "build": {
+        "id": "candidate",
+        "commit": "bd135fde3ab7b666e0edc1dae65fe1cca85e3c6a",
+        "sourceSha256": "155d000a54c888f70abddb55004c62902e1356c907351dff9f040cc16988cb91",
+        "sourceFiles": 158,
+        "cloudBoundary": "real",
+        "base": "/LinkageStudio/"
+      },
+      "steps": [
+        {
+          "name": "joint-labels-precision-and-physics-controls",
+          "passed": true,
+          "elapsedMs": 2135
+        },
+        {
+          "name": "tracer-placement-properties-cancel-and-motion",
+          "passed": true,
+          "elapsedMs": 6292
+        },
+        {
+          "name": "sensor-qualified-load-history-and-persistence",
+          "passed": true,
+          "elapsedMs": 7945
+        },
+        {
+          "name": "sensor-link-edit-invalid-import-and-zero-rest",
+          "passed": true,
+          "elapsedMs": 1428
+        },
+        {
+          "name": "empty-outline-com-retains-applied-gravity",
+          "passed": true,
+          "elapsedMs": 954
+        },
+        {
+          "name": "all-fixed-joint-trace-and-applied-load",
+          "passed": true,
+          "elapsedMs": 1659
+        },
+        {
+          "name": "trusted-input-and-console",
+          "passed": true,
+          "elapsedMs": 70
+        }
+      ],
+      "checks": [
+        {
+          "name": "mounted-observer-contract",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "draft-not-committed",
+          "passed": true
+        },
+        {
+          "name": "field-committed",
+          "passed": true
+        },
+        {
+          "name": "one-undo-restores",
+          "passed": true
+        },
+        {
+          "name": "redo-restores",
+          "passed": true
+        },
+        {
+          "name": "name-Escape-no-edit",
+          "passed": true
+        },
+        {
+          "name": "name-Escape-no-history",
+          "passed": true
+        },
+        {
+          "name": "draft-not-committed",
+          "passed": true
+        },
+        {
+          "name": "field-committed",
+          "passed": true
+        },
+        {
+          "name": "one-undo-restores",
+          "passed": true
+        },
+        {
+          "name": "redo-restores",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "atomic-ui-edit",
+          "passed": true
+        },
+        {
+          "name": "atomic-one-undo",
+          "passed": true
+        },
+        {
+          "name": "atomic-redo",
+          "passed": true
+        },
+        {
+          "name": "download-intact",
+          "passed": true
+        },
+        {
+          "name": "cleared-label-no-source-resurrection",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "precise-number-focus-blur-no-rounding",
+          "passed": true
+        },
+        {
+          "name": "draft-not-committed",
+          "passed": true
+        },
+        {
+          "name": "field-committed",
+          "passed": true
+        },
+        {
+          "name": "one-undo-restores",
+          "passed": true
+        },
+        {
+          "name": "redo-restores",
+          "passed": true
+        },
+        {
+          "name": "focus-blur-no-history",
+          "passed": true
+        },
+        {
+          "name": "focus-blur-redo-exact",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "physics-Escape",
+          "passed": true
+        },
+        {
+          "name": "physics-native-number-commit",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "physics-Escape",
+          "passed": true
+        },
+        {
+          "name": "physics-native-number-commit",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "physics-Escape",
+          "passed": true
+        },
+        {
+          "name": "physics-native-number-commit",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "physics-Escape",
+          "passed": true
+        },
+        {
+          "name": "physics-native-number-commit",
+          "passed": true
+        },
+        {
+          "name": "minimum-width-physics-layout",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "draft-not-committed",
+          "passed": true
+        },
+        {
+          "name": "field-committed",
+          "passed": true
+        },
+        {
+          "name": "one-undo-restores",
+          "passed": true
+        },
+        {
+          "name": "redo-restores",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "world-point-reachable",
+          "passed": true
+        },
+        {
+          "name": "world-point-reachable",
+          "passed": true
+        },
+        {
+          "name": "native-creation-cancel-no-orphan",
+          "passed": true
+        },
+        {
+          "name": "creation-cancel-no-history",
+          "passed": true
+        },
+        {
+          "name": "creation-cancel-history-redo",
+          "passed": true
+        },
+        {
+          "name": "world-point-reachable",
+          "passed": true
+        },
+        {
+          "name": "atomic-ui-edit",
+          "passed": true
+        },
+        {
+          "name": "atomic-one-undo",
+          "passed": true
+        },
+        {
+          "name": "atomic-redo",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "draft-not-committed",
+          "passed": true
+        },
+        {
+          "name": "field-committed",
+          "passed": true
+        },
+        {
+          "name": "one-undo-restores",
+          "passed": true
+        },
+        {
+          "name": "redo-restores",
+          "passed": true
+        },
+        {
+          "name": "draft-not-committed",
+          "passed": true
+        },
+        {
+          "name": "field-committed",
+          "passed": true
+        },
+        {
+          "name": "one-undo-restores",
+          "passed": true
+        },
+        {
+          "name": "redo-restores",
+          "passed": true
+        },
+        {
+          "name": "draft-not-committed",
+          "passed": true
+        },
+        {
+          "name": "field-committed",
+          "passed": true
+        },
+        {
+          "name": "one-undo-restores",
+          "passed": true
+        },
+        {
+          "name": "redo-restores",
+          "passed": true
+        },
+        {
+          "name": "draft-not-committed",
+          "passed": true
+        },
+        {
+          "name": "field-committed",
+          "passed": true
+        },
+        {
+          "name": "one-undo-restores",
+          "passed": true
+        },
+        {
+          "name": "redo-restores",
+          "passed": true
+        },
+        {
+          "name": "atomic-ui-edit",
+          "passed": true
+        },
+        {
+          "name": "atomic-one-undo",
+          "passed": true
+        },
+        {
+          "name": "atomic-redo",
+          "passed": true
+        },
+        {
+          "name": "atomic-ui-edit",
+          "passed": true
+        },
+        {
+          "name": "atomic-one-undo",
+          "passed": true
+        },
+        {
+          "name": "atomic-redo",
+          "passed": true
+        },
+        {
+          "name": "atomic-ui-edit",
+          "passed": true
+        },
+        {
+          "name": "atomic-one-undo",
+          "passed": true
+        },
+        {
+          "name": "atomic-redo",
+          "passed": true
+        },
+        {
+          "name": "world-point-reachable",
+          "passed": true
+        },
+        {
+          "name": "world-point-reachable",
+          "passed": true
+        },
+        {
+          "name": "tracer-drag-cancel-exact",
+          "passed": true
+        },
+        {
+          "name": "tracer-drag-cancel-no-history",
+          "passed": true
+        },
+        {
+          "name": "tracer-drag-cancel-redo",
+          "passed": true
+        },
+        {
+          "name": "world-point-reachable",
+          "passed": true
+        },
+        {
+          "name": "world-point-reachable",
+          "passed": true
+        },
+        {
+          "name": "simulation-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-sampling",
+          "passed": true
+        },
+        {
+          "name": "independent-tracer-world-and-pixels",
+          "passed": true
+        },
+        {
+          "name": "tracer-create-whole-graph-restore",
+          "passed": true
+        },
+        {
+          "name": "atomic-ui-edit",
+          "passed": true
+        },
+        {
+          "name": "atomic-one-undo",
+          "passed": true
+        },
+        {
+          "name": "atomic-redo",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "draft-not-committed",
+          "passed": true
+        },
+        {
+          "name": "field-committed",
+          "passed": true
+        },
+        {
+          "name": "one-undo-restores",
+          "passed": true
+        },
+        {
+          "name": "redo-restores",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "world-point-reachable",
+          "passed": true
+        },
+        {
+          "name": "world-point-reachable",
+          "passed": true
+        },
+        {
+          "name": "native-creation-cancel-no-orphan",
+          "passed": true
+        },
+        {
+          "name": "creation-cancel-no-history",
+          "passed": true
+        },
+        {
+          "name": "creation-cancel-history-redo",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "world-point-reachable",
+          "passed": true
+        },
+        {
+          "name": "atomic-ui-edit",
+          "passed": true
+        },
+        {
+          "name": "atomic-one-undo",
+          "passed": true
+        },
+        {
+          "name": "atomic-redo",
+          "passed": true
+        },
+        {
+          "name": "world-point-reachable",
+          "passed": true
+        },
+        {
+          "name": "existing-link-sensor-selected-not-duplicated",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "draft-not-committed",
+          "passed": true
+        },
+        {
+          "name": "field-committed",
+          "passed": true
+        },
+        {
+          "name": "one-undo-restores",
+          "passed": true
+        },
+        {
+          "name": "redo-restores",
+          "passed": true
+        },
+        {
+          "name": "draft-not-committed",
+          "passed": true
+        },
+        {
+          "name": "field-committed",
+          "passed": true
+        },
+        {
+          "name": "one-undo-restores",
+          "passed": true
+        },
+        {
+          "name": "redo-restores",
+          "passed": true
+        },
+        {
+          "name": "atomic-ui-edit",
+          "passed": true
+        },
+        {
+          "name": "atomic-one-undo",
+          "passed": true
+        },
+        {
+          "name": "atomic-redo",
+          "passed": true
+        },
+        {
+          "name": "atomic-ui-edit",
+          "passed": true
+        },
+        {
+          "name": "atomic-one-undo",
+          "passed": true
+        },
+        {
+          "name": "atomic-redo",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "download-intact",
+          "passed": true
+        },
+        {
+          "name": "download-intact",
+          "passed": true
+        },
+        {
+          "name": "complete-definitions-and-metadata-saved",
+          "passed": true
+        },
+        {
+          "name": "sensor-save-reopen-whole-graph",
+          "passed": true
+        },
+        {
+          "name": "simulation-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-sampling",
+          "passed": true
+        },
+        {
+          "name": "known-unit-particle-vertical-load",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "sensor-readout-and-chart-pixels",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "support-reaction-ui",
+          "passed": true
+        },
+        {
+          "name": "overlay-actual-draw-change",
+          "passed": true
+        },
+        {
+          "name": "overlay-actual-draw-change",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "simulation-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-sampling",
+          "passed": true
+        },
+        {
+          "name": "native-joint-tracing",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "native-clear-all-series",
+          "passed": true
+        },
+        {
+          "name": "restart-series-reset",
+          "passed": true
+        },
+        {
+          "name": "simulation-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-sampling",
+          "passed": true
+        },
+        {
+          "name": "sensor-create-whole-graph-restore",
+          "passed": true
+        },
+        {
+          "name": "simulation-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-sampling",
+          "passed": true
+        },
+        {
+          "name": "disabled-sensor-no-fake-samples",
+          "passed": true
+        },
+        {
+          "name": "atomic-ui-edit",
+          "passed": true
+        },
+        {
+          "name": "atomic-one-undo",
+          "passed": true
+        },
+        {
+          "name": "atomic-redo",
+          "passed": true
+        },
+        {
+          "name": "invalid-sensor-import-atomic",
+          "passed": true
+        },
+        {
+          "name": "download-intact",
+          "passed": true
+        },
+        {
+          "name": "zero-rest-definition-retained",
+          "passed": true
+        },
+        {
+          "name": "simulation-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-sampling",
+          "passed": true
+        },
+        {
+          "name": "zero-rest-unavailable-never-fake-zero",
+          "passed": true
+        },
+        {
+          "name": "simulation-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-sampling",
+          "passed": true
+        },
+        {
+          "name": "empty-outline-com-gravity-vector",
+          "passed": true
+        },
+        {
+          "name": "simulation-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-sampling",
+          "passed": true
+        },
+        {
+          "name": "simulation-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-sampling",
+          "passed": true
+        },
+        {
+          "name": "fixed-particle-trace-and-force",
+          "passed": true
+        },
+        {
+          "name": "native-input-only",
+          "passed": true
+        }
+      ],
+      "targets": [
+        {
+          "label": "Joint handle native object selection",
+          "width": 213,
+          "height": 32,
+          "reachable": true
+        },
+        {
+          "label": "Joint name",
+          "width": 163.296875,
+          "height": 19,
+          "reachable": true
+        },
+        {
+          "label": "Clear joint name",
+          "width": 34,
+          "height": 30,
+          "reachable": true
+        },
+        {
+          "label": "Joint anchor native object selection",
+          "width": 213,
+          "height": 32,
+          "reachable": true
+        },
+        {
+          "label": "Gravity strength",
+          "width": 76,
+          "height": 20,
+          "reachable": true
+        },
+        {
+          "label": "Damping percent",
+          "width": 76,
+          "height": 20,
+          "reachable": true
+        },
+        {
+          "label": "Drag multiplier",
+          "width": 76,
+          "height": 20,
+          "reachable": true
+        },
+        {
+          "label": "Drag damping percent",
+          "width": 76,
+          "height": 20,
+          "reachable": true
+        },
+        {
+          "label": "Minimum-width Gravity strength",
+          "width": 76,
+          "height": 20,
+          "reachable": true
+        },
+        {
+          "label": "Minimum-width Damping percent",
+          "width": 76,
+          "height": 20,
+          "reachable": true
+        },
+        {
+          "label": "Minimum-width Drag multiplier",
+          "width": 76,
+          "height": 20,
+          "reachable": true
+        },
+        {
+          "label": "Minimum-width Drag damping percent",
+          "width": 76,
+          "height": 20,
+          "reachable": true
+        },
+        {
+          "label": "Joint handle native object selection",
+          "width": 213,
+          "height": 32,
+          "reachable": true
+        },
+        {
+          "label": "Collapsed path plotter",
+          "width": 28,
+          "height": 26,
+          "reachable": true
+        },
+        {
+          "label": "Tracer name",
+          "width": 173,
+          "height": 19,
+          "reachable": true
+        },
+        {
+          "label": "Tracer body",
+          "width": 61,
+          "height": 22,
+          "reachable": true
+        },
+        {
+          "label": "Tracer X",
+          "width": 70,
+          "height": 20,
+          "reachable": true
+        },
+        {
+          "label": "Tracer Y",
+          "width": 70,
+          "height": 20,
+          "reachable": true
+        },
+        {
+          "label": "Tracer enabled",
+          "width": 239,
+          "height": 16,
+          "reachable": true
+        },
+        {
+          "label": "Delete tracer",
+          "width": 239,
+          "height": 30,
+          "reachable": true
+        },
+        {
+          "label": "Joint handle native object selection",
+          "width": 213,
+          "height": 32,
+          "reachable": true
+        },
+        {
+          "label": "Collapsed force sensor",
+          "width": 28,
+          "height": 26,
+          "reachable": true
+        },
+        {
+          "label": "Expanded force sensor",
+          "width": 123,
+          "height": 31,
+          "reachable": true
+        },
+        {
+          "label": "Sensor name",
+          "width": 173,
+          "height": 19,
+          "reachable": true
+        },
+        {
+          "label": "Sensor link",
+          "width": 211.6875,
+          "height": 22,
+          "reachable": true
+        },
+        {
+          "label": "Sensor enabled",
+          "width": 239,
+          "height": 16,
+          "reachable": true
+        },
+        {
+          "label": "Delete sensor",
+          "width": 239,
+          "height": 30,
+          "reachable": true
+        },
+        {
+          "label": "Joint handle native object selection",
+          "width": 213,
+          "height": 32,
+          "reachable": true
+        },
+        {
+          "label": "Current sensor readout",
+          "width": 25.875,
+          "height": 21,
+          "reachable": true
+        },
+        {
+          "label": "Runtime object inspector",
+          "width": 132,
+          "height": 22,
+          "reachable": true
+        },
+        {
+          "label": "Joint trace checkbox",
+          "width": 239,
+          "height": 16,
+          "reachable": true
+        },
+        {
+          "label": "Clear all traces",
+          "width": 239,
+          "height": 30,
+          "reachable": true
+        }
+      ],
+      "errors": [],
+      "passed": true,
+      "input": "Native mouse/keyboard",
+      "comparisons": [
+        "C04",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13"
+      ],
+      "screens": [
+        "S04",
+        "S06",
+        "S07",
+        "S09",
+        "S10",
+        "S12"
+      ]
+    },
+    {
+      "profile": {
+        "id": "tablet",
+        "width": 1024,
+        "height": 1366,
+        "touch": true,
+        "dpr": 2
+      },
+      "build": {
+        "id": "candidate",
+        "commit": "bd135fde3ab7b666e0edc1dae65fe1cca85e3c6a",
+        "sourceSha256": "155d000a54c888f70abddb55004c62902e1356c907351dff9f040cc16988cb91",
+        "sourceFiles": 158,
+        "cloudBoundary": "real",
+        "base": "/LinkageStudio/"
+      },
+      "steps": [
+        {
+          "name": "joint-labels-precision-and-physics-controls",
+          "passed": true,
+          "elapsedMs": 2148
+        },
+        {
+          "name": "tracer-placement-properties-cancel-and-motion",
+          "passed": true,
+          "elapsedMs": 6776
+        },
+        {
+          "name": "sensor-qualified-load-history-and-persistence",
+          "passed": true,
+          "elapsedMs": 10827
+        },
+        {
+          "name": "sensor-link-edit-invalid-import-and-zero-rest",
+          "passed": true,
+          "elapsedMs": 1630
+        },
+        {
+          "name": "empty-outline-com-retains-applied-gravity",
+          "passed": true,
+          "elapsedMs": 1084
+        },
+        {
+          "name": "all-fixed-joint-trace-and-applied-load",
+          "passed": true,
+          "elapsedMs": 1840
+        },
+        {
+          "name": "trusted-input-and-console",
+          "passed": true,
+          "elapsedMs": 102
+        }
+      ],
+      "checks": [
+        {
+          "name": "mounted-observer-contract",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "draft-not-committed",
+          "passed": true
+        },
+        {
+          "name": "field-committed",
+          "passed": true
+        },
+        {
+          "name": "one-undo-restores",
+          "passed": true
+        },
+        {
+          "name": "redo-restores",
+          "passed": true
+        },
+        {
+          "name": "name-Escape-no-edit",
+          "passed": true
+        },
+        {
+          "name": "name-Escape-no-history",
+          "passed": true
+        },
+        {
+          "name": "draft-not-committed",
+          "passed": true
+        },
+        {
+          "name": "field-committed",
+          "passed": true
+        },
+        {
+          "name": "one-undo-restores",
+          "passed": true
+        },
+        {
+          "name": "redo-restores",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "atomic-ui-edit",
+          "passed": true
+        },
+        {
+          "name": "atomic-one-undo",
+          "passed": true
+        },
+        {
+          "name": "atomic-redo",
+          "passed": true
+        },
+        {
+          "name": "download-intact",
+          "passed": true
+        },
+        {
+          "name": "cleared-label-no-source-resurrection",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "precise-number-focus-blur-no-rounding",
+          "passed": true
+        },
+        {
+          "name": "draft-not-committed",
+          "passed": true
+        },
+        {
+          "name": "field-committed",
+          "passed": true
+        },
+        {
+          "name": "one-undo-restores",
+          "passed": true
+        },
+        {
+          "name": "redo-restores",
+          "passed": true
+        },
+        {
+          "name": "focus-blur-no-history",
+          "passed": true
+        },
+        {
+          "name": "focus-blur-redo-exact",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "physics-Escape",
+          "passed": true
+        },
+        {
+          "name": "physics-native-number-commit",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "physics-Escape",
+          "passed": true
+        },
+        {
+          "name": "physics-native-number-commit",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "physics-Escape",
+          "passed": true
+        },
+        {
+          "name": "physics-native-number-commit",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "physics-Escape",
+          "passed": true
+        },
+        {
+          "name": "physics-native-number-commit",
+          "passed": true
+        },
+        {
+          "name": "minimum-width-physics-layout",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "draft-not-committed",
+          "passed": true
+        },
+        {
+          "name": "field-committed",
+          "passed": true
+        },
+        {
+          "name": "one-undo-restores",
+          "passed": true
+        },
+        {
+          "name": "redo-restores",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "world-point-reachable",
+          "passed": true
+        },
+        {
+          "name": "world-point-reachable",
+          "passed": true
+        },
+        {
+          "name": "native-creation-cancel-no-orphan",
+          "passed": true
+        },
+        {
+          "name": "creation-cancel-no-history",
+          "passed": true
+        },
+        {
+          "name": "creation-cancel-history-redo",
+          "passed": true
+        },
+        {
+          "name": "world-point-reachable",
+          "passed": true
+        },
+        {
+          "name": "atomic-ui-edit",
+          "passed": true
+        },
+        {
+          "name": "atomic-one-undo",
+          "passed": true
+        },
+        {
+          "name": "atomic-redo",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "draft-not-committed",
+          "passed": true
+        },
+        {
+          "name": "field-committed",
+          "passed": true
+        },
+        {
+          "name": "one-undo-restores",
+          "passed": true
+        },
+        {
+          "name": "redo-restores",
+          "passed": true
+        },
+        {
+          "name": "draft-not-committed",
+          "passed": true
+        },
+        {
+          "name": "field-committed",
+          "passed": true
+        },
+        {
+          "name": "one-undo-restores",
+          "passed": true
+        },
+        {
+          "name": "redo-restores",
+          "passed": true
+        },
+        {
+          "name": "draft-not-committed",
+          "passed": true
+        },
+        {
+          "name": "field-committed",
+          "passed": true
+        },
+        {
+          "name": "one-undo-restores",
+          "passed": true
+        },
+        {
+          "name": "redo-restores",
+          "passed": true
+        },
+        {
+          "name": "draft-not-committed",
+          "passed": true
+        },
+        {
+          "name": "field-committed",
+          "passed": true
+        },
+        {
+          "name": "one-undo-restores",
+          "passed": true
+        },
+        {
+          "name": "redo-restores",
+          "passed": true
+        },
+        {
+          "name": "atomic-ui-edit",
+          "passed": true
+        },
+        {
+          "name": "atomic-one-undo",
+          "passed": true
+        },
+        {
+          "name": "atomic-redo",
+          "passed": true
+        },
+        {
+          "name": "atomic-ui-edit",
+          "passed": true
+        },
+        {
+          "name": "atomic-one-undo",
+          "passed": true
+        },
+        {
+          "name": "atomic-redo",
+          "passed": true
+        },
+        {
+          "name": "atomic-ui-edit",
+          "passed": true
+        },
+        {
+          "name": "atomic-one-undo",
+          "passed": true
+        },
+        {
+          "name": "atomic-redo",
+          "passed": true
+        },
+        {
+          "name": "world-point-reachable",
+          "passed": true
+        },
+        {
+          "name": "world-point-reachable",
+          "passed": true
+        },
+        {
+          "name": "tracer-drag-cancel-exact",
+          "passed": true
+        },
+        {
+          "name": "tracer-drag-cancel-no-history",
+          "passed": true
+        },
+        {
+          "name": "tracer-drag-cancel-redo",
+          "passed": true
+        },
+        {
+          "name": "world-point-reachable",
+          "passed": true
+        },
+        {
+          "name": "world-point-reachable",
+          "passed": true
+        },
+        {
+          "name": "simulation-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-sampling",
+          "passed": true
+        },
+        {
+          "name": "independent-tracer-world-and-pixels",
+          "passed": true
+        },
+        {
+          "name": "tracer-create-whole-graph-restore",
+          "passed": true
+        },
+        {
+          "name": "atomic-ui-edit",
+          "passed": true
+        },
+        {
+          "name": "atomic-one-undo",
+          "passed": true
+        },
+        {
+          "name": "atomic-redo",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "draft-not-committed",
+          "passed": true
+        },
+        {
+          "name": "field-committed",
+          "passed": true
+        },
+        {
+          "name": "one-undo-restores",
+          "passed": true
+        },
+        {
+          "name": "redo-restores",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "world-point-reachable",
+          "passed": true
+        },
+        {
+          "name": "world-point-reachable",
+          "passed": true
+        },
+        {
+          "name": "native-creation-cancel-no-orphan",
+          "passed": true
+        },
+        {
+          "name": "creation-cancel-no-history",
+          "passed": true
+        },
+        {
+          "name": "creation-cancel-history-redo",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "world-point-reachable",
+          "passed": true
+        },
+        {
+          "name": "atomic-ui-edit",
+          "passed": true
+        },
+        {
+          "name": "atomic-one-undo",
+          "passed": true
+        },
+        {
+          "name": "atomic-redo",
+          "passed": true
+        },
+        {
+          "name": "world-point-reachable",
+          "passed": true
+        },
+        {
+          "name": "existing-link-sensor-selected-not-duplicated",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "draft-not-committed",
+          "passed": true
+        },
+        {
+          "name": "field-committed",
+          "passed": true
+        },
+        {
+          "name": "one-undo-restores",
+          "passed": true
+        },
+        {
+          "name": "redo-restores",
+          "passed": true
+        },
+        {
+          "name": "draft-not-committed",
+          "passed": true
+        },
+        {
+          "name": "field-committed",
+          "passed": true
+        },
+        {
+          "name": "one-undo-restores",
+          "passed": true
+        },
+        {
+          "name": "redo-restores",
+          "passed": true
+        },
+        {
+          "name": "atomic-ui-edit",
+          "passed": true
+        },
+        {
+          "name": "atomic-one-undo",
+          "passed": true
+        },
+        {
+          "name": "atomic-redo",
+          "passed": true
+        },
+        {
+          "name": "atomic-ui-edit",
+          "passed": true
+        },
+        {
+          "name": "atomic-one-undo",
+          "passed": true
+        },
+        {
+          "name": "atomic-redo",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "download-intact",
+          "passed": true
+        },
+        {
+          "name": "download-intact",
+          "passed": true
+        },
+        {
+          "name": "complete-definitions-and-metadata-saved",
+          "passed": true
+        },
+        {
+          "name": "sensor-save-reopen-whole-graph",
+          "passed": true
+        },
+        {
+          "name": "simulation-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-sampling",
+          "passed": true
+        },
+        {
+          "name": "known-unit-particle-vertical-load",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "sensor-readout-and-chart-pixels",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "support-reaction-ui",
+          "passed": true
+        },
+        {
+          "name": "overlay-actual-draw-change",
+          "passed": true
+        },
+        {
+          "name": "overlay-actual-draw-change",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "simulation-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-sampling",
+          "passed": true
+        },
+        {
+          "name": "native-joint-tracing",
+          "passed": true
+        },
+        {
+          "name": "control-reachability",
+          "passed": true
+        },
+        {
+          "name": "native-clear-all-series",
+          "passed": true
+        },
+        {
+          "name": "restart-series-reset",
+          "passed": true
+        },
+        {
+          "name": "simulation-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-sampling",
+          "passed": true
+        },
+        {
+          "name": "sensor-create-whole-graph-restore",
+          "passed": true
+        },
+        {
+          "name": "simulation-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-sampling",
+          "passed": true
+        },
+        {
+          "name": "disabled-sensor-no-fake-samples",
+          "passed": true
+        },
+        {
+          "name": "atomic-ui-edit",
+          "passed": true
+        },
+        {
+          "name": "atomic-one-undo",
+          "passed": true
+        },
+        {
+          "name": "atomic-redo",
+          "passed": true
+        },
+        {
+          "name": "invalid-sensor-import-atomic",
+          "passed": true
+        },
+        {
+          "name": "download-intact",
+          "passed": true
+        },
+        {
+          "name": "zero-rest-definition-retained",
+          "passed": true
+        },
+        {
+          "name": "simulation-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-sampling",
+          "passed": true
+        },
+        {
+          "name": "zero-rest-unavailable-never-fake-zero",
+          "passed": true
+        },
+        {
+          "name": "simulation-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-sampling",
+          "passed": true
+        },
+        {
+          "name": "empty-outline-com-gravity-vector",
+          "passed": true
+        },
+        {
+          "name": "simulation-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-sampling",
+          "passed": true
+        },
+        {
+          "name": "simulation-health",
+          "passed": true
+        },
+        {
+          "name": "pause-halts-sampling",
+          "passed": true
+        },
+        {
+          "name": "fixed-particle-trace-and-force",
+          "passed": true
+        },
+        {
+          "name": "native-input-only",
+          "passed": true
+        }
+      ],
+      "targets": [
+        {
+          "label": "Joint handle native object selection",
+          "width": 213,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Joint name",
+          "width": 153.296875,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Clear joint name",
+          "width": 44,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Joint anchor native object selection",
+          "width": 213,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Gravity strength",
+          "width": 76,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Damping percent",
+          "width": 76,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Drag multiplier",
+          "width": 76,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Drag damping percent",
+          "width": 76,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Minimum-width Gravity strength",
+          "width": 76,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Minimum-width Damping percent",
+          "width": 76,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Minimum-width Drag multiplier",
+          "width": 76,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Minimum-width Drag damping percent",
+          "width": 76,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Joint handle native object selection",
+          "width": 213,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Collapsed path plotter",
+          "width": 44,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Tracer name",
+          "width": 199,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Tracer body",
+          "width": 71,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Tracer X",
+          "width": 70,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Tracer Y",
+          "width": 70,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Tracer enabled",
+          "width": 239,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Delete tracer",
+          "width": 239,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Joint handle native object selection",
+          "width": 213,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Collapsed force sensor",
+          "width": 44,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Expanded force sensor",
+          "width": 123,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Sensor name",
+          "width": 199,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Sensor link",
+          "width": 211.6875,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Sensor enabled",
+          "width": 239,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Delete sensor",
+          "width": 239,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Joint handle native object selection",
+          "width": 213,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Current sensor readout",
+          "width": 25.875,
+          "height": 21,
+          "reachable": true
+        },
+        {
+          "label": "Runtime object inspector",
+          "width": 166,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Joint trace checkbox",
+          "width": 239,
+          "height": 44,
+          "reachable": true
+        },
+        {
+          "label": "Clear all traces",
+          "width": 239,
+          "height": 44,
+          "reachable": true
+        }
+      ],
+      "errors": [],
+      "passed": true,
+      "input": "Single CDP touch session; 300ms held release/cancel",
+      "comparisons": [
+        "C04",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13"
+      ],
+      "screens": [
+        "S04",
+        "S06",
+        "S07",
+        "S09",
+        "S10",
+        "S12"
+      ]
+    }
+  ],
+  "passed": true,
+  "gateAcceptance": false,
+  "physicalIPadVerified": false,
+  "usage": "unknown",
+  "limits": [
+    "Lead owns installation, frozen-artifact runs, cumulative G1-G6, long energy/cap stress, mirror/domain qualification and gate acceptance.",
+    "No physical iPad/Safari/Home Screen/Pencil/VoiceOver certification; no SI/engineering force claim.",
+    "WebKit touch drag/cancel unavailable here: trusted taps plus native mouse/Escape canvas cancellation only.",
+    "Chromium 300ms pre-release hold qualifies this input path, not rapid native flick behavior."
+  ]
+}

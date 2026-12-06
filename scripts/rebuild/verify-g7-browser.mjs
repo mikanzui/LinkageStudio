@@ -370,7 +370,7 @@ try {
           assert.deepEqual(s.graph.forceSensors.probe, zero.forceSensors.probe); assert.deepEqual(zeroSaved.forceSensors.probe, zero.forceSensors.probe); });
         const paused = await playFor(.25); await expand(); await activate(button('Edge probe properties'));
         const current = await field('Current axial force (model units)').textContent();
-        await check('zero-rest-unavailable-never-fake-zero', () => { assert.equal(current, 'Unavailable');
+        await check('zero-rest-unavailable-never-fake-zero', () => { assert.equal(current, '--');
           assert.equal((paused.simulation.forceSensorData.probe ?? []).length, 0);
           assert.equal(paused.simulation.solverResult?.forceAnalysis?.linkForces?.rod?.axialForce, null); }, { current });
       });

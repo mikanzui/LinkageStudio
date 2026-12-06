@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef } from 'react';
-import { CircleDot, FlipHorizontal2, Trash2, X, Check, SlidersHorizontal, Play, Plus } from 'lucide-react';
+import { CircleDot, FlipHorizontal2, Trash2, X, Check, SlidersHorizontal, Play, Plus, AlertTriangle } from 'lucide-react';
 import { ForceSensorIcon } from './Toolbar/ToolIcons';
 import { useEditorStore } from '../store/editor-store';
 import { useMechanismStore } from '../store/mechanism-store';
@@ -14,17 +14,18 @@ import { PlacementSteps } from './PlacementSteps';
 import { attachForceSensor, chooseSensorTarget } from '../interaction/sensor-tools';
 import { sensorLinkLabel, visibleSensorLinks } from '../interaction/sensor-targets';
 import { switchMode } from '../utils/mode-switch';
-import { sensorReading } from '../core/sensor-reading';
+import { formatSensorForce, sensorReading } from '../core/sensor-reading';
 
 const short = (id: string) => id.slice(0, 8);
 const number = (value: number | null | undefined) => typeof value === 'number' && Number.isFinite(value) ? Number(value.toPrecision(6)).toString() : 'Unavailable';
+const forceDetail = (value: number | null | undefined) => typeof value === 'number' && Number.isFinite(value) ? `${value} model units (estimate)` : 'No reading';
 function report(work: () => void) {
   try { work(); setProjectMessage(''); }
   catch (error) { setProjectMessage(error instanceof Error ? error.message : 'Invalid object settings.', 'alert'); }
 }
 function Mirrored() { return <span className="object-mirrored" title="Mirrored joint" role="img" aria-label="Mirrored joint"><FlipHorizontal2 size={14}/></span>; }
-function Readout({ label, value }: { label: string; value: string }) {
-  return <label>{label}<output aria-label={label}>{value}</output></label>;
+function Readout({ label, value, caption = label, title }: { label: string; value: string; caption?: string; title?: string }) {
+  return <label title={title}>{caption}<output aria-label={label} title={title}>{value}</output></label>;
 }
 
 export function SensorToolButton({ compact = false }: { compact?: boolean }) {
@@ -65,18 +66,20 @@ export function SensorReadout() {
   if (e.mode !== 'simulate' || !sensor) return null;
   const analysis = s.solverResult?.forceAnalysis;
   const reading = sensorReading(sensor, analysis, s.isPlaying, !!s.solverResult, s.stepError);
-  const value = reading.value, magnitude = Math.abs(value ?? 0);
-  const display = value !== null && magnitude > 0 && (magnitude < .001 || magnitude >= 1e7) ? value.toExponential(5) : number(value);
+  const value = reading.value, sensors = Object.values(m.forceSensors);
+  const status = reading.status.startsWith('Stopped') ? 'Stopped' : reading.status === 'Awaiting reading' ? 'Waiting'
+    : reading.status === 'Unavailable' ? 'No reading' : reading.status === 'Disabled' ? 'Off' : reading.status;
   return <div className="geometry-options sensor-readout" role="group" aria-label="Force sensor reading">
-    <span className="placement-identity" title={m.links[sensor.linkId] ? sensorLinkLabel(m.links[sensor.linkId], m.joints, m.bodies) : 'Unavailable'}><ForceSensorIcon size={17}/>{sensor.name || `Sensor ${short(sensor.id)}`}</span>
-    <label className="sensor-reading-value">Axial force<output aria-label="Sensor force reading (model units)" aria-live="off" title={number(value)}>{display}</output><span>model units</span></label>
-    <div className="sensor-reading-state">
-      <output className="sensor-reading-status" aria-label="Force sensor status" title={s.stepError ?? ''}>{reading.status}</output>
-      <span className="sensor-partial" title={analysis?.limitations.join('\n')}>{reading.partial ? 'Partial analysis' : ''}</span>
+    <div className="placement-identity" title={m.links[sensor.linkId] ? sensorLinkLabel(m.links[sensor.linkId], m.joints, m.bodies) : 'Unavailable'}><ForceSensorIcon size={17}/>
+      {sensors.length > 1 ? <select aria-label="Active force sensor" title="Choose sensor" value={sensor.id} onChange={event => e.select(event.target.value)}>
+        {sensors.map(item => <option key={item.id} value={item.id}>{item.name || short(item.id)}{item.enabled ? '' : ' (off)'}</option>)}
+      </select> : <span className="sensor-name" title={sensor.name || `Sensor ${short(sensor.id)}`}>{sensor.name || `Sensor ${short(sensor.id)}`}</span>}
     </div>
-    {Object.keys(m.forceSensors).length > 1 && <label className="sensor-target">Sensor<select aria-label="Active force sensor" value={sensor.id} onChange={event => e.select(event.target.value)}>
-      {Object.values(m.forceSensors).map(item => <option key={item.id} value={item.id}>{item.name || short(item.id)}{item.enabled ? '' : ' (disabled)'}</option>)}
-    </select></label>}
+    <label className="sensor-reading-value" title="Estimated axial force in model units, not calibrated newtons">Force<output aria-label="Sensor force reading (model units)" aria-live="off" title={forceDetail(value)}>{formatSensorForce(value)}</output></label>
+    <div className="sensor-reading-state">
+      <output className="sensor-reading-status" aria-label="Force sensor status" title={s.stepError ?? reading.status}>{status}</output>
+      <span className="sensor-analysis">{reading.partial && <span role="img" aria-label="Partial analysis" title={['Some forces are not included in this estimate.', ...(analysis?.limitations ?? [])].join('\n')}><AlertTriangle size={16}/></span>}</span>
+    </div>
     <div className="placement-actions">
       <button type="button" className="tool-btn" aria-label="Force history and properties" title="Force history and properties" onClick={() => useEditorStore.setState({ rightCollapsed: false })}><SlidersHorizontal size={18}/></button>
       <button type="button" className="tool-btn" aria-label="Close force readout" title="Close force readout" onClick={() => e.clearSelection()}><X size={18}/></button>
@@ -151,6 +154,7 @@ const EMPTY_SAMPLES: ForceSample[] = [];
 function SensorHistory({ samples, current }: { samples: ForceSample[]; current: number | null | undefined }) {
   const canvas = useRef<HTMLCanvasElement>(null);
   const data = useMemo(() => samples.slice(-600).filter(p => Number.isFinite(p.time) && Number.isFinite(p.force)), [samples]);
+  const minimum = data.length ? Math.min(...data.map(p => p.force)) : null, maximum = data.length ? Math.max(...data.map(p => p.force)) : null;
   useEffect(() => {
     const element = canvas.current;
     if (!element) return;
@@ -178,11 +182,13 @@ function SensorHistory({ samples, current }: { samples: ForceSample[]; current: 
     return () => { observer.disconnect(); window.removeEventListener('resize', draw); };
   }, [data]);
   return <div className="object-history">
-    <Readout label="Current axial force (model units)" value={number(current)}/>
+    <div className="sensor-history-values">
+      <Readout label="Current axial force (model units)" caption="Current" value={formatSensorForce(current)} title={forceDetail(current)}/>
+      <Readout label="Minimum force (model units)" caption="Min" value={formatSensorForce(minimum)} title={forceDetail(minimum)}/>
+      <Readout label="Maximum force (model units)" caption="Max" value={formatSensorForce(maximum)} title={forceDetail(maximum)}/>
+    </div>
     <canvas ref={canvas} role="img" aria-label={data.length ? 'Axial force history (model units)' : 'Axial force history unavailable'}/>
-    {!data.length && <div className="panel-info">Unavailable</div>}
-    <Readout label="Minimum force (model units)" value={number(data.length ? Math.min(...data.map(p => p.force)) : null)}/>
-    <Readout label="Maximum force (model units)" value={number(data.length ? Math.max(...data.map(p => p.force)) : null)}/>
+    {!data.length && <div className="panel-info">No readings yet</div>}
   </div>;
 }
 
@@ -200,9 +206,9 @@ function SensorFields({ sensor, create }: { sensor: ForceSensor; create: boolean
       <label className="object-checkbox"><input type="checkbox" aria-label="Sensor enabled" checked={sensor.enabled} onChange={event => edit({ enabled: event.target.checked })}/>Enabled</label>
       <button type="button" className="tool-btn" aria-label="Delete sensor" title="Delete sensor" onClick={() => report(() => { m.removeForceSensor(sensor.id); e.clearSelection(); })}><Trash2 size={16}/></button>
     </> : <>
-      <Readout label="Sensor name" value={sensor.name || `Sensor ${short(sensor.id)}`}/>
-      <Readout label="Sensor link" value={m.links[sensor.linkId] ? sensorLinkLabel(m.links[sensor.linkId], m.joints, m.bodies) : 'Unavailable'}/>
-      <Readout label="Sensor enabled" value={sensor.enabled ? 'Yes' : 'No'}/>
+      <Readout label="Sensor name" caption="Name" value={sensor.name || `Sensor ${short(sensor.id)}`}/>
+      <Readout label="Sensor link" caption="Link" value={m.links[sensor.linkId] ? sensorLinkLabel(m.links[sensor.linkId], m.joints, m.bodies) : 'Unavailable'}/>
+      <Readout label="Sensor enabled" caption="Enabled" value={sensor.enabled ? 'Yes' : 'No'}/>
       <SensorHistory samples={samples} current={current}/>
     </>}
   </>;
@@ -243,7 +249,7 @@ export function ObjectProperties({ id }: { id: string }) {
         onClick={() => report(() => e.select(m.addForceSensor(id)))}><ForceSensorIcon size={16}/></button>}</>}
     {tracer && <TracerFields tracer={tracer} create={create}/>}
     {sensor && <SensorFields sensor={sensor} create={create}/>}
-    {!create && analysis && <><Readout label="Force analysis" value={analysis.complete ? 'Complete (model units)' : 'Incomplete (model units)'}/>
+    {!create && analysis && !sensor && <><Readout label="Force analysis" value={analysis.complete ? 'Complete (model units)' : 'Incomplete (model units)'}/>
       {analysis.limitations.map((text, index) => <div className="panel-info" key={index}>{text}</div>)}</>}
   </div>;
 }

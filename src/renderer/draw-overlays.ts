@@ -1,6 +1,7 @@
 import type { Vec2, CameraState, SimDragState, ForceVector } from '../types';
 import { GRID_COLOR, GRID_MAJOR_COLOR, BACKGROUND_COLOR } from '../utils/constants';
 import { visibleTicks } from './ticks';
+import { formatSensorForce } from '../core/sensor-reading';
 
 export function drawGrid(
   ctx: CanvasRenderingContext2D,
@@ -329,7 +330,7 @@ export function drawForceVectors(
     // Force magnitude label
     if (showForceUnits && v.magnitude !== undefined && Number.isFinite(v.magnitude)) {
       if (mag > 0.1) {
-        const label = `${Number(v.magnitude.toPrecision(4))} model`;
+        const label = formatSensorForce(v.magnitude);
         const midX = v.origin.x + dx * 0.5;
         const midY = v.origin.y + dy * 0.5;
         // Offset label perpendicular to force direction

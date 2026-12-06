@@ -7,9 +7,12 @@ will ship. Historical gate results remain in their original reports.
 
 ## Status And Priority
 
-17.2.3 background-resume patch is qualifying. Transient automatic suspension is
+17.2.3 background-resume and compact-gauge local scope is ACCEPTED, publication pending. Transient automatic suspension is
 separate from explicit Pause/error/reset, with native Chrome focus and qualified
 WebKit code-route checks. See [evidence](evidence/v17.2.3/acceptance.md).
+The same maintenance release includes the subsequently requested compact gauge
+UI, without changing calculations or saved precision. Final display/input/load
+qualification is recorded separately from the resume checkpoint.
 
 17.2.1/17.2.2 implement Playground-derived new-component defaults and explicit
 force-sensor targeting/measurement. Final integrated local scope is ACCEPTED

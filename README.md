@@ -28,7 +28,8 @@ mechanism. All values remain editable; existing files retain their saved setting
 Force sensors have a labelled Target selector for overlapping links and a Measure
 action. Selected gauges show a live/paused force readout with panels collapsed;
 tapping a gauge inspects it instead of pulling its link. Zero, disabled and
-unavailable readings stay distinct.
+unavailable readings stay distinct. Compact values use at most one decimal across
+the readout, Current/Min/Max history and canvas; detailed estimates remain on hover.
 Simulation temporarily suspends when the app loses focus or goes into the
 background, then resumes when it returns. Explicit Pause and solver-error stops
 stay paused; interrupted pointer grabs are cancelled, not restored.

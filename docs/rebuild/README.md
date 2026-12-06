@@ -3,7 +3,7 @@
 Start with the [master plan](MASTER-PLAN.md) and [progress tracker](progress-tracker.md).
 For every UI change, use the [visual and usability comparison](visual-usability-comparison.md).
 
-Current work:17.2.3 automatic background-pause recovery; see the
+Current work:17.2.3 automatic background-pause recovery and compact force gauges; see the
 [resume plan](v17.2.3-playground.md) and [qualification](evidence/v17.2.3/acceptance.md).
 17.2.2 force-sensor targeting/readout plus Playground defaults is published.
 See the

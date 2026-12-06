@@ -1,0 +1,101 @@
+{
+  "engine": "chromium",
+  "sourceStart": {
+    "commit": "bd135fde3ab7b666e0edc1dae65fe1cca85e3c6a",
+    "sourceSha256": "155d000a54c888f70abddb55004c62902e1356c907351dff9f040cc16988cb91",
+    "sourceFiles": 158,
+    "cloudBoundary": "real",
+    "base": "/LinkageStudio/"
+  },
+  "sourceEnd": {
+    "commit": "bd135fde3ab7b666e0edc1dae65fe1cca85e3c6a",
+    "sourceSha256": "155d000a54c888f70abddb55004c62902e1356c907351dff9f040cc16988cb91",
+    "sourceFiles": 158,
+    "cloudBoundary": "real",
+    "base": "/LinkageStudio/"
+  },
+  "results": [
+    {
+      "check": "trusted touch tap creates one joint",
+      "passed": true
+    },
+    {
+      "check": "DPR2 backing pixels match CSS-space input",
+      "passed": true,
+      "pixel": {
+        "width": 1832,
+        "height": 2562,
+        "cssWidth": 916,
+        "cssHeight": 1281,
+        "dpr": 2
+      }
+    },
+    {
+      "check": "Select on empty canvas never creates geometry",
+      "passed": true
+    },
+    {
+      "check": "trusted touch cancel restores graph and history boundary; keyboard redo",
+      "passed": true
+    },
+    {
+      "check": "second finger rolls back document drag before pinch",
+      "passed": true
+    },
+    {
+      "check": "finger pan does not create geometry",
+      "passed": true
+    },
+    {
+      "check": "two-finger pinch keeps midpoint/world anchor stable",
+      "passed": true
+    },
+    {
+      "check": "trusted pen path ignores concurrent finger/palm without ending pen",
+      "passed": true
+    },
+    {
+      "check": "finger input resumes after pen release",
+      "passed": true
+    },
+    {
+      "check": "Escape cancels active captured mouse drag",
+      "passed": true
+    },
+    {
+      "check": "undo/redo during capture cancels first; no stale drag restoration",
+      "passed": true
+    },
+    {
+      "check": "native lost capture rolls back active drag",
+      "passed": true
+    },
+    {
+      "check": "orientation/container resize cancels active document drag",
+      "passed": true
+    },
+    {
+      "check": "box/lasso selection, body exclusion, keyboard panel resize and reset",
+      "passed": true
+    },
+    {
+      "check": "project-name Escape discards draft without blur commit",
+      "passed": true
+    },
+    {
+      "check": "Split View canvas/toolbars remain reachable",
+      "passed": true,
+      "split": {
+        "x": 54,
+        "y": 85,
+        "width": 404,
+        "height": 915
+      }
+    },
+    {
+      "check": "actual overlap click cycles; intervening hover never consumes click",
+      "passed": true
+    }
+  ],
+  "physicalIPadVerified": false
+}

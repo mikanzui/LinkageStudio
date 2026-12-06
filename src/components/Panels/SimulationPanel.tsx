@@ -49,9 +49,9 @@ export function SimulationPanel() {
     <div className="panel-title">View</div>
     <label><input type="checkbox" checked={e.showLinks} onChange={e.toggleShowLinks}/>Show links</label>
     <label><input type="checkbox" checked={e.showVectors} onChange={e.toggleShowVectors}/>Applied force vectors</label>
-    <label><input type="checkbox" checked={e.showLoads} onChange={event => useEditorStore.setState({ showLoads: event.target.checked })}/>Model link loads</label>
-    <label><input type="checkbox" checked={e.showReactions} onChange={event => useEditorStore.setState({ showReactions: event.target.checked })}/>Joint reactions (model)</label>
-    <label><input type="checkbox" checked={e.showForceUnits} onChange={e.toggleShowForceUnits}/>Force values (model)</label>
+    <label title="Estimated link loads in model units"><input type="checkbox" aria-label="Model link loads" checked={e.showLoads} onChange={event => useEditorStore.setState({ showLoads: event.target.checked })}/>Link loads</label>
+    <label title="Estimated joint reactions in model units"><input type="checkbox" aria-label="Joint reactions (model)" checked={e.showReactions} onChange={event => useEditorStore.setState({ showReactions: event.target.checked })}/>Joint reactions</label>
+    <label title="Estimated model values, not calibrated newtons"><input type="checkbox" aria-label="Force values (model)" checked={e.showForceUnits} onChange={e.toggleShowForceUnits}/>Force values</label>
     <label><input type="checkbox" checked={e.showRulers} onChange={e.toggleShowRulers}/>Show rulers</label>
     {e.mode === 'create' && <label><input type="checkbox" checked={e.lockOutlines} onChange={toggleLock}/>Lock outlines</label>}
     <div className="panel-title">Grid</div>

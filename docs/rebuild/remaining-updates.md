@@ -8,6 +8,11 @@ and numerical pull tests did not reproduce a solver stop. See
 [17.2.3 qualification](evidence/v17.2.3/acceptance.md). No new solver tuning or
 saved-project migration is part of this patch.
 
+The later compact-gauge request is included before publication: fewer labels,
+one decimal/compact values consistently in readout/history/canvas, detailed model
+estimates on hover. G4/G7 and production checks qualify that presentation stage
+separately from the accepted resume checkpoint24/48; no numerical data change.
+
 17.2.1 defaults checkpoint and17.2.2 sensor targeting/direct-readout work are
 implemented, with final combined local scope ACCEPTED (24/24 cumulative and48
 independent CAD parses); hosted/live release checks PASS and17.2.2 is published.

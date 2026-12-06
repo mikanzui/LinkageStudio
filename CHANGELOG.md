@@ -9,6 +9,10 @@
   automatic-resume intent. Interrupted pointer grabs remain cancelled.
 - Retained physics, saved model values and geometry; added pause-intent tests,
   failure-detecting real browser focus cycles and long-running Playground checks.
+- Simplified the force gauge: one sensor/name control, compact rounded readings
+  with at most one decimal, short status text and Current/Min/Max history values.
+  Exact/model-unit detail and partial-estimate explanations move to hover; true
+  zero, approximate near-zero, disabled and missing readings remain distinct.
 
 ## 17.2.2 - 2026-12-06
 

@@ -2,7 +2,8 @@
 
 Updated: 2026-12-06. Owner: Codex; product scope follows user direction.
 Current release work: **17.2.3**, automatic background-pause recovery for Playground
-and other simulations. See [resume patch](v17.2.3-playground.md).17.2.2 is published.
+and other simulations, plus the requested compact force-gauge presentation before
+publication. See [plan](v17.2.3-playground.md).17.2.2 is published.
 The earlier17.1.0 selection/trim release remains qualified. Earlier
 dated release scopes below are historical, not the current release identity.
 Historical stage summary: G0-G7 accepted; G8 code/browser/DXF checkpoint verified. User resumed
@@ -26,8 +27,13 @@ G8: [versioned checkpoint and open target limits](evidence/g8/acceptance.md).
 Native browser focus loss reproduces the reported stuck playback; mode switching
 resets it. Separate automatic suspension from explicit Pause and resume only on
 visible/focused return.1102 domain/30 tooling, native before/after,180s long runs
-in both engines and all ten production suites PASS. Full cumulative/hosted/live
-gates remain pending. See [plan](v17.2.3-playground.md).
+in both engines and all ten production suites PASS. Resume checkpoint24/24 and48
+CAD parses ACCEPTED. The later gauge presentation stage has separate G4/G7/input/
+production acceptance; do not reassign checkpoint results to its new source.
+Final UI local scope ACCEPTED:1126 domain/30 tooling, six G4/G7 runs, all ten
+production suites, native focus/capture/manual Pause and visual inspection PASS.
+Hosted/live publication follows. See
+[plan](v17.2.3-playground.md).
 
 ### 17.2.2 Force Sensor Workflow
 

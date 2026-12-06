@@ -1,5 +1,15 @@
 # Slinker 17.2.3
 
+## Cleaner Force Gauges
+
+One sensor selector, a simple Force value and short Live/Paused/Off status replace
+the crowded readout. Values use at most one decimal and compact thousands such as
+1.2K, consistently in the readout, Current/Min/Max history and canvas labels.
+Detailed model-unit estimates remain on hover, not repeated across the canvas.
+Zero, near-zero and unavailable readings stay distinct; calculations and saved
+data retain their original precision. Partial-analysis warnings remain accessible
+without changing the bar height during a pull.
+
 ## Simulation Resume Fix
 
 Fixed a reproduced cause of the Playground appearing frozen: leaving the window
@@ -14,6 +24,10 @@ pointer grabs are cancelled rather than restored.
 No physics retuning, relaxed constraint tolerance, saved-model migration or
 authentication change. Existing example models retain their exact values.
 
+1126 domain/30 tooling tests, final G4/G7 checks in both engines and all ten normal
+production browser suites pass. The earlier resume-only checkpoint passed the
+full24-run cumulative suite and48 independent CAD parses. Later UI qualification
+is recorded separately, not presented as another full cumulative run.
 See [qualification and before/after evidence](https://github.com/mikanzui/LinkageStudio/blob/v17.2.3/docs/rebuild/evidence/v17.2.3/acceptance.md).
 Native Chrome focus cycles and WebKit code-route checks are distinct evidence;
 physical iPad/iPadOS/Pencil testing remains unverified. Numerical and idle stress

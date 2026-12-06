@@ -5,10 +5,26 @@
 C06/C07: playback resumes from its current pose/time after an automatic focus or
 background suspension; no need to reset through Create. C10/C12: cancel captures
 and partial placements on loss as before, never resume while hidden/unfocused,
-and respect explicit Pause/errors/reset/import. No layout/theme/schema change.
+and respect explicit Pause/errors/reset/import. No layout/theme/schema change in
+the resume checkpoint; the subsequently requested gauge stage is below.
 Require native failure-before/pass-after focus events and long-run late pulls;
 WebKit synthetic routing is qualified separately from physical iPad evidence.
-See [plan](v17.2.3-playground.md); release gates are not yet accepted.
+Resume checkpoint24/24 and48 CAD parses accepted. See [plan](v17.2.3-playground.md).
+
+### Compact Gauge Stage
+
+C03/C07/C08:17.2.2's repeated sensor selector, axial/model-unit prose and long
+numbers become one sensor identity, Force, compact value and short status.
+Current/Min/Max form one history row. Canvas labels use the same at-most-one-decimal
+format, not a different precision or repeated suffix. Full estimates/units and
+partial-analysis explanation remain on hover, with an accessible warning icon.
+No newton claim;0/~0/-- distinguish zero, approximate near-zero and missing data.
+C10/C12: reserve status/warning dimensions so held pulls cannot resize the bar;
+keep44px coarse buttons, one-row narrow readout where space permits, long-name
+ellipsis/full title, all four viewport profiles and single-operation persistence.
+Final G4/G7/production checks and screenshot inspection qualify this later source
+separately; earlier24/48 is not reassigned to it. See
+[acceptance](evidence/v17.2.3/acceptance.md) for final result/evidence links.
 
 ## 17.2.2 Force Sensor Workflow
 

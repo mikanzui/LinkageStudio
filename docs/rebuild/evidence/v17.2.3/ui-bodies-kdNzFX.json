@@ -1,0 +1,814 @@
+{
+  "createdAt": "2026-12-06T23:34:00.428Z",
+  "engine": "chromium",
+  "browser": "158.0.8127.108",
+  "sourceStart": {
+    "commit": "bd135fde3ab7b666e0edc1dae65fe1cca85e3c6a",
+    "sourceSha256": "155d000a54c888f70abddb55004c62902e1356c907351dff9f040cc16988cb91",
+    "sourceFiles": 158,
+    "cloudBoundary": "real",
+    "base": "/LinkageStudio/"
+  },
+  "sourceEnd": {
+    "commit": "bd135fde3ab7b666e0edc1dae65fe1cca85e3c6a",
+    "sourceSha256": "155d000a54c888f70abddb55004c62902e1356c907351dff9f040cc16988cb91",
+    "sourceFiles": 158,
+    "cloudBoundary": "real",
+    "base": "/LinkageStudio/"
+  },
+  "stableSource": true,
+  "results": [
+    {
+      "profile": {
+        "id": "desktop",
+        "width": 1440,
+        "height": 1000,
+        "touch": false
+      },
+      "passed": true,
+      "checks": [
+        "named native Add Body control",
+        "keyboard/pointer rename, draft isolation, Escape/touch cancel, single-operation undo/redo, focus restore",
+        "name-label and keyboard membership, one-click/one-undo, active creation selection unchanged",
+        "color native swatch/undo and rename have no membership side effects",
+        "named icon deletion/undo preserves memberships",
+        "keyboard named COM/link/collapse controls, child content preserved, no membership effects",
+        "synthetic child outline eye/edit exit, image eye/opacity, tracer enable; actual saved-file assertions",
+        "measured native-control targets; 44px minimum for coarse pointer",
+        "simulate inert/read-only body guard and Create restoration; no console/page errors"
+      ],
+      "targets": [
+        {
+          "name": "Collapse Base",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Use Base for new objects",
+          "width": 185,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Collapse Body 1",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Use Body 1 for new objects",
+          "width": 86,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Change color of Body 1",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Rename Body 1",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Use outline center of area for Body 1",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Show links for Body 1",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Delete body Body 1",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Collapse Body 2",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Use Body 2 for new objects",
+          "width": 111,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Change color of Body 2",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Rename Body 2",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Hide links for Body 2",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Delete body Body 2",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Collapse Body 3",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Use Body 3 for new objects",
+          "width": 111,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Change color of Body 3",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Rename Body 3",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Hide links for Body 3",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Delete body Body 3",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Collapse Body 4",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Use Body 4 for new objects",
+          "width": 136,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Change color of Body 4",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Rename Body 4",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Delete body Body 4",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Collapse Body 5",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Use Body 5 for new objects",
+          "width": 111,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Change color of Body 5",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Rename Body 5",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Hide links for Body 5",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Delete body Body 5",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Collapse Body 6",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Use Body 6 for new objects",
+          "width": 111,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Change color of Body 6",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Rename Body 6",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Hide links for Body 6",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Delete body Body 6",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Collapse Body 7",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Use Body 7 for new objects",
+          "width": 111,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Change color of Body 7",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Rename Body 7",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Hide links for Body 7",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Delete body Body 7",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Collapse Body 8",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Use Body 8 for new objects",
+          "width": 111,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Change color of Body 8",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Rename Body 8",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Hide links for Body 8",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Delete body Body 8",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Collapse Body 9",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Use Body 9 for new objects",
+          "width": 111,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Change color of Body 9",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Rename Body 9",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Hide links for Body 9",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Delete body Body 9",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Collapse Body 10",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Use Body 10 for new objects",
+          "width": 111,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Change color of Body 10",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Rename Body 10",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Hide links for Body 10",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        },
+        {
+          "name": "Delete body Body 10",
+          "width": 24,
+          "height": 24,
+          "coarse": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "profile": {
+        "id": "tablet",
+        "width": 1024,
+        "height": 1366,
+        "touch": true
+      },
+      "passed": true,
+      "checks": [
+        "named native Add Body control",
+        "keyboard/pointer rename, draft isolation, Escape/touch cancel, single-operation undo/redo, focus restore",
+        "name-label and keyboard membership, one-click/one-undo, active creation selection unchanged",
+        "color native swatch/undo and rename have no membership side effects",
+        "named icon deletion/undo preserves memberships",
+        "keyboard named COM/link/collapse controls, child content preserved, no membership effects",
+        "synthetic child outline eye/edit exit, image eye/opacity, tracer enable; actual saved-file assertions",
+        "measured native-control targets; 44px minimum for coarse pointer",
+        "simulate inert/read-only body guard and Create restoration; no console/page errors"
+      ],
+      "targets": [
+        {
+          "name": "Collapse Base",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Use Base for new objects",
+          "width": 143,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Collapse Body 1",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Use Body 1 for new objects",
+          "width": 143,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Change color of Body 1",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Rename Body 1",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Use outline center of area for Body 1",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Show links for Body 1",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Delete body Body 1",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Collapse Body 2",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Use Body 2 for new objects",
+          "width": 143,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Change color of Body 2",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Rename Body 2",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Hide links for Body 2",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Delete body Body 2",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Collapse Body 3",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Use Body 3 for new objects",
+          "width": 143,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Change color of Body 3",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Rename Body 3",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Hide links for Body 3",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Delete body Body 3",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Collapse Body 4",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Use Body 4 for new objects",
+          "width": 143,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Change color of Body 4",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Rename Body 4",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Delete body Body 4",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Collapse Body 5",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Use Body 5 for new objects",
+          "width": 143,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Change color of Body 5",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Rename Body 5",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Hide links for Body 5",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Delete body Body 5",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Collapse Body 6",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Use Body 6 for new objects",
+          "width": 143,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Change color of Body 6",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Rename Body 6",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Hide links for Body 6",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Delete body Body 6",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Collapse Body 7",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Use Body 7 for new objects",
+          "width": 143,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Change color of Body 7",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Rename Body 7",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Hide links for Body 7",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Delete body Body 7",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Collapse Body 8",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Use Body 8 for new objects",
+          "width": 143,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Change color of Body 8",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Rename Body 8",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Hide links for Body 8",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Delete body Body 8",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Collapse Body 9",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Use Body 9 for new objects",
+          "width": 143,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Change color of Body 9",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Rename Body 9",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Hide links for Body 9",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Delete body Body 9",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Collapse Body 10",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Use Body 10 for new objects",
+          "width": 143,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Change color of Body 10",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Rename Body 10",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Hide links for Body 10",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        },
+        {
+          "name": "Delete body Body 10",
+          "width": 44,
+          "height": 44,
+          "coarse": true
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "physicalIPadVerified": false,
+  "voiceOverVerified": false
+}

@@ -1,4 +1,5 @@
 import type { ForceAnalysisResult, ForceSensor, Joint, Link, Vec2 } from '../types';
+import { formatSensorForce } from '../core/sensor-reading';
 
 export function drawSensors(ctx: CanvasRenderingContext2D, sensors: Record<string, ForceSensor>, links: Record<string, Link>, joints: Record<string, Joint>, zoom: number, selected: ReadonlySet<string>): void {
   ctx.save();
@@ -35,7 +36,7 @@ export function drawLoads(ctx: CanvasRenderingContext2D, analysis: ForceAnalysis
     const inset = Math.min(.4, 11 / zoom / length);
     ctx.strokeStyle = load.axialForce > 0 ? '#d13c36' : '#1976d2'; ctx.fillStyle = ctx.strokeStyle;
     ctx.beginPath(); ctx.moveTo(a.position.x + dx * inset, a.position.y + dy * inset); ctx.lineTo(b.position.x - dx * inset, b.position.y - dy * inset); ctx.stroke();
-    if (showValues) label(`${load.axialForce > 0 ? 'T' : 'C'} ${Number(Math.abs(load.axialForce).toPrecision(4))} model`, { x: (a.position.x + b.position.x) / 2 - dy / length * 12 / zoom, y: (a.position.y + b.position.y) / 2 + dx / length * 12 / zoom });
+    if (showValues) label(formatSensorForce(load.axialForce), { x: (a.position.x + b.position.x) / 2 - dy / length * 12 / zoom, y: (a.position.y + b.position.y) / 2 + dx / length * 12 / zoom });
   }
   if (showReactions) for (const reaction of analysis.jointReactions.values()) {
     const joint = joints[reaction.jointId];
@@ -47,7 +48,7 @@ export function drawLoads(ctx: CanvasRenderingContext2D, analysis: ForceAnalysis
     ctx.beginPath(); ctx.moveTo(joint.position.x, joint.position.y); ctx.lineTo(tip.x, tip.y); ctx.stroke();
     ctx.beginPath(); ctx.moveTo(tip.x, tip.y); ctx.lineTo(tip.x - unit.x * 8 / zoom - unit.y * 4 / zoom, tip.y - unit.y * 8 / zoom + unit.x * 4 / zoom);
     ctx.lineTo(tip.x - unit.x * 8 / zoom + unit.y * 4 / zoom, tip.y - unit.y * 8 / zoom - unit.x * 4 / zoom); ctx.closePath(); ctx.fill();
-    if (showValues) label(`${Number(reaction.magnitude.toPrecision(4))} model`, { x: tip.x, y: tip.y - 5 / zoom });
+    if (showValues) label(formatSensorForce(reaction.magnitude), { x: tip.x, y: tip.y - 5 / zoom });
   }
   ctx.restore();
 }

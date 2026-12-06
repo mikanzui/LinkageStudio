@@ -4,7 +4,16 @@
 background suspension, foreground recovery, explicit Pause preservation, no stale
 pointer capture, long-run time advance and late pull/restore. Retain existing
 regressions. WebKit event-routing is code/browser evidence, not physical iPad
-qualification. [Plan](v17.2.3-playground.md). Final gates pending.
+qualification. Resume checkpoint24/24 and48 CAD parses ACCEPTED. The later user
+request simplifies gauge presentation without changing physics/data. Reopen G4
+input/body/pointer and G7 loads/sensors, both engines; retain all ten normal
+production suites, native focus/manual Pause/capture, numeric unit/tooling/static
+checks and desktop/narrow screenshot inspection. Require visible compact labels
+AND exact raw readings,0/~0/-- distinction, no readout-height jump while dragging,
+history and native save/reopen. Keep source identities separate: checkpoint24/48
+does not claim a full cumulative repeat on later UI source. Final local/hosted/live
+results are in [acceptance](evidence/v17.2.3/acceptance.md).
+[Plan](v17.2.3-playground.md).
 
 17.2.2 reopens G4/G7 for force-specific targeting, marker inspection and the direct
 readout, retaining G6 defaults qualification. Require known250-model-unit/true0/

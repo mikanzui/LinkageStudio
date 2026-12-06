@@ -15,10 +15,10 @@ export const helpTopics = {
   spring: { title: 'Place a linear spring', text: 'Choose attachment A, then B. Snap to a joint or a point on a link; empty space makes a fixed world attachment. New springs use the Playground preset; adjust stiffness, damping and rest length in Properties.' },
   damper: { title: 'Place a damper', text: 'Choose attachment A, then B. A damper resists relative motion along its axis. Snap to joints or links, or use empty space for a fixed world attachment.' },
   torsion: { title: 'Place a torsion spring', text: 'Choose the shared pivot, then two different links meeting there. The arc preview shows the pair. New springs use the Playground preset; adjust rest angle, stiffness and damping in Properties.' },
-  'force-sensor': { title: 'Place a force sensor', text: 'Tap a link, or choose Target and Attach. If links overlap, choose the body and endpoints you want. Measure opens the axial force reading in model units; the sensor does not apply a force. Use Properties for history.' },
+  'force-sensor': { title: 'Place a force sensor', text: 'Choose a link, then Measure. For overlapping links, use Target and Attach first. The gauge does not apply a force. Properties shows its history.' },
   tracer: { title: 'Place a path plotter', text: 'Choose a point on an active body. Simulate to trace its path; its properties select the body and attachment position.' },
   image: { title: 'Place a reference image', text: 'Import an image, then move or resize it on the canvas. Image properties control its scale, rotation and opacity.' },
-  simulate: { title: 'Explore the motion', text: 'Drag a joint or link to move the mechanism. Pause to inspect it. Return to Create to restore the design pose; sensor results are model estimates, not calibrated measurements.' },
+  simulate: { title: 'Explore the motion', text: 'Drag a joint or link to move it. Pause to inspect it; Create restores the starting pose.' },
 } as const;
 
 export type HelpTopic = keyof typeof helpTopics;

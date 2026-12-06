@@ -1,6 +1,7 @@
-# 17.2.3 Playback Resume Qualification
+# 17.2.3 Playback And Gauge Qualification
 
-2026-12-06. Status: resume checkpoint ACCEPTED; requested gauge cleanup pending.
+2026-12-06. Status: resume checkpoint and final gauge UI local scope ACCEPTED;
+hosted/public publication pending.
 Starting release/tag `b45d76f` /17.2.2. Lead owns acceptance; no user QA unlock.
 See [plan and diagnosis](../../v17.2.3-playground.md).
 
@@ -24,7 +25,8 @@ Fix: transient background suspension is separate from user Pause. A visible,
 focused return resumes only automatic suspension, preserving pose/time. Manual
 Pause/errors/reset/import revoke the request. Existing gesture cancellation is
 retained; no stale capture or grab is restored. No solver, tolerance, schema,
-saved-example model bytes, authentication or UI-layout changes.
+saved-example model bytes or authentication changes. This resume-only checkpoint
+precedes the user's additional display request below.
 
 ## Verification So Far
 
@@ -51,6 +53,33 @@ saved-example model bytes, authentication or UI-layout changes.
   qualification; this checkpoint is not acceptance of the forthcoming UI source.
   Hosted/public publication is PENDING. Earlier releases/tags remain immutable.
 
+## Final Gauge Display Stage
+
+Requested after the resume test run and before publication. Same calculations,
+sensor placement, stored values and history; one selector/name, Force and short
+status, at-most-one-decimal compact readings and Current/Min/Max history. Canvas
+loads/reactions/applied-vector labels share that formatter. Full model estimates
+remain on hover, with a reserved accessible warning-icon slot for partial analysis.
+True0, approximate~0 and missing/disabled-- are distinct; no newton claim.
+
+Final real source SHA256:
+`155d000a54c888f70abddb55004c62902e1356c907351dff9f040cc16988cb91`.
+Mock boundary identity (not a claim of mock browser execution at this stage):
+`907184ae09403edecccd884f087842714c9c7180a7887d26f90c1c5b533cbc47`.
+
+1126 domain/30 tooling, typecheck/lint/normal build and full dependency audit0 PASS.
+Final G4 input/body and G7 loads/sensors PASS in both engines (six runs), with
+stable source start/end identities. Final force workflow passes desktop, tablet,
+834px portrait and512x440 split profiles, both engines; checks assert raw known
+250 and rounded visible values,~0/0/--, held-pull partial warnings with constant
+height, history and native save/reopen. Chrome desktop history and Chrome/WebKit
+split captures were visually inspected: no overlaps; canvas/readout both show1.2K.
+Final ten production suites and native focus/capture/manual Pause PASS serially,
+including trusted blur/focus and no time advance while away, automatic recovery,
+manual Pause retention and capture cancellation (`chromium-7jLZvQ`). Final local
+scope ACCEPTED by Codex. Hosted/live publication remains PENDING. Earlier24/48 belongs only to the resume
+checkpoint, not this later UI source identity.
+
 ## Unaccepted Harness Attempts
 
 The first cumulative attempt `through-g10-6LLlF0` stopped at G1 Chrome's native
@@ -69,6 +98,23 @@ app source/tolerances were not changed to accept the harness attempts. Final
 long/production/cumulative qualification is sequential.
 
 ## Evidence Links
+
+- Final UI G4: [Chrome input](ui-chromium-input-JNh3Xi.json),
+  [Chrome bodies](ui-bodies-kdNzFX.json), [WebKit input](ui-webkit-input-f2Q530.json),
+  [WebKit bodies](ui-bodies-2sOWF8.json).
+- Final UI G7: [Chrome loads/sensors](ui-chromium-browser-Lfqfsk.json),
+  [WebKit loads/sensors](ui-webkit-browser-XRE3aP.json).
+- Final normal production: Chrome [pages](ui-chromium-live-0rw9Kb.json),
+  [drawing](ui-chromium-G2vkTM.json), [placement](ui-chromium-placement-5kfEFg.json),
+  [force](ui-chromium-force-live-cAysA4.json), [Playground](ui-chromium-56Ztti.json);
+  WebKit [pages](ui-webkit-live-HWYcxM.json), [drawing](ui-webkit-jxp8ts.json),
+  [placement](ui-webkit-placement-ho7uVe.json), [force](ui-webkit-force-live-r4CoXY.json),
+  [Playground](ui-webkit-1qY6vg.json).
+- Gauge comparison:17.2.2 [desktop](../v17.2.2/public-desktop-force.png) /
+  [split](../v17.2.2/public-split-force.png); final UI
+  [desktop history](ui-desktop-history.png) / [WebKit split](ui-split-force.png).
+- Final UI [1126 domain tests](ui-domain.log) / [30 tooling/static/audit](ui-static.log).
+- Final-source [native Chrome focus/capture/manual Pause](ui-native-focus-chromium.json).
 
 - [Resume checkpoint cumulative](resume-checkpoint-cumulative.json),
   [Chrome CAD](resume-checkpoint-cad-chromium.json), [WebKit CAD](resume-checkpoint-cad-webkit.json).
