@@ -9,7 +9,8 @@ will ship. Historical gate results remain in their original reports.
 
 17.2.1/17.2.2 implement Playground-derived new-component defaults and explicit
 force-sensor targeting/measurement. Final integrated local scope is ACCEPTED
-(24/24 cumulative, normal production and48 CAD parses); hosted/live pending;
+(24/24 cumulative, normal production and48 CAD parses); hosted/live PASS and
+17.2.2 published;
 see [17.2.2 evidence](evidence/v17.2.2/acceptance.md). This does not complete the
 full tutorial, physical-device or Azure-hardening backlog.
 

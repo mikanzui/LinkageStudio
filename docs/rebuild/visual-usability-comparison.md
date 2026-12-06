@@ -11,7 +11,8 @@ C10/C12:8px mouse/18px finger targeting,44px coarse controls, portrait/Split Vie
 readout bounds, cancel/stale-project protection and single-step history. Native
 four-profile Chrome/WebKit checks PASS, with before/after captures in
 [17.2.2 evidence](evidence/v17.2.2/acceptance.md). Final integrated local gate PASS
-(24/24 cumulative,48 CAD parses, multiple-gauge/held-pull extensions); hosted pending;
+(24/24 cumulative,48 CAD parses, multiple-gauge/held-pull extensions). Hosted and
+actual public Chrome/WebKit checks PASS;17.2.2 published. Public captures are linked;
 no physical iPad certification or force-calibration claim.
 Numeric/status dimensions are stable during live pulls: the native tiny-force
 stress reproduced a57/111/57px narrow-band jump before the fix and now requires

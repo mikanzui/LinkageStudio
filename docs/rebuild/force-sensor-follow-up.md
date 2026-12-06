@@ -123,5 +123,7 @@ numeric/status dimensions and retained the failure-detecting held-pull test.
 Final source refrozen; full qualification PASS24/24,1095 domain/30 tooling,
 all eight normal-production reports and48 independent CAD parses. Extended
 multiple-gauge identity and held-pull tests PASS both engines/four profiles.
-Local scope ACCEPTED; hosted/live publication pending. See the acceptance record for
+Scope ACCEPTED and PUBLISHED17.2.2: implementationf508fb5, hosted47694395497,
+deployment8331843138 and all eight actual public Chrome/WebKit reports PASS.
+See the acceptance record for
 the earlier unaccepted menu-frame run and exact layout evidence.

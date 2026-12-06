@@ -7,7 +7,8 @@ history and save/reopen in Chrome/WebKit and coarse/narrow profiles. Final
 integrated G1-G10 PASS24/24 on the final held-pull layout fix; all eight normal
 production reports and48 independent CAD parses PASS. Extended multiple-gauge
 and held-pull checks PASS in both engines/four profiles. Local scope ACCEPTED;
-hosted/live gate pending. No acceptance from focused passes alone.
+hosted47694395497/deployment8331843138 and all eight actual public browser reports
+PASS. Published17.2.2. No acceptance from focused passes alone.
 [17.2.2 evidence](evidence/v17.2.2/acceptance.md).
 
 17.2.1 reopens G6 for Playground-derived new-component defaults. Exact default

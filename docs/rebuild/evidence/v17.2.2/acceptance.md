@@ -1,9 +1,10 @@
 # 17.2.2 Sensor Workflow Qualification
 
-2026-12-06. Status: local code/browser release scope ACCEPTED; publication pending.
-Source base `a9d5329` plus lead changes. Defaults checkpoint `a97a663` and helper
-cherry-pick `a9d5329` are separate commits. No 17.2.1 standalone deployment or 17.2.2
-publication claimed yet. [Plan and review ownership](../../force-sensor-follow-up.md).
+2026-12-06. Status: ACCEPTED and PUBLISHED as 17.2.2.
+Qualified implementation `f508fb5203e9f18320136f0aaadf66f715474acd` includes
+defaults checkpoint `a97a663` and helper cherry-pick `a9d5329`. No standalone
+17.2.1 deployment. Subsequent evidence-only commit/tag retains identical app source.
+[Plan and review ownership](../../force-sensor-follow-up.md).
 
 ## Scope And Baseline
 
@@ -20,7 +21,7 @@ Simulate has no direct reading. Baseline report is deliberately not a passing
 release gate. A lead code-routing probe additionally recorded selected=[] with
 simDrag.active=true at the marker. These are distinct evidence sources.
 
-## Verified So Far
+## Local Verification
 
 - 1,095 domain tests PASS, including the defaults regressions, 20 pure targeting
   tests and 15 workflow/readout tests. 30 tooling tests, typecheck, lint and normal
@@ -51,8 +52,27 @@ simDrag.active=true at the marker. These are distinct evidence sources.
   retained. No assertion was weakened to accept the earlier menu recording.
 - All 48 actual CAD downloads PASS independent `ezdxf 1.4.5`/macro checks,
   24 per engine. No new CAD GUI or licensed SolidWorks execution claim.
-- Local scope ACCEPTED by Codex. Hosted CI, deployment and actual public live
-  checks remain PENDING. No routine user gate unlock is required.
+- Local scope ACCEPTED by Codex. Hosted CI, deployment and all eight actual public
+  browser reports PASS. No routine user gate unlock is required.
+
+## Publication And Live Checks
+
+[Hosted run 47694395497](https://github.com/mikanzui/LinkageStudio/actions/runs/47694395497)
+PASS, implementation `f508fb5`. GitHub Pages deployment 8331843138 succeeded at
+2026-12-06T20:07:55Z. [Open the deployed app](https://mikanzui.github.io/LinkageStudio/).
+See [hosted steps](hosted-run.json) and [deployment status](deployment-statuses.json).
+
+Fresh actual-public Chrome and WebKit tests PASS for all eight pages/drawing/
+placement/sensor reports. They check version17.2.2, cold/warm/offline behavior,
+all seven example bytes, actual mechanism motion, trim and native save/reopen,
+Playground defaults and tool help, explicit crowded targets, sensor identities,
+250-model-unit/zero/disabled/unavailable readings and uninterrupted held pulls.
+Placement/sensor coverage includes desktop, tablet,834px portrait and512x440 Split
+View. The public artifact has no test observer. No sign-in/service or physical
+device qualification is inferred. See [public Chrome force checks](public-force-chromium.json),
+[public WebKit force checks](public-force-webkit.json),
+[public desktop](public-desktop-force.png), [public Split View](public-split-force.png)
+and [multiple gauges](public-multiple-sensors.png).
 
 ## Failure-Detecting Checks
 

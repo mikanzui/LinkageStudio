@@ -23,12 +23,13 @@ G8: [versioned checkpoint and open target limits](evidence/g8/acceptance.md).
 
 ### 17.2.2 Force Sensor Workflow
 
-Local code/browser release scope ACCEPTED; publication pending. Explicit crowded
+Release scope ACCEPTED and PUBLISHED as17.2.2. Explicit crowded
 link choices, Measure and a dark live/paused readout; marker taps inspect rather
 than pull.1095 domain/30 tooling, typecheck/lint/build/audit0 and all eight normal
 production reports PASS. Native held-pull stress caught a real narrow readout
 resize/cancellation issue, now fixed and regression-tested. Final cumulative24/24
-and48 independent CAD parses PASS. Hosted release gate pending; see [plan](force-sensor-follow-up.md) and
+and48 independent CAD parses PASS. Hosted47694395497/deployment8331843138 and all
+eight actual public Chrome/WebKit reports PASS. See [plan](force-sensor-follow-up.md) and
 [evidence](evidence/v17.2.2/acceptance.md). No user routine gate unlock.
 
 ### 17.2.1 Playground Defaults
