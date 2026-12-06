@@ -9,7 +9,8 @@ will ship. Historical gate results remain in their original reports.
 
 17.2 implements reusable contextual Tool help, durable per-topic suppression and
 restore, plus consistent placement controls/previews. Its local release gate is
-ACCEPTED (24/24 cumulative and new native production checks); publication pending.
+ACCEPTED (24/24 cumulative and new native production checks); hosted deployment
+and actual public Chrome/WebKit checks PASS. See the17.2 qualification record.
 LEARN-01's complete runnable lessons and repository guide remain future work;
 contextual tips are a delivered foundation, not completion of that entire item.
 

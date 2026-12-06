@@ -1,6 +1,6 @@
 # Rebuild Progress Tracker
 
-## 17.2.0 Placement And Contextual Guidance (Active)
+## 17.2.0 Placement And Contextual Guidance (Published)
 
 2026-12-06. User requests consistent dark placement UI, clearer mechanism/force
 gauge application and reusable dismissible tutorial tips. Start at clean54403fb;
@@ -10,7 +10,9 @@ resolved and is out of scope. Implementation complete;1037 domain/30 tooling,
 lint/typecheck/build/audit0 and native production Chrome/WebKit placement/help
 checks PASS across four viewports plus storage-failure contexts. Frozen cumulative
 through-g10-HnxgYs24/24 and48 independent CAD parses PASS. Local scope ACCEPTED;
-publication pending. See
+hosted run47666963376 and deployment8328345661 PASS. Actual public Chrome/WebKit
+pages/drawing and four-profile placement/help checks PASS. Source075edb2 is
+published; final evidence/harness record retains the same app source. See
 [17.2 acceptance](evidence/v17.2/acceptance.md) for evidence and hardware limits.
 
 ## 17.1.0 Selection Bar And CAD Trim (Published)

@@ -26,6 +26,11 @@ included. See the
 [qualification record](https://github.com/mikanzui/LinkageStudio/blob/v17.2.0/docs/rebuild/evidence/v17.2/acceptance.md)
 for final automated results, comparisons and publication evidence.
 
+Verified:1,037 domain tests,30 tooling tests,24 retained browser gates and48
+independently parsed CAD downloads. The hosted pipeline and actual public
+Chrome/WebKit checks pass, including four placement/help viewport profiles per
+engine and blocked/malformed preference-storage cases.
+
 Physical latest iPad/iPadOS, Pencil and VoiceOver are not hardware-certified;
 WebKit, touch/viewport and cancellation regressions qualify code/browser behavior.
 Full tutorial lessons and Azure hardening remain documented follow-up work.

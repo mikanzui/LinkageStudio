@@ -66,7 +66,16 @@ try {
    assert.deepEqual(placed.forceSensors,before.forceSensors);assert.equal(placed.writerVersion,pkg.version);
    await activate(button('Undo'));assert.deepEqual(graph(await save('spring-undo')),graph(before));await activate(button('Redo'));assert.deepEqual(graph(await save('spring-redo')),graph(placed));
    checks.push('Help dismissal preserves the partial attachment; one native spring placement, exact undo/redo and unchanged mechanics');
-   await page.reload();await surface.waitFor();await page.locator('.splash-screen').waitFor({state:'detached'});await collapse();await activate(button('Linear spring'));
+   // Flush a real draft before reload so recovery is deterministic, not a race
+   // against its debounce. Close it natively without deleting persisted data.
+   const recovery=page.getByRole('dialog',{name:'Recovery Drafts',exact:true});
+   await activate(button('Recovery'));await recovery.waitFor();
+   await page.waitForFunction(()=>document.querySelector('dialog[aria-labelledby="recovery-title"][open]')?.getAttribute('aria-busy')==='false');
+   const draftIds=await recovery.locator('[data-recovery-id]').evaluateAll(rows=>rows.map(row=>row.getAttribute('data-recovery-id')));assert(draftIds.length>0);
+   await activate(recovery.getByRole('button',{name:'Later',exact:true}));
+   await page.reload();await surface.waitFor();await page.locator('.splash-screen').waitFor({state:'detached'});await recovery.waitFor();
+   const reloadedIds=await recovery.locator('[data-recovery-id]').evaluateAll(rows=>rows.map(row=>row.getAttribute('data-recovery-id')));assert(draftIds.every(id=>reloadedIds.includes(id)),'Help reload preserves every recovery draft');
+   await activate(recovery.getByRole('button',{name:'Later',exact:true}));await collapse();await activate(button('Linear spring'));
    assert.equal(await page.getByRole('complementary',{name:'Tool guidance'}).count(),0,'Permanent topic dismissal survives reload');
    await activate(button('Damper'));if(profile.id!=='split')assert.equal(await page.getByRole('complementary',{name:'Tool guidance'}).getAttribute('data-topic'),'damper');
    await activate(button('Tool help'));await activate(page.getByRole('button',{name:'Restore all tool tips',exact:true}));assert.equal(await page.evaluate(key=>localStorage.getItem(key),key),null);

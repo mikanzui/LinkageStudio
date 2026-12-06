@@ -1,8 +1,8 @@
 # 17.2.0 Placement And Tool Help Qualification
 
-2026-12-06. Status: local code/browser scope ACCEPTED. Final frozen cumulative
-qualification PASS24/24. Publication and hosted checks are PENDING. Lead owns
-gate acceptance.
+2026-12-06. Status: local code/browser scope ACCEPTED; hosted deployment and
+actual public checks PASS. Final frozen cumulative qualification PASS (24/24).
+Lead owns gate acceptance. Physical-device limits below remain explicit.
 Candidate starts at54403fb73a4448c5e4b17114963d5d49c0b873f8 on
 codex/rebuild-cloud-pwa. Fetched origin/master matched this baseline. The user's
 resolved hosted-version issue is not reopened by this release.
@@ -42,7 +42,7 @@ Full runnable lessons remain LEARN-01, not a completed feature claim.
 
 ## Verification
 
--1037/1037 domain and30/30 tooling tests PASS; lint, typecheck and production build
+- 1,037/1,037 domain and 30/30 tooling tests PASS; lint, typecheck and production build
   PASS. Existing large-chunk warning remains, not an optimized-size claim.
 - Audit initially found newly published cross-spawn/minimatch/terser advisories.
   Only compatible leaf versions7.1.2/11.0.10/5.51.4 were updated; npm audit now
@@ -73,14 +73,16 @@ Full runnable lessons remain LEARN-01, not a completed feature claim.
   now uses its existing two-leg fixture, asserts idle Cancel is disabled, starts
   a valid draft and verifies enabled Cancel clears it without graph/history edits.
   No app/source-fingerprint change was needed. The replacement complete run
-  through-g10-HnxgYs PASS24/24 with identical source fingerprints at both ends:
+  through-g10-HnxgYs PASS (24/24) with identical source fingerprints at both ends:
   [cumulative report](cumulative-report.json). Original Airer handle opening and
   Working Screen motion, UI16 hold menu, drawing/trim, spring signed motion,
   sensors/tracing, persistence, export, cloud mocks and PWA regressions all PASS.
-  Final G6: WebKitK8Gi5R /ChromiumunUYBG. Final G7: WebKitAEehgH /ChromiumadtlEm.
-  Final G5: WebKitUo2DGK /ChromiumXcZJLV. This is integrated gate acceptance, not
+  Final G6: `webkit-browser-K8Gi5R` / `chromium-browser-unUYBG`.
+  Final G7: `webkit-browser-AEehgH` / `chromium-browser-adtlEm`.
+  Final G5: `webkit-browser-Uo2DGK` / `chromium-browser-XcZJLV`.
+  This is integrated gate acceptance, not
   an inference from an individual harness reporting selected checks passed.
-- Final G8 WebKitVysJXA and ChromiumNqVl7s PASS. All48 real browser downloads
+- Final G8 `webkit-browser-VysJXA` and `chromium-browser-NqVl7s` PASS. All 48 real browser downloads
   were independently parsed with ezdxf1.4.5 and numeric macro checks:
   [WebKit](cad-webkit.json), [Chromium](cad-chromium.json). Licensed SolidWorks
   execution is not claimed; unchanged exporter behavior retains its stated limits.
@@ -123,4 +125,44 @@ Existing tags/branches and the dirty original are preserved; no forced update.
 
 ## Publication
 
-PENDING final local acceptance, commit, hosted deployment and actual public checks.
+Implementation commit: `075edb2d5e02d9727ea12faffb26bd17cc35f308`.
+Post-commit real-boundary fingerprint exactly matches the qualified source above.
+Local/remote master and rebuild advanced normally and atomically without force.
+Local cumulative browser elapsed18m23.631s; billing usage and cost savings UNKNOWN.
+
+[Hosted run47666963376](https://github.com/mikanzui/LinkageStudio/actions/runs/47666963376)
+PASS, including the new native placement/help gate and the full seven-example
+matrix in Chromium and WebKit. Deployment8328345661 succeeded at
+2026-12-06T15:41:04Z. Hosted elapsed14m15s. See [hosted run](hosted-run.json).
+Existing GitHub action Node20-to24 deprecation annotations remain; they did not
+fail this deployment and are not fixed by the scoped dependency patches above.
+
+The first actual-public placement run (chromium-placement-oiwEKR) stopped on the
+portrait profile after dirty-project reload: the expected Recovery Drafts modal
+intercepted the next toolbar click. Desktop/tablet placement checks and Chrome
+pages/drawing checks had passed, but that attempt is NOT accepted. The harness
+now flushes a real recovery draft through Recovery, records its row IDs, closes
+with Later, reloads, verifies those IDs still exist and closes Later before testing
+help persistence. It never clears recovery/other browser storage or hides modals
+through injected state. App/source fingerprints are unchanged. Lint PASS after
+this harness-only correction. The hosted pipeline above used the earlier harness;
+the complete actual-public rerun below qualifies the corrected one on both engines.
+
+Final actual-public rerun PASS, with fresh contexts, no observer and actual
+version17.2.0 checked. All four placement profiles and both preference-failure
+cases PASS per engine. Reports:
+[Chrome pages](live-pages-chromium.json),
+[Chrome drawing](live-drawing-chromium.json),
+[Chrome placement/help](live-placement-chromium.json),
+[WebKit pages](live-pages-webkit.json),
+[WebKit drawing](live-drawing-webkit.json),
+[WebKit placement/help](live-placement-webkit.json).
+Final live placement directories are chromium-placement-b2FF6w and
+webkit-placement-KTWZYa. Retained public-site captures:
+[desktop help](screenshots/live-desktop-tool-help.png),
+[portrait sensor](screenshots/live-ipad-sensor-preview.png).
+
+The final evidence/harness-only commit and v17.2.0 tag retain the exact same app
+source as the deployed075edb2. No second app deployment is needed. Historical
+v17.0.0 and v17.1.0 remain unchanged. Existing open clients can activate the app's
+normal update prompt; unsaved designs are never forcibly reloaded.

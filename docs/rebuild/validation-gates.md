@@ -6,7 +6,9 @@ dismissal, restore, keyboard, blocked/corrupt storage, partial-placement isolati
 exact undo/save-reopen and unobscured responsive controls. Full existing cumulative
 gates and CAD parsing still apply. See [17.2 plan](v17.2-plan.md): local scope
 ACCEPTED, through-g10-HnxgYs24/24,1037 domain/30 tooling and48 CAD parses PASS.
-Hosted publication remains pending.
+Hosted47666963376 /deployment8328345661 and actual public Chrome/WebKit checks
+PASS; see [17.2 acceptance](evidence/v17.2/acceptance.md). Physical hardware remains
+unverified; the user's routine sign-off is not a gate requirement.
 
 17.1.0 follow-up reopens G4/G5/G10 for the visible selection bar, normal freehand
 lasso, intersection/arc trim, open sketch lines, extension and current release

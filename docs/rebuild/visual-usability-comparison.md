@@ -21,7 +21,9 @@ editing. This is contextual guidance, not completion of the full lesson backlog.
 Native checks and final before/after captures are linked from
 [17.2 qualification](evidence/v17.2/acceptance.md). Frozen cumulative24/24, native
 production four-profile checks in both engines and48 CAD parses PASS. Local gate
-ACCEPTED; hosted publication remains pending.
+ACCEPTED. Hosted47666963376 /deployment8328345661 and actual public Chrome/WebKit
+checks PASS. Public desktop/portrait captures and the original white-strip
+comparison are retained together in that qualification record.
 
 ## 17.1.0 Selection Bar And CAD Trim
 

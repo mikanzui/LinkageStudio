@@ -27,7 +27,8 @@ Local code/browser scope ACCEPTED. Dark contextual controls, visible
 spring/damper/torsion/sensor steps and shared attachment previews, plus reusable
 Tool help with per-topic durable dismissal and restore. New native checks cover
 desktop, tablet,834px iPad portrait and512x440 layouts. Frozen cumulative24/24,
-1037 domain/30 tooling and48 CAD parses PASS. Publication is pending; see
+1037 domain/30 tooling and48 CAD parses PASS. Hosted47666963376,
+deployment8328345661 and actual public Chrome/WebKit checks PASS. Published17.2.0; see
 [plan](v17.2-plan.md).
 
 ### 17.1.0 Selection Bar And CAD Trim
