@@ -13,6 +13,9 @@ AND exact raw readings,0/~0/-- distinction, no readout-height jump while draggin
 history and native save/reopen. Keep source identities separate: checkpoint24/48
 does not claim a full cumulative repeat on later UI source. Final local/hosted/live
 results are in [acceptance](evidence/v17.2.3/acceptance.md).
+Final local G4/G7 and normal-production, hosted47717721311/deployment8334886315
+and ten required public reports PASS;17.2.3 published. The extra public late
+native-focus run is unqualified (no OS event), explicitly NOT another pass.
 [Plan](v17.2.3-playground.md).
 
 17.2.2 reopens G4/G7 for force-specific targeting, marker inspection and the direct

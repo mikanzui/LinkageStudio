@@ -2,7 +2,7 @@
 
 ## Current Follow-Up Map (17.2.3)
 
-17.2.3 is qualifying automatic background-suspension recovery, without resuming
+17.2.3 is published with automatic background-suspension recovery, without resuming
 explicit Pause or errors. Reproduced with real browser focus events; long idle
 and numerical pull tests did not reproduce a solver stop. See
 [17.2.3 qualification](evidence/v17.2.3/acceptance.md). No new solver tuning or
@@ -12,6 +12,9 @@ The later compact-gauge request is included before publication: fewer labels,
 one decimal/compact values consistently in readout/history/canvas, detailed model
 estimates on hover. G4/G7 and production checks qualify that presentation stage
 separately from the accepted resume checkpoint24/48; no numerical data change.
+Final G4/G7 and ten production/public suites PASS; hosted47717721311 and
+deployment8334886315 PASS. The optional extra public late native-focus run lacks
+an OS event and is retained as unqualified, not counted as a passing report.
 
 17.2.1 defaults checkpoint and17.2.2 sensor targeting/direct-readout work are
 implemented, with final combined local scope ACCEPTED (24/24 cumulative and48

@@ -1,6 +1,6 @@
 # Rebuild Progress Tracker
 
-## 17.2.3 Playback And Compact Gauges (Locally Accepted)
+## 17.2.3 Playback And Compact Gauges (Published)
 
 Real trusted browser blur/focus reproduces playback remaining paused on17.2.2;
 mode switching resets it. Idle180s/late pull and numerical stress did not freeze.
@@ -14,8 +14,12 @@ update. That separate presentation stage is now ACCEPTED:1126 domain/30 tooling,
 typecheck/lint/build/audit0, six G4/G7 runs, all ten normal-production reports and
 native focus/capture/manual Pause PASS. Full estimates/data unchanged; compact
 readout/history/canvas labels and short statuses inspected desktop/narrow in both
-engines. The checkpoint24/48 is not reassigned to final UI source. Hosted/live
-publication pending. One read-only numerical worker is closed, with no edits and unknown
+engines. The checkpoint24/48 is not reassigned to final UI source. Hosted47717721311,
+deployment8334886315 and all ten required actual public reports PASS;17.2.3 is
+published. An optional extra public late native-focus cycle is UNQUALIFIED
+(missing OS blur), retained separately, not counted as a pass; same-source local
+native capture/focus qualification remains passing. See the acceptance record.
+One read-only numerical worker is closed, with no edits and unknown
 usage/cost. Lead owns all integration, browser work and acceptance. Original
 dirty checkout remains protected. See [plan](v17.2.3-playground.md).
 

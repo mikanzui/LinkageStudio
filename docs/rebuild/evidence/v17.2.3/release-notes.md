@@ -28,6 +28,9 @@ authentication change. Existing example models retain their exact values.
 production browser suites pass. The earlier resume-only checkpoint passed the
 full24-run cumulative suite and48 independent CAD parses. Later UI qualification
 is recorded separately, not presented as another full cumulative run.
+Hosted deployment and all ten required actual public Chrome/WebKit suites pass.
+An extra public late native-focus case lacked an OS blur event and is recorded
+as unqualified, not a pass; same-source local native focus/capture checks pass.
 See [qualification and before/after evidence](https://github.com/mikanzui/LinkageStudio/blob/v17.2.3/docs/rebuild/evidence/v17.2.3/acceptance.md).
 Native Chrome focus cycles and WebKit code-route checks are distinct evidence;
 physical iPad/iPadOS/Pencil testing remains unverified. Numerical and idle stress

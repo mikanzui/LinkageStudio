@@ -1,9 +1,9 @@
 # Linkage Studio Rebuild Master Plan
 
-Updated: 2026-12-06. Owner: Codex; product scope follows user direction.
-Current release work: **17.2.3**, automatic background-pause recovery for Playground
-and other simulations, plus the requested compact force-gauge presentation before
-publication. See [plan](v17.2.3-playground.md).17.2.2 is published.
+Updated: 2026-12-07. Owner: Codex; product scope follows user direction.
+Current published release: **17.2.3**, automatic background-pause recovery for
+Playground and other simulations, plus compact force gauges. See
+[plan](v17.2.3-playground.md). Earlier17.2.2 results remain historical.
 The earlier17.1.0 selection/trim release remains qualified. Earlier
 dated release scopes below are historical, not the current release identity.
 Historical stage summary: G0-G7 accepted; G8 code/browser/DXF checkpoint verified. User resumed
@@ -32,7 +32,9 @@ CAD parses ACCEPTED. The later gauge presentation stage has separate G4/G7/input
 production acceptance; do not reassign checkpoint results to its new source.
 Final UI local scope ACCEPTED:1126 domain/30 tooling, six G4/G7 runs, all ten
 production suites, native focus/capture/manual Pause and visual inspection PASS.
-Hosted/live publication follows. See
+Hosted47717721311/deployment8334886315 and all ten required actual public suites
+PASS;17.2.3 published. Optional extra public late native focus is unqualified
+(missing OS event), retained without weakening assertions; see
 [plan](v17.2.3-playground.md).
 
 ### 17.2.2 Force Sensor Workflow

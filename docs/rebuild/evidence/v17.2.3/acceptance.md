@@ -1,7 +1,7 @@
 # 17.2.3 Playback And Gauge Qualification
 
-2026-12-06. Status: resume checkpoint and final gauge UI local scope ACCEPTED;
-hosted/public publication pending.
+2026-12-06/07. Status: resume checkpoint and final gauge UI scope ACCEPTED;
+hosted deployment and all ten required public browser suites PASS. PUBLISHED17.2.3.
 Starting release/tag `b45d76f` /17.2.2. Lead owns acceptance; no user QA unlock.
 See [plan and diagnosis](../../v17.2.3-playground.md).
 
@@ -51,7 +51,7 @@ precedes the user's additional display request below.
   all48 independent CAD parses PASS. The user subsequently requested a simpler
   force gauge before publication. That presentation change needs its own integrated
   qualification; this checkpoint is not acceptance of the forthcoming UI source.
-  Hosted/public publication is PENDING. Earlier releases/tags remain immutable.
+  Hosted/public outcome is recorded below. Earlier releases/tags remain immutable.
 
 ## Final Gauge Display Stage
 
@@ -77,7 +77,7 @@ split captures were visually inspected: no overlaps; canvas/readout both show1.2
 Final ten production suites and native focus/capture/manual Pause PASS serially,
 including trusted blur/focus and no time advance while away, automatic recovery,
 manual Pause retention and capture cancellation (`chromium-7jLZvQ`). Final local
-scope ACCEPTED by Codex. Hosted/live publication remains PENDING. Earlier24/48 belongs only to the resume
+scope ACCEPTED by Codex. Hosted/live required qualification also PASS below. Earlier24/48 belongs only to the resume
 checkpoint, not this later UI source identity.
 
 ## Unaccepted Harness Attempts
@@ -127,6 +127,50 @@ long/production/cumulative qualification is sequential.
 - [Baseline idle run](baseline-idle-soak.json), [baseline pull stress](baseline-pull-stress.json).
 - [Initial cumulative failure](initial-cumulative-failed.json),
   [unqualified long native focus attempt](long-native-focus-unqualified.json).
+
+## Publication
+
+Implementation `d7acfba31e5024d60e315cdb24381e5405257143` is deployed. Hosted
+[run47717721311](https://github.com/mikanzui/LinkageStudio/actions/runs/47717721311)
+and deployment8334886315 PASS (2026-12-06T23:59:29Z). The workflow checks types,
+lint,1126 domain/30 tooling, production audit/build, both G10 production/offline
+suites, all ten native production suites, and all seven examples at three
+profiles in both engines, including actual brown-handle motion and saved reopen.
+See [hosted metadata](hosted-run.json) and [deployment statuses](deployment-statuses.json).
+
+All TEN required actual public reports PASS, without a store observer:
+
+- Chrome [pages/offline](public-chromium-live-XK0uJy.json),
+  [drawing](public-chromium-QBswJw.json), [placement](public-chromium-placement-vDAyDh.json),
+  [force](public-chromium-force-live-WXIOdV.json), [Playground](public-chromium-540afN.json).
+- WebKit [pages/offline](public-webkit-live-wSMABS.json), [drawing](public-webkit-PtAM5y.json),
+  [placement](public-webkit-placement-r56PhJ.json), [force](public-webkit-force-live-n6y258.json),
+  [Playground](public-webkit-JLyJ4M.json).
+
+Actual public [desktop history](public-desktop-history.png) and
+[WebKit Split View](public-split-force.png) were inspected. Both show the same
+compact value on the canvas and readout, without overlap or repeated unit prose.
+The final evidence-only commit/tag retains the qualified155d000a app fingerprint;
+historical tags are immutable, with no force push. Master/rebuild/tag refer to the
+same release line, while the Pages artifact is from the implementation above.
+
+The optional EXTRA public native-focus run `chromium-rEInX1` is UNQUALIFIED, NOT
+an eleventh pass. Its initial trusted background/resume and manual-Pause cycles
+worked; the later held-pointer cycle delivered no OS blur event, while playback
+kept advancing33.57->33.9->34.55s with no errors. The harness correctly rejects
+missing events. See [complete unqualified report](public-native-focus-unqualified.json).
+No assertion or application source was changed to conceal it. Native focus plus
+capture cancellation is qualified in the passing local same-source7jLZvQ case;
+the ten required public suites include explicit code-route and native pull checks.
+No new claim of physical iPad events is made.
+
+The [eight release asset inputs](release-assets.json) retain seven exact model
+sources plus the examples ZIP. All nine ZIP entries were independently byte-matched
+to candidate/examples; archive SHA256:
+`dc255328c4b01aa761273b9f49d73d129aa18f1b70ac00f7872be1deabf0709e`.
+The original dirty checkout's full-index binary diff remains SHA256
+`184322a978b5017eb90a4b6fcf96ef94d510110fbf7c31162f9cdaa97fcbc95f`;
+original fixtures still match their source SHA256 values in the asset manifest.
 
 ## Qualification Limits
 

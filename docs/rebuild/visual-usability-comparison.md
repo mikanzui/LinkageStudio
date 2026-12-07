@@ -25,6 +25,9 @@ ellipsis/full title, all four viewport profiles and single-operation persistence
 Final G4/G7/production checks and screenshot inspection qualify this later source
 separately; earlier24/48 is not reassigned to it. See
 [acceptance](evidence/v17.2.3/acceptance.md) for final result/evidence links.
+Final local and ten actual public suites PASS;17.2.3 published. The acceptance
+record links inspected public desktop history/Split View captures and keeps the
+optional public native-focus qualification limit separate from the passing suites.
 
 ## 17.2.2 Force Sensor Workflow
 

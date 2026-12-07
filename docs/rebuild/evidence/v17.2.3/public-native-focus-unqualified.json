@@ -1,0 +1,121 @@
+{
+  "engine": "chromium",
+  "url": "https://mikanzui.github.io/LinkageStudio/",
+  "version": "Slinker v17.2.3",
+  "seconds": 30,
+  "passed": false,
+  "failure": "AssertionError [ERR_ASSERTION]: A real focus-loss event must be delivered; otherwise the focus test is unqualified\n    at cycle (file:///C:/Users/jaket/Downloads/Slinker160626update/scripts/rebuild/verify-playground-soak.mjs:46:27)\n    at runNextTicks (node:internal/process/task_queues:64:5)\n    at process.processImmediate (node:internal/timers:472:9)\n    at async file:///C:/Users/jaket/Downloads/Slinker160626update/scripts/rebuild/verify-playground-soak.mjs:94:5",
+  "errors": [],
+  "samples": [
+    {
+      "focusEvents": [
+        {
+          "type": "blur",
+          "trusted": true,
+          "visibility": "visible"
+        },
+        {
+          "type": "focus",
+          "trusted": true,
+          "visibility": "visible"
+        }
+      ],
+      "backgroundPlaying": false,
+      "playing": true,
+      "expected": true,
+      "awayStart": 0.05,
+      "awayEnd": 0.05,
+      "returnedTime": 0.68
+    },
+    {
+      "focusEvents": [
+        {
+          "type": "blur",
+          "trusted": true,
+          "visibility": "visible"
+        },
+        {
+          "type": "focus",
+          "trusted": true,
+          "visibility": "visible"
+        }
+      ],
+      "backgroundPlaying": false,
+      "playing": false,
+      "expected": false,
+      "awayStart": 0.77,
+      "awayEnd": 0.77,
+      "returnedTime": 0.77
+    },
+    {
+      "wall": 1796601827634,
+      "time": 5.98,
+      "frames": 809,
+      "maxGap": 441.4000000000001,
+      "longTasks": 0,
+      "last": 10142.9,
+      "alerts": [],
+      "memory": 21118493
+    },
+    {
+      "wall": 1796601832653,
+      "time": 11.22,
+      "frames": 1410,
+      "maxGap": 441.4000000000001,
+      "longTasks": 0,
+      "last": 15159.6,
+      "alerts": [],
+      "memory": 16830330
+    },
+    {
+      "wall": 1796601837678,
+      "time": 16.43,
+      "frames": 2008,
+      "maxGap": 441.4000000000001,
+      "longTasks": 0,
+      "last": 20184.8,
+      "alerts": [],
+      "memory": 34210683
+    },
+    {
+      "wall": 1796601842689,
+      "time": 21.65,
+      "frames": 2606,
+      "maxGap": 441.4000000000001,
+      "longTasks": 0,
+      "last": 25193.2,
+      "alerts": [],
+      "memory": 15011651
+    },
+    {
+      "wall": 1796601847733,
+      "time": 26.92,
+      "frames": 3200,
+      "maxGap": 441.4000000000001,
+      "longTasks": 0,
+      "last": 30235,
+      "alerts": [],
+      "memory": 16313099
+    },
+    {
+      "wall": 1796601852770,
+      "time": 32.12,
+      "frames": 3802,
+      "maxGap": 441.4000000000001,
+      "longTasks": 0,
+      "last": 35276.6,
+      "alerts": [],
+      "memory": 24629183
+    },
+    {
+      "focusEvents": [],
+      "backgroundPlaying": true,
+      "playing": true,
+      "expected": true,
+      "awayStart": 33.57,
+      "awayEnd": 33.9,
+      "returnedTime": 34.55
+    }
+  ],
+  "physicalIPadVerified": false
+}

@@ -10,6 +10,15 @@ Do not run headed focus tests alongside native file-picker suites. WebKit's
 application routing; it is not native iPad evidence. Normal production and hosted
 CI run the code-route/pull suite in both engines. Physical hardware stays unverified.
 
+The subsequently requested gauge cleanup adds sensor-format.test.ts and canvas
+renderer cases. Known-value browser checks assert compact visible strings AND
+the full numeric tooltip, while keeping placement, history/save-reopen,0/~0/--,
+disabled and partial-analysis held-pull height checks. `build-gate.mjs g7` followed
+by `run-drawing-gate.mjs --gauge-only` runs G4 input, bodies and G7 loads/sensors
+in both engines. The ten normal-production suites also run on the final UI source.
+Acceptance records keep the earlier full cumulative resume checkpoint distinct
+from this later presentation source; do not relabel checkpoint results.
+
 17.2.2 adds sensor-targets.test.ts and sensor-workflow.test.ts plus native
 verify-force-sensor-live.mjs. The production drawing runner requires this suite
 in both engines across four profiles: ambiguous/coincident rods, visible target

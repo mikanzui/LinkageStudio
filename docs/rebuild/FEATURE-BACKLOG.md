@@ -1,13 +1,14 @@
 # Feature And Patch Backlog
 
 Owner: Codex (implementation and verification), Jake (product direction).
-Updated 2026-12-06 for 17.2.3. This consolidates the rebuild audit, remaining
+Updated 2026-12-07 for 17.2.3. This consolidates the rebuild audit, remaining
 qualifications and user requests. It is not a promise that every proposed idea
 will ship. Historical gate results remain in their original reports.
 
 ## Status And Priority
 
-17.2.3 background-resume and compact-gauge local scope is ACCEPTED, publication pending. Transient automatic suspension is
+17.2.3 background-resume and compact-gauge scope is ACCEPTED and PUBLISHED after
+hosted deployment and ten required public suites PASS. Transient automatic suspension is
 separate from explicit Pause/error/reset, with native Chrome focus and qualified
 WebKit code-route checks. See [evidence](evidence/v17.2.3/acceptance.md).
 The same maintenance release includes the subsequently requested compact gauge
